@@ -2,6 +2,14 @@
 
 免費的繁體中文親子指南。為學齡前兒童、嬰兒與多孩家庭設計，提供親子旅宿、共玩活動、情緒情境與發展觀察。
 
+[網站首頁](https://jeffapac.github.io/little-hiyori/) · [週報目錄](https://jeffapac.github.io/little-hiyori/weekly.html) · [最新進度](HANDOFF.md)
+
+## 給接手的人與 AI
+
+先讀 [AGENTS.md](AGENTS.md)，再查 [HANDOFF.md](HANDOFF.md) 和遠端 main。經營方向見 [ROADMAP.md](ROADMAP.md)，選題、價格與社群判讀見 [EDITORIAL.md](EDITORIAL.md)，證據見 [SOURCES.md](SOURCES.md)，新稿從 [TEMPLATE.md](TEMPLATE.md) 開始。變動記在 [CHANGELOG.md](CHANGELOG.md)。
+
+網頁與 Markdown 都在根目錄。首頁由 index.html、app.js、content.js、style.css 組成。週報是獨立 HTML，可分享單期網址。weekly.html 保留歷期入口。每期從前一期複製版型，替換所有標題、日期、來源與內文，首頁入口在 app.js。維護文件不會自動變成文章。
+
 ## 維護內容
 
 直接編輯 content.js 的 entries 陣列。每筆依序為分類、年齡或地點、標題、摘要、段落陣列與選填來源網址。段落使用 [小標題, 文字]。可複製同類範例，新增於陣列末尾。保留第一筆躲貓貓，首頁按鈕會使用它。標題需唯一，更名會影響舊收藏。

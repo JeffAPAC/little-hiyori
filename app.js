@@ -46,7 +46,7 @@ function render(){
  const day=Math.floor((Date.now()+28800000)/86400000)
  const pick=g=>{const list=ids.filter(i=>entries[i][0]===g);return list[(day+offset)%list.length]}
  main.innerHTML=`<section class="hero"><div class="intro"><div class="meta">✦　5 歲中班　＋　9 個月寶寶</div><h1>今天，陪孩子<br><em>玩點什麼？</em></h1><p>從放學後的十分鐘，到週末的親子小旅行，<br>一起找到適合兩個孩子的玩法。</p><div class="actions"><button class="primary" onclick="openCard(0)">一起玩躲貓貓</button><button class="outline" onclick="location.hash='hotel'">找親子飯店</button></div></div><img src="picnic.png" alt="爸爸陪兩個孩子在草地上玩躲貓貓"></section>
- <div class="row"><h2>今天的親子靈感</h2><button onclick="offset++;render()">↻　換一組</button></div><div class="grid feature">${['親子飯店','一起玩','懂情緒'].map((g,i)=>card(pick(g),i)).join('')}</div><div class="row"><h2>這個年紀，留意什麼？</h2></div><div class="grid">${ids.filter(i=>entries[i][0]==='成長提醒').map(i=>card(i)).join('')}</div>`
+ <a class="weekly" href="weekly-2026-12-30.html"><span>小日和週報　·　001</span><b>兩個孩子，一本書怎麼玩？</b><u>閱讀本期</u></a><div class="row"><h2>今天的親子靈感</h2><button onclick="offset++;render()">↻　換一組</button></div><div class="grid feature">${['親子飯店','一起玩','懂情緒'].map((g,i)=>card(pick(g),i)).join('')}</div><div class="row"><h2>這個年紀，留意什麼？</h2></div><div class="grid">${ids.filter(i=>entries[i][0]==='成長提醒').map(i=>card(i)).join('')}</div>`
  return
  }
  ids=ids.filter(i=>page==='saved'?liked(i):entries[i][0]===pages[page])
