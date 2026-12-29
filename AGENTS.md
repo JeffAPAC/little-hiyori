@@ -7,3 +7,7 @@
 5. 交付前執行 node check.cjs，並檢查首頁、分齡篩選、對話框、收藏與取消、週報目錄、外連、手機寬度。只報告實際做過的檢查。更新 HANDOFF、CHANGELOG 和來源紀錄。若已獲發佈授權，核對 GitHub Actions 與正式網址後附 commit。
 
 更新 JS 或 CSS 時，同步遞增受影響 HTML 中的資源版本參數，避免讀者沿用舊快取。
+
+## 飯店任務
+
+先讀 HOTELS.md 和 SOURCES.md。不得從營業時間推斷退房後權益，亦不得從家長陪同推斷可一人帶兩寶。變更 hotels-data.js 時更新 index.html 和 hotels.html 的版本參數。請勿將私人報價或訂房資料寫入網站。除原測試外，驗證研究室條件組合、收藏、三館比較及費用試算。

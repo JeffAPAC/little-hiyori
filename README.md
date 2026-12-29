@@ -10,6 +10,10 @@
 
 網頁與 Markdown 都在根目錄。首頁由 index.html、app.js、content.js、style.css 組成。週報是獨立 HTML，可分享單期網址。weekly.html 保留歷期入口。每期從前一期複製版型，替換所有標題、日期、來源與內文，首頁入口在 app.js。維護文件不會自動變成文章。
 
+## [全台親子飯店研究室](https://jeffapac.github.io/little-hiyori/hotels.html)
+
+首批 16 間，宜蘭 5、台北 3、新北 3、桃園 2、新竹縣市 3。查核方式、欄位與擴區流程見 [HOTELS.md](HOTELS.md)。可用 ?hotel=royal 分享單館，?need=baby 篩選嬰幼兒區。新增飯店只編輯 hotels-data.js，既有 content.js 的三筆飯店僅供舊版降級顯示。啟動後 app.js 按名稱整合成 28 則內容。請在根目錄執行 node check.cjs。
+
 ## 維護內容
 
 直接編輯 content.js 的 entries 陣列。每筆依序為分類、年齡或地點、標題、摘要、段落陣列與選填來源網址。段落使用 [小標題, 文字]。可複製同類範例，新增於陣列末尾。保留第一筆躲貓貓，首頁按鈕會使用它。標題需唯一，更名會影響舊收藏。

@@ -3,12 +3,31 @@ const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/
 const read=p=>fs.readFileSync(p,'utf8')
 const el={classList:{toggle(){}},showModal(){},close(){}}
 const ctx={document:{querySelector:()=>el},location:{hash:''},window:{},scrollTo(){}}
-vm.runInNewContext(read('content.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
+vm.runInNewContext(read('hotels-data.js')+'\n'+read('content.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
 assert.equal(new Set(ctx.data.map(x=>x[2])).size,ctx.data.length)
 for(const route of ctx.routes){ctx.location.hash='#'+route;ctx.window.onhashchange()}
 ctx.data.forEach((_,i)=>{ctx.openCard(i);ctx.toggle(i);ctx.toggle(i)})
 for(const p of fs.readdirSync('.').filter(p=>/\.(html|md)$/.test(p)||p==='app.js')){
- for(const [,link] of read(p).matchAll(/(?:href="|src="|\]\()([a-zA-Z0-9_.-]+\.[a-z]+)(?=["#)])/g))assert(fs.existsSync(link),p+' missing '+link)
+ for(const [,link] of read(p).matchAll(/(?:href="|src="|\]\()([a-zA-Z0-9_.-]+\.[a-z]+)(?=[?"#)])/g))assert(fs.existsSync(link),p+' missing '+link)
 }
 for(const name of fs.readdirSync('.').filter(x=>/^weekly-.*\.html$/.test(x)))assert(read('weekly.html').includes(name))
 console.log('OK',ctx.data.length,'entries',ctx.routes.length,'routes and local links')
+
+const nodes={}
+const hc={location:{search:''},window:{},URLSearchParams,document:{addEventListener(){},querySelector(s){return nodes[s]??={value:'',classList:{toggle(){}},showModal(){}}}}}
+vm.runInNewContext(read('hotels-data.js')+'\n'+read('hotels.js')+'\nthis.list=hotels;this.total=sum',hc)
+assert.equal(new Set(hc.list.map(h=>h.id)).size,hc.list.length)
+for(const h of hc.list){
+ assert(h.sources.length && h.sources.every(s=>s[0] && new URL(s[1]).protocol==='https:'))
+ assert.equal(h.flags.includes('late'),Boolean(h.late))
+ assert(hc.matches(h,h.region,'all',h.area))
+ assert(/^[-a-z0-9]+$/.test(h.id))
+ hc.showHotel(h)
+}
+assert(hc.matches(hc.list.find(h=>h.id==='lakeshore'),'新竹','baby','煙波'))
+assert(!hc.matches(hc.list.find(h=>h.id==='dance'),'宜蘭','baby',''))
+assert.equal(hc.total([5000,2,100,200,300,500]),10100)
+hc.list.slice(0,3).forEach(h=>hc.change(h.id))
+hc.compare()
+assert(nodes['#detail'].innerHTML.includes('退房後'))
+console.log('OK',hc.list.length,'hotel detail views, sources, filters, comparison and costs')
