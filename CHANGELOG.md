@@ -1,5 +1,13 @@
 # 版本紀錄
 
+## 2026-12-30｜接上正式網域 kidlabtw.com 與搜尋設定（分支 seo/kidlabtw-domain）
+
+- 四個頁面加 canonical、og:url、og:image（新的 og-cover.jpg，1200×630，約 140 KB）、twitter:card、meta robots（max-image-preview:large）與 RSS 連結，正式網址一律用 https://kidlabtw.com/。
+- JSON-LD：首頁 WebSite + Organization；研究室與週報目錄 CollectionPage；第 001 期 Article；各頁 BreadcrumbList。
+- 新增 robots.txt（全部允許並列出 sitemap）、sitemap.xml、feed.xml（週報 RSS）、llms.txt、自訂 404.html（noindex，連結用根目錄路徑）。
+- IndexNow：根目錄放 kidlabtw.com 專用金鑰檔，.github/workflows/indexnow.yml 在每次 Pages 發佈後把 sitemap 網址送出；沒有 CNAME 時自動跳過。
+- 舊網址 jeffapac.github.io/little-hiyori/ 在 GitHub Pages 設好自訂網域後會自動轉到新網域。
+
 ## 2026-12-30｜設計系統 v2（分支 design/claude-ui-v2）
 
 整站視覺與手機體驗改版，未改動 content.js、hotels-data.js、SOURCES.md、EDITORIAL.md 的資料內容。

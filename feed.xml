@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>小日和週報</title>
+  <link>https://kidlabtw.com/weekly.html</link>
+  <atom:link href="https://kidlabtw.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>給台灣家長的育兒週報：每期一個家裡真的會遇到的問題，附今晚可以做的事和來源。</description>
+  <language>zh-TW</language>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>兩個孩子，一本書怎麼玩？｜小日和週報 001</title>
+    <link>https://kidlabtw.com/weekly-2026-12-30.html</link>
+    <guid isPermaLink="true">https://kidlabtw.com/weekly-2026-12-30.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description>中班孩子想贏、寶寶只想翻頁，今晚試試讓兩個孩子輪流帶讀。另有三本繪本比較、住宿券試算和托嬰討論。</description>
+  </item>
+</channel>
+</rss>

@@ -1,5 +1,12 @@
 # 接手摘要｜2026-12-30
 
+## 正式網域 kidlabtw.com（2026-12-30）
+
+- 正式網址 https://kidlabtw.com/ ，DNS 在 Cloudflare（4 筆 A 指向 GitHub Pages、灰色雲；www CNAME 到 jeffapac.github.io），GitHub Pages 從 main 根目錄發佈，根目錄 CNAME 檔由 Pages 設定頁產生，勿刪。
+- 出新一期週報時，除了 app.js 的 `issues` 和 weekly.html，也要在 sitemap.xml、feed.xml、llms.txt 各加一筆，並在新頁 `<head>` 放 canonical、og 標籤與 Article JSON-LD（照第 001 期）。
+- IndexNow 金鑰檔是根目錄的 166a1b896da9e0739d87d55574f37526.txt，只給 kidlabtw.com 用，勿刪、勿換到其他網站。
+- 這個網站和 wakebriefing.com 是兩個不同的網站，Search Console、Bing、IndexNow 設定各自獨立。
+
 ## 已完成
 
 - 免費首頁 28 則卡片（12 則育兒內容、16 間飯店），六個 hash 頁面。第一筆是首頁固定遊戲，收藏以標題為鍵。改標題前先處理舊收藏。
