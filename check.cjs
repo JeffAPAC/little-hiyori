@@ -236,3 +236,17 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
  }
  console.log('OK restaurant guide, contact links and navigation')
 }
+
+for(const key of ['care','outings','services']){
+ const [title,glyph,links]=vm.runInNewContext('groups.'+key,ctx)
+ for(const mobile of [true,false]){
+  const markup=ctx.navItem(key,title,'#'+key,glyph,mobile,key)
+  assert(markup.includes(' open><summary')&&markup.includes(title))
+  assert(!markup.includes('href="#'+key+'"'))
+  for(const [href] of links)assert(markup.includes('href="'+href+'"'))
+ }
+ ctx.location.hash='#'+key
+ ctx.window.onhashchange()
+ assert.equal(vm.runInNewContext('page',ctx),'home')
+}
+console.log('OK category disclosures, legacy URLs and nested links')

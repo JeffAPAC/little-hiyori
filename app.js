@@ -104,9 +104,26 @@ const groups={
   ]
  ]
 }
-function directory(key){
- const [name,,links]=groups[key]
- return '<div class="wrap directory"><a href="#home">← 首頁</a><h1>'+name+'</h1><div>'+links.map(([url,title,hint])=>'<a href="'+url+'"><strong>'+title+'</strong><span>'+hint+'</span></a>').join('')+'</div></div>'
+function navItem(key,label,url,glyph,mobile,initial){
+ const title=mobile?icon(glyph,22)+'<span>'+label+'</span>':label
+ if(!Object.hasOwn(groups,key))return '<a href="'+url+'"'+(page===key?' aria-current="page"':'')+'>'+title+'</a>'
+ const links=groups[key][2]
+ const active=links.some(([href])=>href==='#'+page)
+ const content=links.map(([href,text])=>'<a href="'+href+'"'+(href==='#'+page?' aria-current="page"':'')+'>'+text+'</a>').join('')
+ return '<details class="nav-group" name="categories"'+(initial===key?' open':'')+'><summary'+(active?' class="selected"':'')+'>'+title+'</summary><div class="submenu">'+content+'</div></details>'
+}
+function closeMenus(except){
+ for(const menu of document.querySelectorAll('.nav-group[open]'))if(menu!==except)menu.open=false
+}
+if(daily){
+ document.addEventListener('click',e=>closeMenus(e.target.closest('summary')?.parentElement))
+ document.addEventListener('focusin',e=>closeMenus(e.target.closest('.nav-group')))
+ document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return
+  const menu=document.querySelector('.nav-group[open]')
+  if(menu){menu.open=false;menu.querySelector('summary').focus()}
+ })
+ window.matchMedia('(max-width:760px)').addEventListener('change',()=>closeMenus())
 }
 const pages={...Object.fromEntries(Object.entries(groups).map(([k,v])=>[k,v[0]])),...daily?.pages,home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
 const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
@@ -294,23 +311,23 @@ function inner(){
 }
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
+ const initial=Object.hasOwn(groups,page)?page:null
+ if(initial)page="home"
  const top=[['home','首頁','#home','house'],...Object.entries(groups).map(([key,[title,glyph]])=>[key,title,'#'+key,glyph]),['weekly','育兒報導','weekly.html','grow']]
  function nav(mobile){
-  return top.map(([key,label,url,glyph])=>{
-   const current=page===key?' aria-current="page"':groups[key]?.[2].some(([href])=>href==='#'+page)?' aria-current="true"':''
-   return '<a href="'+url+'"'+current+'>'+(mobile?icon(glyph,22)+'<span>'+label+'</span>':label)+'</a>'
-  }).join('')
+  const expand=initial&&daily&&mobile===window.matchMedia('(max-width:760px)').matches
+  return top.map(args=>navItem(...args,mobile,expand?initial:null)).join('')
  }
  $('#nav').innerHTML=nav(false)
  $('#tabbar').innerHTML=nav(true)
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
  $('.saved').classList.toggle('active',page==='saved')
- const body=Object.hasOwn(groups,page)?directory(page):daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
- $('main').innerHTML=(daily&&!Object.hasOwn(groups,page)?Family.controls():'')+body
+ const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
+ $('main').innerHTML=(daily?Family.controls():'')+body
  if(daily){
- if(!Object.hasOwn(groups,page))Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
- if(!Object.hasOwn(groups,page))daily.bind(page)
+ Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
+ daily.bind(page)
  if(!dialog.open&&location.hash.startsWith("#card-")){
   const i=entries.findIndex(e=>cardSlugs[e[2]]===location.hash.slice(1))
   if(i>=0)openCard(i)

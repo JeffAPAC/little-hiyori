@@ -33,3 +33,7 @@
 ## 2026-12-30｜出遊與育兒分類
 
 分類入口集中在 app.js 的 groups，保留舊網址，勿在 Family.controls 重建捷徑列。增刪餐廳同步維護清單、卡片、ItemList、check.cjs 與 SOURCES.md。
+
+## 2026-12-30｜展開式導覽
+
+保留原生 details / summary 和子項網址，點大分類不換頁。

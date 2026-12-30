@@ -121,4 +121,8 @@ app.js 的 reports() 同時用於分齡首頁與一般首頁，出刊時兩種�
 
 ## 2026-12-30｜出遊與育兒分類
 
-index.html 使用 app.js v016 和 family.js v3。#care、#outings、#services 各自有分類頁，收藏在頁首。親子出遊可進 restaurants.html。十張卡片的分享 ID 請勿更動，手機測試要涵蓋從舊連結進入、返回清單及切換分類。
+index.html 使用 app.js v017 和 family.js v3。#care、#outings、#services 各自展開子選單，收藏在頁首。親子出遊可進 restaurants.html。十張卡片的分享 ID 請勿更動，手機測試要涵蓋從舊連結進入、返回清單及切換分類。
+
+## 2026-12-30｜展開式導覽
+
+桌機與手機共用 navItem 和 groups。點摘要原地開合。舊分類連結載入首頁並展開對應選單。

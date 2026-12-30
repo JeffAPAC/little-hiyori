@@ -14,11 +14,25 @@
 #tabbar a[aria-current],#nav a[aria-current]{background:#e7f0e9;color:#15412f}
 @media(max-width:760px){#tabbar{grid-template-columns:repeat(5,minmax(0,1fr))}#tabbar a{padding:0;font-size:clamp(11px,3.5vw,12px)}}
 @media(min-width:761px) and (max-width:960px){#nav a{padding:8px;font-size:14px}.site-head .bar{gap:5px}.site-head .saved span:not(.count){display:none}}
-.directory{padding-block:28px 80px}.directory h1{margin:14px 0 22px}.directory>div{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.directory>div a{display:grid;text-decoration:none;background:var(--card);padding:17px 38px 17px 20px;border:1px solid var(--line);border-radius:18px;position:relative;color:var(--green)}
-.directory>div a:after{content:'›';position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:24px}
-.directory>div a:is(:hover,:focus-visible){background:var(--green-50);border-color:var(--green)}
-.directory span{font-size:14px;color:var(--ink-2)}
+.nav-group{position:relative}
+.nav-group summary{display:flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;list-style:none;white-space:nowrap;font-size:15px;font-weight:700;border-radius:22px;color:var(--ink-2);padding:8px 12px}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.nav-group[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.nav-group summary:is(:hover,.selected),.nav-group[open] summary{color:#15412f;background:#e7f0e9}
+.submenu{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:222px;background:#fffdf8;border:1px solid #dfe7dd;box-shadow:0 10px 30px #18372a24;border-radius:18px;padding:8px;max-height:calc(100dvh - 90px);overflow:auto;overscroll-behavior:contain}
+#nav .submenu a,#tabbar .submenu a{display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:9px 13px;font-size:15px;min-height:44px;border-radius:11px;color:#214736;text-decoration:none;font-weight:600}
+.submenu a:after{content:'›';color:#658077;font-size:18px;line-height:1}
+.submenu a:is(:hover,:focus-visible){background:#edf3eb}
+@media(max-width:1020px){.nav-group summary{font-size:14px;padding:8px 7px}}
+@media(max-width:760px){
+ .nav-group{position:static}
+ .nav-group summary{flex-direction:column;gap:2px;padding:0;min-height:56px;font-size:clamp(11px,3.5vw,12px);border-radius:12px;color:var(--ink-3)}
+ .nav-group summary:after{display:none}
+ .nav-group summary span:after{content:"▴";margin-left:2px;font-size:9px}
+ .nav-group[open] summary span:after{content:"▾"}
+ .submenu{inset:auto 8px calc(100% + 5px);width:auto;transform:none;box-shadow:0 -6px 32px #18372a26}
+}
 </style><link rel="stylesheet" href="daily.css?v=1"><style>.public-share a{background:#205945;color:white}.public-share{display:flex;gap:10px;flex-wrap:wrap;margin-block:12px}.public-share>*{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:0;border-radius:14px;color:#205945;background:#edf5eb;cursor:pointer;font:inherit;font-weight:650}</style></head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -31,4 +45,4 @@
 <div><h2>出門與採買</h2><ul><li><a href="weekend.html">雙北週末活動</a></li><li><a href="restaurants.html">雙北親子餐廳嚴選</a></li><li><a href="family-map.html">親子館地圖</a></li><li><a href="baby-prices.html">尿布與濕巾價格簿</a></li></ul><h2>參考來源</h2><ul><li><a href="https://www.cdc.gov/act-early/milestones/9-months.html" rel="noopener">CDC 9 個月發展指標</a></li><li><a href="https://www.cdc.gov/act-early/milestones/5-years.html" rel="noopener">CDC 5 歲發展指標</a></li></ul></div></div>
 <p class="fine">分齡資訊供日常觀察，不是診斷。若發展有疑慮或孩子失去原有能力，請及早與兒科醫師討論。飯店設施、費用與年齡限制以入住日官方公告為準。收藏只存在目前的瀏覽器，不會上傳。</p></div></footer>
 <nav class="tabbar" id="tabbar" aria-label="快速切換"></nav>
-<script src="content.js?v=2"></script><script src="hotels-data.js?v=3"></script><script src="art.js?v=2"></script><script src="family.js?v=3"></script><script src="daily.js?v=4"></script><script src="share.js?v=1"></script><script src="app.js?v=016"></script></body></html>
+<script src="content.js?v=2"></script><script src="hotels-data.js?v=3"></script><script src="art.js?v=2"></script><script src="family.js?v=3"></script><script src="daily.js?v=4"></script><script src="share.js?v=1"></script><script src="app.js?v=017"></script></body></html>
