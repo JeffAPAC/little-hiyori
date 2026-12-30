@@ -119,8 +119,12 @@ function home(){
  <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
  <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}
 
- <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">本週育兒精選</p><h2 id="weekly-title">小日和週報</h2></div><a class="ghost" href="weekly.html">歷期週報${icon('arrow',16)}</a></div>
- <a class="issue-card" href="${issue.href}"><span class="issue-no"><small>NO.</small>${issue.no}</span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀本期</span></a></section>
+ <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">日報・週報・月報</p><h2 id="weekly-title">育兒報導</h2></div><a class="ghost" href="weekly.html">全部報導${icon('arrow',16)}</a></div>
+ <div style="display:grid;gap:16px">
+ <a class="issue-card" href="daily-2026-12-30.html"><span class="issue-no"><b>日報</b></span><span><time>2026.12.30</time><h3>新北補發兒童補助，存摺上怎麼看？</h3><p>查對補發金額、看懂輪狀病毒疫苗的月齡上限，再看高雄公托換手與桃園親子活動。</p></span><span class="btn outline">${icon('book',18)}閱讀日報</span></a>
+ <a class="issue-card" href="${issue.href}"><span class="issue-no"><b>週報</b></span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀週報</span></a>
+ <a class="issue-card" href="monthly-2026-11.html"><span class="issue-no"><b>月報</b></span><span><time>2026.11</time><h3>托嬰還是找保母？先算進接送和請假的時間</h3><p>11 月育兒回顧，從送托、奶瓶清洗機到兩寶出遊，整理幼兒疫苗與小一入學時程。</p></span><span class="btn outline">${icon('book',18)}閱讀月報</span></a>
+ </div></section>
 
  <section class="section wrap" aria-labelledby="feel-title"><div class="sec-head"><div><p class="eyebrow">孩子情緒與行為</p><h2 id="feel-title">卡住的時候，可以這樣說</h2></div><a class="ghost" href="#feel">全部情境${icon('arrow',16)}</a></div>
  <div class="rows">${of('懂情緒').slice(0,4).map(rowitem).join('')}</div></section>
@@ -147,7 +151,7 @@ function inner(){
 }
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
- const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['schools','學區預測','schools.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
+ const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['schools','學區預測','schools.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒報導','weekly.html']]
  $('#nav').innerHTML=top.map(([k,v,h])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${v}</a>`).join('')
  const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['benefits','政策','benefits.html','coin'],['schools','學區','schools.html','book'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
  $('#tabbar').innerHTML=tabs.map(([k,v,h,g])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${icon(g,22)}<span>${v}</span></a>`).join('')
