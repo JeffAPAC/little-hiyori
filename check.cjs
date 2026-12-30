@@ -139,3 +139,30 @@ console.log('OK',welfareCards.length,'local welfare cards')
  }
  console.log('OK schools: 11 schools, 16 sources, 18 cohort indices')
 }
+
+const discovery=require('./discovery.json')
+for(const [name,html] of Object.entries(require('./generate-discovery.cjs')(discovery))){
+ assert.equal(read(name),html,'Regenerate '+name)
+ for(const file of ['index.html','sitemap.xml','llms.txt'])assert(read(file).includes(name))
+}
+for(const items of [discovery.events,discovery.places,discovery.goods]){
+ assert.equal(new Set(items.map(x=>x.id)).size,items.length)
+ items.forEach(x=>{assert(/^[a-z0-9-]+$/.test(x.id));assert.equal(new URL(x.url).protocol,'https:')})
+}
+for(const x of discovery.goods){
+ assert(x.count>0&&x.packs>0&&x.history.length)
+ x.history.forEach(([day,price,out],i)=>assert(price>0&&typeof out==='boolean'&&(!i||x.history[i-1][0]<day)))
+}
+const occurs=vm.runInNewContext(read('find.js')+'\noccurrence')
+const first={start:'2027-01-02',end:'2027-01-02',time:'15:00'}
+assert.equal(occurs(first,'2026-12-30T12:00','this'),first.start)
+assert.equal(occurs(first,'2026-12-30T12:00','next'),'')
+assert.equal(occurs(first,'2027-01-02T15:00',''),'')
+assert.equal(occurs({...first,end:'2027-02-01'},'2027-01-02T16:00','this'),'2027-01-03')
+const slugs=vm.runInNewContext('cardSlugs',ctx)
+const guides=ctx.data.filter(e=>e[0]!=='親子飯店')
+assert(guides.every(e=>slugs[e[2]]))
+assert.equal(new Set(guides.map(e=>slugs[e[2]])).size,guides.length)
+const sh=vm.runInNewContext(read('share.js')+'\nPublicShare',{document:{addEventListener(){}}})
+assert(decodeURIComponent(sh.buttons('index.html','card-101','測試')).includes('https://kidlabtw.com/index.html#card-101'))
+console.log('OK shared content, weekend cutoffs, places, price snapshots and public pages')

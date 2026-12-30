@@ -1,0 +1,945 @@
+{
+  "checked": "2026-12-30",
+  "events": [
+    {
+      "id": "story-0-2027-01-02",
+      "city": "新北",
+      "area": "三芝區",
+      "title": "這裡不歡迎大象",
+      "place": "三芝分館・兒童閱覽室",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2"
+    },
+    {
+      "id": "story-0-2027-01-09",
+      "city": "新北",
+      "area": "三芝區",
+      "title": "拳擊手",
+      "place": "三芝分館・兒童閱覽室",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2"
+    },
+    {
+      "id": "story-0-2027-01-16",
+      "city": "新北",
+      "area": "三芝區",
+      "title": "奧圖的雪地冒險",
+      "place": "三芝分館・兒童閱覽室",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2"
+    },
+    {
+      "id": "story-0-2027-01-23",
+      "city": "新北",
+      "area": "三芝區",
+      "title": "浴缸裡有鱷魚",
+      "place": "三芝分館・兒童閱覽室",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2"
+    },
+    {
+      "id": "story-0-2027-01-30",
+      "city": "新北",
+      "area": "三芝區",
+      "title": "穿穿的地洞",
+      "place": "三芝分館・兒童閱覽室",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2"
+    },
+    {
+      "id": "story-1-2027-01-02",
+      "city": "新北",
+      "area": "石門區",
+      "title": "免疫戰鬥小學",
+      "place": "石門分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "13:00",
+      "until": "14:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd"
+    },
+    {
+      "id": "story-1-2027-01-09",
+      "city": "新北",
+      "area": "石門區",
+      "title": "便便先生謝謝你！",
+      "place": "石門分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "13:00",
+      "until": "14:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd"
+    },
+    {
+      "id": "story-1-2027-01-16",
+      "city": "新北",
+      "area": "石門區",
+      "title": "我願意好好懂你",
+      "place": "石門分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "13:00",
+      "until": "14:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd"
+    },
+    {
+      "id": "story-1-2027-01-23",
+      "city": "新北",
+      "area": "石門區",
+      "title": "最珍貴的留給你",
+      "place": "石門分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "13:00",
+      "until": "14:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd"
+    },
+    {
+      "id": "story-1-2027-01-30",
+      "city": "新北",
+      "area": "石門區",
+      "title": "遇到選擇時，你會怎麼做？",
+      "place": "石門分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "13:00",
+      "until": "14:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd"
+    },
+    {
+      "id": "story-2-2027-01-02",
+      "city": "新北",
+      "area": "金山區",
+      "title": "Where’s the elephant",
+      "place": "金山分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993"
+    },
+    {
+      "id": "story-2-2027-01-09",
+      "city": "新北",
+      "area": "金山區",
+      "title": "世界上最無聊的書",
+      "place": "金山分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993"
+    },
+    {
+      "id": "story-2-2027-01-16",
+      "city": "新北",
+      "area": "金山區",
+      "title": "刀疤橘的一天",
+      "place": "金山分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993"
+    },
+    {
+      "id": "story-2-2027-01-23",
+      "city": "新北",
+      "area": "金山區",
+      "title": "森林之旅",
+      "place": "金山分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993"
+    },
+    {
+      "id": "story-2-2027-01-30",
+      "city": "新北",
+      "area": "金山區",
+      "title": "床上的獅子",
+      "place": "金山分館・2 樓兒童閱覽區",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993"
+    },
+    {
+      "id": "story-4-2027-01-02",
+      "city": "新北",
+      "area": "萬里區",
+      "title": "企鵝演奏會",
+      "place": "萬里分館・兒童室",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297"
+    },
+    {
+      "id": "story-4-2027-01-09",
+      "city": "新北",
+      "area": "萬里區",
+      "title": "魔法故事屋",
+      "place": "萬里分館・兒童室",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297"
+    },
+    {
+      "id": "story-4-2027-01-16",
+      "city": "新北",
+      "area": "萬里區",
+      "title": "被罵了，怎麼辦？",
+      "place": "萬里分館・兒童室",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297"
+    },
+    {
+      "id": "story-4-2027-01-23",
+      "city": "新北",
+      "area": "萬里區",
+      "title": "小鼴鼠妙妙和太空船",
+      "place": "萬里分館・兒童室",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297"
+    },
+    {
+      "id": "story-4-2027-01-30",
+      "city": "新北",
+      "area": "萬里區",
+      "title": "上學快來不及了！",
+      "place": "萬里分館・兒童室",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "親子共聽。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297"
+    },
+    {
+      "id": "movie-2027-01-03",
+      "city": "台北",
+      "area": "文山區",
+      "title": "小公子",
+      "place": "文山分館 9 樓多功能活動室",
+      "type": "電影",
+      "start": "2027-01-03",
+      "at": "14:00",
+      "until": "15:30",
+      "free": true,
+      "note": "普遍級，國語中文字幕。散場時間依片長估算。",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64"
+    },
+    {
+      "id": "movie-2027-01-10",
+      "city": "台北",
+      "area": "文山區",
+      "title": "冰雪壞皇后",
+      "place": "文山分館 9 樓多功能活動室",
+      "type": "電影",
+      "start": "2027-01-10",
+      "at": "14:00",
+      "until": "15:29",
+      "free": true,
+      "note": "普遍級，國語中文字幕。散場時間依片長估算。",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64"
+    },
+    {
+      "id": "movie-2027-01-17",
+      "city": "台北",
+      "area": "文山區",
+      "title": "哈利波特－消失的密室",
+      "place": "文山分館 9 樓多功能活動室",
+      "type": "電影",
+      "start": "2027-01-17",
+      "at": "14:00",
+      "until": "16:41",
+      "free": true,
+      "note": "普遍級，國語中文字幕。散場時間依片長估算。",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64"
+    },
+    {
+      "id": "movie-2027-01-24",
+      "city": "台北",
+      "area": "文山區",
+      "title": "新子與千年の魔法",
+      "place": "文山分館 9 樓多功能活動室",
+      "type": "電影",
+      "start": "2027-01-24",
+      "at": "14:00",
+      "until": "15:35",
+      "free": true,
+      "note": "普遍級，國語中文字幕。散場時間依片長估算。",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64"
+    },
+    {
+      "id": "movie-2027-01-31",
+      "city": "台北",
+      "area": "文山區",
+      "title": "大雄與奇跡之島",
+      "place": "文山分館 9 樓多功能活動室",
+      "type": "電影",
+      "start": "2027-01-31",
+      "at": "14:00",
+      "until": "15:39",
+      "free": true,
+      "note": "普遍級，國語中文字幕。散場時間依片長估算。",
+      "url": "https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64"
+    },
+    {
+      "id": "stardust-2027",
+      "city": "台北",
+      "area": "士林區",
+      "title": "星塵之眼・看見不一樣的星空",
+      "place": "臺北天文館 1 樓特展室",
+      "type": "展覽",
+      "start": "2026-12-01",
+      "end": "2027-03-01",
+      "at": "09:30",
+      "until": "16:00",
+      "free": true,
+      "note": "開館日限定。可以用身影連成星座，其他展區另計。請先查特殊休館日。",
+      "url": "https://tam.gov.taipei/News_Content.aspx?n=FDDB39DE55129338&s=063376A534972201&sms=E409E76408C56495"
+    },
+    {
+      "id": "library-0-2027-01-02",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "巨型繪本故事屋・華語與台語故事",
+      "place": "新北市圖總館 3 樓兒童室",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a"
+    },
+    {
+      "id": "library-0-2027-01-09",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "巨型繪本故事屋・華語與台語故事",
+      "place": "新北市圖總館 3 樓兒童室",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a"
+    },
+    {
+      "id": "library-3-2027-01-09",
+      "city": "新北",
+      "area": "蘆洲區",
+      "title": "蘆洲彩虹故事屋",
+      "place": "蘆洲兒童親子分館 3 樓親子互動區",
+      "type": "故事",
+      "start": "2027-01-09",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=de61b76b45d348eca0f4a62688c9c75b"
+    },
+    {
+      "id": "library-0-2027-01-16",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "巨型繪本故事屋・華語與台語故事",
+      "place": "新北市圖總館 3 樓兒童室",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a"
+    },
+    {
+      "id": "library-3-2027-01-16",
+      "city": "新北",
+      "area": "蘆洲區",
+      "title": "蘆洲彩虹故事屋",
+      "place": "蘆洲兒童親子分館 3 樓親子互動區",
+      "type": "故事",
+      "start": "2027-01-16",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=de61b76b45d348eca0f4a62688c9c75b"
+    },
+    {
+      "id": "library-0-2027-01-23",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "巨型繪本故事屋・華語與台語故事",
+      "place": "新北市圖總館 3 樓兒童室",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a"
+    },
+    {
+      "id": "library-3-2027-01-23",
+      "city": "新北",
+      "area": "蘆洲區",
+      "title": "蘆洲彩虹故事屋",
+      "place": "蘆洲兒童親子分館 3 樓親子互動區",
+      "type": "故事",
+      "start": "2027-01-23",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=de61b76b45d348eca0f4a62688c9c75b"
+    },
+    {
+      "id": "library-0-2027-01-30",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "巨型繪本故事屋・華語與台語故事",
+      "place": "新北市圖總館 3 樓兒童室",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a"
+    },
+    {
+      "id": "library-3-2027-01-30",
+      "city": "新北",
+      "area": "蘆洲區",
+      "title": "蘆洲彩虹故事屋",
+      "place": "蘆洲兒童親子分館 3 樓親子互動區",
+      "type": "故事",
+      "start": "2027-01-30",
+      "at": "13:30",
+      "until": "14:30",
+      "note": "書目以現場為準。年齡、費用及入場方式請洽分館。",
+      "url": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=de61b76b45d348eca0f4a62688c9c75b"
+    },
+    {
+      "id": "yingge-20270102",
+      "title": "鶯歌彩虹故事屋",
+      "place": "鶯歌分館",
+      "city": "新北",
+      "area": "鶯歌區",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "09:30",
+      "until": "10:30",
+      "note": "年齡、費用及入場方式請洽分館。",
+      "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=2be4079b2940e19d80da245724354d83&id=31"
+    },
+    {
+      "id": "xindian-20270102",
+      "title": "六隻老鼠賣西瓜",
+      "place": "新店分館",
+      "city": "新北",
+      "area": "新店區",
+      "type": "故事",
+      "start": "2027-01-02",
+      "at": "14:00",
+      "until": "15:00",
+      "note": "年齡、費用及入場方式請洽分館。",
+      "url": "https://atpass.ntpclib.gov.tw/activities/detail?cntId=2bb69bbb654b467480ca686a54cdc3df&svcId=8e109e8bb57a4b44b21e31c34db87dba"
+    }
+  ],
+  "places": [
+    {
+      "id": "tp02-27661266",
+      "city": "台北",
+      "area": "松山區",
+      "title": "松山親子館",
+      "address": "松山區民生東路5段163-1號3樓",
+      "tel": "02-27661266",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-25980657",
+      "city": "台北",
+      "area": "中山區",
+      "title": "中山親子館",
+      "address": "中山區玉門街1號（花博公園內）",
+      "tel": "02-25980657",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-28983217",
+      "city": "台北",
+      "area": "北投區",
+      "title": "北投親子館",
+      "address": "北投區光明路22號1、2樓",
+      "tel": "02-28983217",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-25571403",
+      "city": "台北",
+      "area": "大同區",
+      "title": "大同親子館",
+      "address": "大同區涼州街2-16號",
+      "tel": "02-25571403",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-22365186",
+      "city": "台北",
+      "area": "文山區",
+      "title": "文山親子館",
+      "address": "文山區興隆路2段88號2樓之1",
+      "tel": "02-22365186",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-28830262",
+      "city": "台北",
+      "area": "士林區",
+      "title": "士林親子館",
+      "address": "士林區基河路130號1樓",
+      "tel": "02-28830262",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-77097990",
+      "city": "台北",
+      "area": "內湖區",
+      "title": "內湖親子館",
+      "address": "內湖區內湖路1段659號2樓",
+      "tel": "02-77097990",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-23047468",
+      "city": "台北",
+      "area": "萬華區",
+      "title": "萬華親子館",
+      "address": "萬華區水源路199號2樓（青年公園內）",
+      "tel": "02-23047468",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-26510558",
+      "city": "台北",
+      "area": "南港區",
+      "title": "南港親子館",
+      "address": "南港區南港路1段287巷2弄15號",
+      "tel": "02-26510558",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "tp02-23254399",
+      "city": "台北",
+      "area": "大安區",
+      "title": "大安親子館",
+      "address": "大安區延吉街246巷10號1至3樓",
+      "tel": "02-23254399",
+      "type": "親子館",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137"
+    },
+    {
+      "id": "nt8630-3740",
+      "city": "新北",
+      "area": "八里區",
+      "title": "八里下庄公托附設親子館",
+      "address": "八里區舊城路19號2樓",
+      "tel": "02-8630-3740",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2995-3933",
+      "city": "新北",
+      "area": "三重區",
+      "title": "三重重新公托附設親子館",
+      "address": "三重區重新路5段511號2樓",
+      "tel": "02-2995-3933",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2971-8441",
+      "city": "新北",
+      "area": "三重區",
+      "title": "三重二重公托附設親子館",
+      "address": "三重區大有街10號",
+      "tel": "02-2971-8441",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2976-4358",
+      "city": "新北",
+      "area": "三重區",
+      "title": "三重台北橋公托附設親子館",
+      "address": "三重區重新路1段108號",
+      "tel": "02-2976-4358",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2970-1501",
+      "city": "新北",
+      "area": "三重區",
+      "title": "三重三光公托附設親子館",
+      "address": "三重區大同南路157號",
+      "tel": "02-2970-1501",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2293-5585",
+      "city": "新北",
+      "area": "五股區",
+      "title": "五股成泰公托附設親子館",
+      "address": "五股區芳洲八路79號",
+      "tel": "02-2293-5585",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8923-0013",
+      "city": "新北",
+      "area": "永和區",
+      "title": "永和中興公托附設親子館",
+      "address": "永和區國光路116巷2號2樓",
+      "tel": "02-8923-0013",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8928-1199",
+      "city": "新北",
+      "area": "永和區",
+      "title": "永和網溪公托附設親子館",
+      "address": "永和區竹林路79號",
+      "tel": "02-8928-1199",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2641-3300",
+      "city": "新北",
+      "area": "汐止區",
+      "title": "汐止忠厚公托附設親子館",
+      "address": "汐止區樟樹一路137巷26號2樓",
+      "tel": "02-2641-3300",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8693-3229",
+      "city": "新北",
+      "area": "汐止區",
+      "title": "汐止北峰公托附設親子館",
+      "address": "汐止區中興路250號2樓",
+      "tel": "02-8693-3229",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2647-3119",
+      "city": "新北",
+      "area": "汐止區",
+      "title": "汐止智興公托附設親子館",
+      "address": "汐止區忠孝東路3號",
+      "tel": "02-2647-3119",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2961-0601",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "板橋新板公托附設親子館",
+      "address": "板橋區漢生東路258號2樓",
+      "tel": "02-2961-0601",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt2965-9922",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "板橋大觀公托附設親子館",
+      "address": "板橋區大觀路1段30號",
+      "tel": "02-2965-9922",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8966-4066",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "板橋信義公托附設親子館",
+      "address": "板橋區四川路2段245巷60號",
+      "tel": "02-8966-4066",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8965-8118",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "板橋國光公托附設親子館",
+      "address": "板橋區中正路325巷30號",
+      "tel": "02-8965-8118",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "nt8965-2255",
+      "city": "新北",
+      "area": "板橋區",
+      "title": "板橋社後公托附設親子館",
+      "address": "板橋區中正路10號2樓",
+      "tel": "02-8965-2255",
+      "type": "親子館",
+      "url": "https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97"
+    },
+    {
+      "id": "xizhi",
+      "title": "汐止分館",
+      "address": "汐止區新台五路一段268號5樓",
+      "area": "汐止區",
+      "city": "新北",
+      "type": "室內閱讀",
+      "note": "兒童閱覽室，適合安排安靜共讀。",
+      "url": "https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=c5ce4004327d4cc6b186029af9f34309"
+    },
+    {
+      "id": "linkou",
+      "title": "林口李科永紀念圖書館",
+      "address": "林口區公園路192號",
+      "area": "林口區",
+      "city": "新北",
+      "type": "室內閱讀",
+      "note": "兒童主題館，無電梯，推車動線請先確認。",
+      "url": "https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb%3Bjsessionid%3D742A2D0514FA2B74B556F162D51AE981?branchId=c5ad611b99bf4d9eb9e613cbde6dfa2d"
+    },
+    {
+      "id": "sanchong",
+      "title": "三重兒童親子分館",
+      "address": "三重區重新路五段611號",
+      "area": "三重區",
+      "city": "新北",
+      "type": "室內閱讀",
+      "note": "親子共學空間，可先查教玩具使用規則。",
+      "url": "https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=480eedf0ee4b442c85726c04abc72ac7"
+    }
+  ],
+  "goods": [
+    {
+      "id": "cos-9973355",
+      "title": "幫寶適 清新幫黏貼型",
+      "size": "L",
+      "count": 46,
+      "packs": 4,
+      "type": "尿布",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/9973355",
+      "history": [
+        [
+          "2026-12-30",
+          1596,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "cos-10248133",
+      "title": "妙而舒 極透舒膚黏貼型",
+      "size": "L",
+      "count": 50,
+      "packs": 4,
+      "type": "尿布",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/10248133",
+      "history": [
+        [
+          "2026-12-30",
+          1996,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "cos-9626410",
+      "title": "滿意寶寶 極上呵護",
+      "size": "M",
+      "count": 248,
+      "packs": 1,
+      "type": "尿布",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/9626410",
+      "history": [
+        [
+          "2026-12-30",
+          1899,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "cos-10095917",
+      "title": "妙而舒 極透舒膚黏貼型",
+      "size": "S",
+      "count": 46,
+      "packs": 1,
+      "type": "尿布",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/10095917",
+      "history": [
+        [
+          "2026-12-30",
+          425,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "cos-8914985",
+      "title": "滿意寶寶 純水99厚型",
+      "size": "",
+      "count": 80,
+      "packs": 8,
+      "type": "濕巾",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/8914985",
+      "history": [
+        [
+          "2026-12-30",
+          359,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "cos-9108254",
+      "title": "NUK 純水濕紙巾",
+      "size": "",
+      "count": 80,
+      "packs": 40,
+      "type": "濕巾",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/9108254",
+      "history": [
+        [
+          "2026-12-30",
+          2380,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "cos-11709858",
+      "title": "Rico baby 金盞花極淨",
+      "size": "",
+      "count": 100,
+      "packs": 9,
+      "type": "濕巾",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/11709858",
+      "history": [
+        [
+          "2026-12-30",
+          1305,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "cos-12276094",
+      "title": "貝恩 嬰兒濕巾",
+      "size": "",
+      "count": 80,
+      "packs": 3,
+      "type": "濕巾",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/12276094",
+      "history": [
+        [
+          "2026-12-30",
+          199,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "cos-11079122",
+      "title": "妙妙熊 純水棉柔厚濕巾",
+      "size": "",
+      "count": 80,
+      "packs": 1,
+      "type": "濕巾",
+      "shop": "康是美",
+      "url": "https://shop.cosmed.com.tw/SalePage/Index/11079122",
+      "history": [
+        [
+          "2026-12-30",
+          79,
+          false
+        ]
+      ]
+    }
+  ],
+  "rules": [
+    "https://dosw.gov.taipei/News_Content.aspx?n=ECD24F27761B54C4&s=1423C84690F0CFB5&sms=EBA8590AB15CF80C",
+    "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201612110006&id=28&mcustomize=news_view.jsp&mserno=201309100001&parentpath=0%2C6%2C27",
+    "https://lovebaby.sw.ntpc.gov.tw/assets/%E8%A6%AA%E5%AD%90%E9%A4%A8%E5%85%A5%E9%A4%A8%E9%A0%88%E7%9F%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85.pdf#page=1"
+  ]
+}

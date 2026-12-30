@@ -444,3 +444,37 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [新北市圖三重東區分館親子聖誕劇場與手作](https://atpass.ntpclib.gov.tw/activities/detail?cntId=df61411d3adb454cb39702ef76701e2e&svcId=8e109e8bb57a4b44b21e31c34db87dba)
 - [新北市浮洲非營利幼兒園](https://www.banqiao.ntpc.gov.tw/uploaddowndoc?dis=news&file=news%2F202612010914410.pdf&filedisplay=20261201-01.pdf&flag=doc#page=1)
 - [標準檢驗局召回清單](https://www.bsmi.gov.tw/SafetyGIP/wSite/lp?ctNode=8206&mp=65)
+
+## 2026-12-30｜週末、地圖、查價與網站成效
+
+完整來源按筆保存在 discovery.json 的 url，通用規則在 rules。2026-12-30 查核新北市圖、台北市圖文山分館及天文館公告。鶯歌、新店沿用當日 daily.js 兩則。台北市名冊與新北市 2026 福利手冊按附設標記整理，室內閱讀另查分館頁。售價直接開啟康是美各商品頁核對，4 款售完。未採用折價券或運費。
+
+- https://dosw.gov.taipei/News_Content.aspx?n=ECD24F27761B54C4&s=1423C84690F0CFB5&sms=EBA8590AB15CF80C
+- https://www.ntpc.gov.tw/ch/home.jsp?dataserno=201612110006&id=28&mcustomize=news_view.jsp&mserno=201309100001&parentpath=0%2C6%2C27
+- https://lovebaby.sw.ntpc.gov.tw/assets/%E8%A6%AA%E5%AD%90%E9%A4%A8%E5%85%A5%E9%A4%A8%E9%A0%88%E7%9F%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85.pdf#page=1
+- https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b401a2bb1f0d45deb9bef86d16f57dd2
+- https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=2bc8df01283b4691a101e02aff1a14cd
+- https://www.library.ntpc.gov.tw/KIDS/singlehtml/2282e79138184d328d2e70de42f23318?cntId=1539507993
+- https://www.library.ntpc.gov.tw/Kids/singlehtml/2282e79138184d328d2e70de42f23318?cntId=951556297
+- https://www.gov.taipei/News_Content.aspx?n=9EBB37CB9D211D44&s=A5025F6AFFEF74A1&sms=9D72E82EC16F3E64
+- https://tam.gov.taipei/News_Content.aspx?n=FDDB39DE55129338&s=063376A534972201&sms=E409E76408C56495
+- https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=eca37bf7cd1f4294a701c88d928f2d0a
+- https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=de61b76b45d348eca0f4a62688c9c75b
+- https://www.ntpc.gov.tw/ch/home.jsp?dataserno=2be4079b2940e19d80da245724354d83&id=31
+- https://atpass.ntpclib.gov.tw/activities/detail?cntId=2bb69bbb654b467480ca686a54cdc3df&svcId=8e109e8bb57a4b44b21e31c34db87dba
+- https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MTE15bm05bqm6Ie65YyX5biC56S%2B5pyD5pWR5Yqp55u46Zec56aP5Yip57Ch5LuLLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE2L3JlbGZpbGUvMTQ2NzMvOTU3MjYxNy9mMDI0YzAyZi0yOGJlLTRjZTMtYWEwMy1mNzY5NWE1NTQ5MjAucGRm#page=137
+- https://www.sw.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202605251059560.pdf&filedisplay=2026%E6%96%B0%E5%8C%97%E5%B8%82%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%89%8B%E5%86%8A.pdf&flag=doc#page=97
+- https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=c5ce4004327d4cc6b186029af9f34309
+- https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb%3Bjsessionid%3D742A2D0514FA2B74B556F162D51AE981?branchId=c5ad611b99bf4d9eb9e613cbde6dfa2d
+- https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=480eedf0ee4b442c85726c04abc72ac7
+- https://shop.cosmed.com.tw/SalePage/Index/9973355
+- https://shop.cosmed.com.tw/SalePage/Index/10248133
+- https://shop.cosmed.com.tw/SalePage/Index/9626410
+- https://shop.cosmed.com.tw/SalePage/Index/10095917
+- https://shop.cosmed.com.tw/SalePage/Index/8914985
+- https://shop.cosmed.com.tw/SalePage/Index/9108254
+- https://shop.cosmed.com.tw/SalePage/Index/11709858
+- https://shop.cosmed.com.tw/SalePage/Index/12276094
+- https://shop.cosmed.com.tw/SalePage/Index/11079122
+- https://developers.line.biz/en/docs/line-login/using-line-url-scheme/
+- https://developers.cloudflare.com/web-analytics/

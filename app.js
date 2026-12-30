@@ -57,10 +57,56 @@ function growcard(i){
  const [,age,name,desc]=entries[i]
  return `<article class="growcard"><button class="open" onclick="openCard(${i})"><span class="meta"><span class="chip sky">${icon('grow',15)}${age}</span></span><h3>${name}</h3><p>${desc}</p><span class="ghost">看觀察重點${icon('arrow',16)}</span></button>${favBtn(i)}</article>`
 }
+// Stable public slugs. Keep old identifiers if editorial titles change.
+const cardSlugs={
+ "誰躲在手掌後面？": "card-101",
+ "客廳裡的小樂團": "card-102",
+ "故事說到一半，換你了": "card-103",
+ "咿呀聲小對話": "card-104",
+ "家裡開一間小餐廳": "card-105",
+ "球滾到哪裡了？": "card-106",
+ "輸了遊戲就生氣": "card-107",
+ "一離開視線就哭": "card-108",
+ "一抱寶寶，大寶也要抱": "card-109",
+ "遊戲室要關了，還不肯走": "card-110",
+ "中班孩子正在練習什麼？": "card-111",
+ "托嬰回家，可以觀察哪些小事？": "card-112",
+ "小熊躲在哪一邊？": "card-113",
+ "咿呀回音室": "card-114",
+ "送托時，才放手就哭了": "card-115",
+ "伸手搶大人的食物，先看這三件事": "card-116",
+ "喊名字時，寶寶怎麼回應？": "card-117",
+ "襪子送回家": "card-118",
+ "玩偶要下班了": "card-119",
+ "想拿又拿不到，氣得尖叫": "card-120",
+ "差一個月滿周歲，蜂蜜可以先嘗嗎？": "card-121",
+ "滿一歲前，先整理溝通的小線索": "card-122",
+ "拍手歌，換你接最後一下": "card-123",
+ "翻書找小狗": "card-124",
+ "拿走遙控器就大哭": "card-125",
+ "還沒放手走，要擔心嗎？": "card-126",
+ "周歲回診，把觀察變成問題": "card-127",
+ "客廳裡的小學下課十分鐘": "card-128",
+ "書包偵探，少了哪一樣？": "card-129",
+ "嘴上說想上學，晚上又說不敢去": "card-130",
+ "從起床時間倒推睡覺時間": "card-131",
+ "入學前一週，試走一次早晨流程": "card-132",
+ "「我可以一起玩嗎？」練兩個結局": "card-133",
+ "今晚換你當小老師": "card-134",
+ "一回家就爆氣，還要追問嗎？": "card-135",
+ "上學前常喊肚子痛，週末卻好好的": "card-136",
+ "白天常打瞌睡，先記一週作息": "card-137"
+}
+function cardLink(i){
+ const e=entries[i]
+ if(typeof PublicShare==='undefined')return ''
+ const hotel=e[0]==='親子飯店'
+ return '<div class="public-share">'+PublicShare.buttons(hotel?'hotel-'+e[6]+'.html':'index.html',hotel?'':cardSlugs[e[2]],e[2])+'</div>'
+}
 function openCard(i){
  const [group,,name,desc,notes,url,id]=entries[i]
  const isHotel=group==='親子飯店'
- $('#story').innerHTML=`<div class="dlg-body"><p class="meta">${chips(i)}</p><h2 id="dlg-title">${name}</h2><p class="lead">${desc}</p>`+notes.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')+
+ $('#story').innerHTML=`<div class="dlg-body"><p class="meta">${chips(i)}</p><h2 id="dlg-title">${name}</h2><p class="lead">${desc}</p>${cardLink(i)}`+notes.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')+
  (isHotel?'<p class="medical">行程為編輯建議。設施、費用與年齡限制請以入住日飯店公告為準。</p>':'')+
  (stageGuides.some(s=>s.age===entries[i][1])?'<p class="medical">編輯查核 2026/12/30 · 玩法和對話為示例。若有發展疑慮或已學會的能力退步，請及早詢問兒科醫師。</p>':'')+
  (url?`<div class="links"><a target="_blank" rel="noopener" href="${url}">${isHotel?'查看飯店官方設施說明':'查看參考資料'}${icon('external',16)}</a></div>`:'')+
@@ -168,10 +214,23 @@ function render(){
  schoolsLink.href='schools.html'
  schoolsLink.textContent='學區與入學預測'
  $('.shortcuts').append(schoolsLink)
+ const tools=[['weekend.html','雙北找活動'],['family-map.html','免費親子地圖'],['baby-prices.html','尿布濕巾查價']]
+ for(const [url,label] of tools){
+  const a=document.createElement('a')
+  a.href=url
+  a.textContent=label
+  a.className='discovery'
+  $('.shortcuts').append(a)
+ }
  Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
  daily.bind(page)
+ if(!dialog.open&&location.hash.startsWith("#card-")){
+  const i=entries.findIndex(e=>cardSlugs[e[2]]===location.hash.slice(1))
+  if(i>=0)openCard(i)
+ }
  }
 }
+dialog.onclose=()=>{if(!dialog.open&&location.hash.startsWith('#card-'))history.replaceState(null,'',location.pathname)}
 window.onhashchange=()=>{dialog.close();filter='全部';render();if(!location.hash.startsWith('#today'))scrollTo(0,0)}
 render()
 

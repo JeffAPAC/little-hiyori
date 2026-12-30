@@ -45,3 +45,7 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 ## 2026-12-30 地方育兒福利
 
 從首頁「育兒政策」查詢各地福利。選縣市、年齡可縮小結果，16 縣市增修 54 張福利卡及托育窗口，逐項來源見 SOURCES.md。
+
+## 2026-12-30｜週末、地圖、查價與網站成效
+
+[雙北活動](weekend.html) · [親子館地圖](family-map.html) · [用品價格](baby-prices.html)。編輯 discovery.json 後跑 `node generate-discovery.cjs`、`node check.cjs`。分享功能使用 share.js。Cloudflare Web Analytics 只在 Pages 發佈目錄加入，操作見 [成效與維護](OPERATIONS.md)。

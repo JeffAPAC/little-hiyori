@@ -20,6 +20,7 @@ jobs:
           for file in *.png *.avif *.woff2; do
             if test -f "$file"; then cp "$file" _site/; fi
           done
+          node publish-metrics.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

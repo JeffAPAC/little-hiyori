@@ -39,7 +39,7 @@ const Daily=(function(){
  const end=day((7-now.getUTCDay())%7),start=day((7-now.getUTCDay())%7-1)
  const rows=events.filter(([i,d,t,e,,,limit])=>local(i)&&d>=start&&d<=end&&d+'T'+e>stamp&&(!limit||fits(15,20)))
  const list=places.filter(([i])=>local(i))
- return `<h2>${start.slice(5)} ～ ${end.slice(5)} · ${f.towns[f.city]||'全台'}</h2>
+ return `<div class="band"><a href="weekend.html">搜尋雙北週末活動 →</a>　<a href="family-map.html">看免費親子館地圖 →</a></div><h2>${start.slice(5)} ～ ${end.slice(5)} · ${f.towns[f.city]||'全台'}</h2>
  ${grid(rows.map(([i,d,t,e,n,u,limit])=>tile(f.towns[i]+' · '+d+' '+t+'–'+e,n,`<p>${limit||'請先確認適齡與報名方式'}</p>${link(u,'查場次')}`)))}
  <p id="feedState" role="status">正在查詢文化部親子場次…</p><div class="tiles" id="feedList" data-start="${start}" data-end="${end}" data-now="${stamp}"></div>
  ${link('https://data.gov.tw/dataset/6014','文化部親子活動開放資料')}<h2>親子景點與地圖</h2><p>依縣市列出候選地點。帶兩寶出門前，先問能否由一位大人陪同入場。</p>
@@ -123,7 +123,7 @@ const Daily=(function(){
  }
  const field=(label,v='')=>`<label>${label}<input type="number" step="any" min="0" value="${v}" required></label>`
  function compare(){
- return `<h2>用品單價比較</h2><p>同款、同尺寸一起比。輸入折扣後含運總額，月費以 30 天平均用量估算，不含整包進位。</p>
+ return `<div class="band"><a href="baby-prices.html">查尿布與濕巾的每片價格、歷次紀錄 →</a></div><h2>用品單價比較</h2><p>同款、同尺寸一起比。輸入折扣後含運總額，月費以 30 天平均用量估算，不含整包進位。</p>
  <section id="prices">${field('每天使用量（片）',6)}${grid(['A','B'].map(k=>tile('用品 '+k,'整筆訂單',field('實付金額（元）')+field('總片數'))))}<output aria-live="polite"></output></section>
  <h2>托嬰與幼兒園月費</h2><p>學期雜費先除以月數。若報價已扣補助，補助欄填 0。</p>
  <section id="fees">${grid(['A','B'].map(k=>tile('機構 '+k,'每月支出',field('月費（元）')+field('餐費、延托及雜費',0)+field('尚未扣除的補助',0))))}<output aria-live="polite"></output></section>
