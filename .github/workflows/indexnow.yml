@@ -1,16 +1,41 @@
-# 每次 GitHub Pages 發佈完成後，把 sitemap.xml 裡的網址送給 IndexNow（Bing 等搜尋引擎）。
-# 只在 repo 根目錄有 CNAME（已接上 kidlabtw.com）時才送。金鑰檔是根目錄的 166a1b896da9e0739d87d55574f37526.txt。
-name: IndexNow
+name: Deploy Pages and notify IndexNow
 on:
-  page_build:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: indexnow
-  cancel-in-progress: true
+  group: kidlabtw-pages
+  cancel-in-progress: false
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node check.cjs
+          mkdir _site
+          cp *.html *.css *.js *.svg *.webp *.jpg *.xml *.txt CNAME _site/
+          for file in *.png *.avif *.woff2; do
+            if test -f "$file"; then cp "$file" _site/; fi
+          done
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://kidlabtw.com/
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@v4
   notify:
+    needs: deploy
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,7 +45,8 @@ jobs:
         run: |
           if [ ! -f CNAME ]; then echo "No CNAME yet, skip"; exit 0; fi
           HOST=$(tr -d ' \r\n' < CNAME)
-          sleep 60
+          test "$HOST" = kidlabtw.com
+          curl -fsS --retry 5 --retry-all-errors "https://$HOST/$KEY.txt" | grep -Fx "$KEY"
           URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | jq -R . | jq -sc .)
           BODY=$(jq -nc --arg h "$HOST" --arg k "$KEY" --argjson u "$URLS" '{host:$h,key:$k,keyLocation:("https://"+$h+"/"+$k+".txt"),urlList:$u}')
           echo "$BODY"
