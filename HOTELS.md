@@ -1,6 +1,6 @@
 # 親子飯店研究室維護手冊
 
-正式網址 https://jeffapac.github.io/little-hiyori/hotels.html
+正式網址 https://kidlabtw.com/hotels.html
 
 ## 讀者與取捨
 
