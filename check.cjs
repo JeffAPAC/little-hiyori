@@ -109,6 +109,11 @@ console.log('OK',welfareCards.length,'local welfare cards')
 // 學區頁使用同一組設籍人口推算靜態表與互動結果。
 {
  const page=read('schools.html')
+ assert(page.indexOf('id="outlook"')<page.indexOf('<details'))
+ assert(page.includes('<details id="method"><summary>怎麼預測？</summary>'))
+ assert(!/<select\b|試算|id="(?:calculator|schoolPick|byear|period|schoolResult|tools)"/.test(page))
+ assert(!/<details[^>]+ open\b/.test(page))
+ for(const m of read('schools.js').matchAll(/\bel\('([\w-]+)'\)/g))assert(page.includes('id="'+m[1]+'"'),m[1])
  new vm.Script(read('schools.js'))
  for(const file of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
