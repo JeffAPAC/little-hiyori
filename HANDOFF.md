@@ -94,3 +94,7 @@ schools.html 的 #outlook 為主表，#schools 留存春季明細，115 異動�
 報導總覽沿用 weekly.html，首頁 app.js 保留 issues 週報陣列，日報及月報各有獨立入口。日報檔名 daily-YYYY-MM-DD.html，月報 monthly-YYYY-MM.html 依觀察月份命名。本次刊出 12/30 日報與 11 月回顧。下期保留歷史頁，更新總覽、首頁、RSS、sitemap、llms 與來源。日報及月報排程同樣只整理草稿，本次僅授權這兩篇刊登。
 
 app.js 的 reports() 同時用於分齡首頁與一般首頁，出刊時兩種首頁都要檢查。
+
+## 2026-12-30｜手機版與桌面驗收
+
+飯店頁三項摘要在 400px 以下改用三欄，日期欄較寬。測試入口見 tests/README.md。測試輸出不要提交，正式站部署維持原流程。

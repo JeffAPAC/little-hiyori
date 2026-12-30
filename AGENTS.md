@@ -25,3 +25,7 @@
 ## 2026-12-30 地方育兒福利
 
 地方福利的逐項查核紀錄見 SOURCES.md。網頁欄位和 16 地區的托育入口由 check.cjs 檢查。
+
+## 2026-12-30｜手機版與桌面驗收
+
+介面變更先讀 DESIGN.md 和 tests/README.md，保留相同寬度的前後截圖。執行 node check.cjs 及 node tests/ui.cjs。註明版本、未測平台與外連檢查範圍。

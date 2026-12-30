@@ -8,6 +8,11 @@
 .lab-facts{display:flex;gap:10px;margin:0}
 .lab-facts div{display:flex;flex-direction:column-reverse;align-items:flex-start;min-width:92px;padding:12px 16px;border-radius:var(--r-m);background:var(--card);border:1px solid var(--green-100)}
 .lab-facts dd{margin:0;font-size:26px;font-weight:800;line-height:1.1;color:var(--green);font-variant-numeric:tabular-nums}
+@media(max-width:400px){
+ .lab-facts{width:100%;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:6px}
+ .lab-facts div{min-width:0;padding:12px 4px;align-items:center}
+ .lab-facts dd{font-size:clamp(20px,6vw,24px)}
+}
 .lab-facts dt{font-size:13px;font-weight:700;color:var(--ink-3);margin-top:4px}
 
 /* Finder: search + filters. Sticky on wide screens only, so phones keep the reading space. */

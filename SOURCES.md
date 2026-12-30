@@ -444,3 +444,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [新北市圖三重東區分館親子聖誕劇場與手作](https://atpass.ntpclib.gov.tw/activities/detail?cntId=df61411d3adb454cb39702ef76701e2e&svcId=8e109e8bb57a4b44b21e31c34db87dba)
 - [新北市浮洲非營利幼兒園](https://www.banqiao.ntpc.gov.tw/uploaddowndoc?dis=news&file=news%2F202612010914410.pdf&filedisplay=20261201-01.pdf&flag=doc#page=1)
 - [標準檢驗局召回清單](https://www.bsmi.gov.tw/SafetyGIP/wSite/lp?ctNode=8206&mp=65)
+
+## 2026-12-30｜手機版與桌面驗收
+
+本次只調整版面及測試，使用站內既有資料及虛構試算值。未新增報價、福利或育兒主張，未更動內容查核日期。
