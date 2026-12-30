@@ -215,3 +215,11 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - yun 土舍雙人房｜兩大一小一幼（通路快照）5999／8799。團購銷售 2026/12/30–2027/1/5。以 2027 年 3 月一般週三及週六試算。平日贈一童，週六 7,499 加 5 歲床墊含早 1,300，9 個月不佔床；訂前確認贈送及加人條件。 [依據1](<https://bobowin.blog/p4370/>) [依據2](<https://bobowin.blog/wp-content/uploads/20261228213353_0_7b60f6.jpg>)
 - shihmen 高級家庭房｜市府員工特約（歷史價）5300／5900。2026 桃園市政府員工合約限定，須出示識別證。含四客早餐，週六加 600，暑假假日加 1,200。一般旅客不可套用。 [依據1](<https://ws.tycg.gov.tw/Download.ashx?n=MTE15bm05pys5bqc5ZOh5bel5Y2h54m557SE5ZWGKDExMTjkuIrnt5opLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUxL3JlbGZpbGUvMTQ5NjMvMTIxODAyOS82N2JlODgxZi0yZjgwLTQyMzUtYTg2My04ODc2N2RiNTQzNWYucGRm#page=7>)
 - sofun 松好家庭房｜松生活含早餐（歷史價）4390／5445。2026 下半年官網優惠表，週一至四對週六，週五、日 4,590，連假 5,645。入住只至 2026/12/31，無法再用這組價安排未來週六。 [依據1](<https://www.sofun-hotel.tw/post/%E3%80%90%E6%9D%BE%E7%94%9F%E6%B4%BB%E3%80%912026%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%84%AA%E6%83%A0-%E4%B8%80%E6%B3%8A%E4%B8%80%E9%A3%9F%E5%B0%88%E6%A1%88>) [依據2](<https://static.wixstatic.com/media/a8b8f4_ede7b5ba298347d283b0ef1f0f32412f~mv2.png>)
+
+
+## 2026-12-30｜政策分齡與地區篩選
+
+查核 2026/12/30。地方送托依[我的 E 政府](https://www.gov.tw/News_Content_26_635581)列舉六市，未估地方核發金額。
+- [幼兒學前特別扣除額](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/pblqYlB)
+- [兒童預防保健 9 次](https://www.hpa.gov.tw/5020/19967/n)
+- [塗氟年齡修正](https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html)

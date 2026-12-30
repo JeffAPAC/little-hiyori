@@ -131,9 +131,9 @@ function inner(){
 }
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
- const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
+ const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
  $('#nav').innerHTML=top.map(([k,v,h])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${v}</a>`).join('')
- const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
+ const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['benefits','政策','benefits.html','coin'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
  $('#tabbar').innerHTML=tabs.map(([k,v,h,g])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${icon(g,22)}<span>${v}</span></a>`).join('')
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
