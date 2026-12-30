@@ -30,7 +30,7 @@
  .finder-filters{gap:8px;margin-top:10px}
 }
 
-@media(max-width:420px){.finder-row #budget span{display:none}}
+@media(max-width:420px){.finder-row #budget .opt{display:none}}
 
 /* Results */
 .results-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px}

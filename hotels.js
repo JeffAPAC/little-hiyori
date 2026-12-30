@@ -41,7 +41,7 @@ function card(h){
 function render(){
  $('#areas').innerHTML=regions.map(x=>`<button data-area="${x}" aria-pressed="${area===x}" class="${area===x?'active':''}">${x}${x==='全部'?'':` <small>${hotels.filter(h=>h.region===x).length}</small>`}</button>`).join('')
  $('#needs').innerHTML=Object.entries(filters).map(([k,v])=>`<button data-filter="${k}" aria-pressed="${need===k}" class="${k===need?'active':''}">${icon(filterIcon[k],16)}${v}</button>`).join('')
- $('#budget').innerHTML=icon('calc',18)+'<span>住宿費</span>試算'
+ $('#budget').innerHTML=icon('calc',18)+'<span><span class="opt">住宿費</span>試算</span>'
  $('#cmpbar').hidden=!chosen.length
  $('#cmpcount').textContent='比較清單 '+chosen.length+'/3'
  $('#cmpnames').textContent=chosen.map(id=>get(id).name).join('、')
