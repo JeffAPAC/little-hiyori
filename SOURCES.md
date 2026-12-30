@@ -495,3 +495,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-30｜116 學年逐校試算
 
 [松山區公所圖 3](https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTEz5bm05oCn5Yil5YiG5p6Q5aCx5ZGKLeiHuuWMl%2BW4guadvuWxseWNgOmHjemZveemrumHkeiHtOmAgeS5i%2BaAp%2BWIpeWIhuaekC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzI0L3JlbGZpbGUvMTM4MjkvMTM0MTAzLzJmMTdjM2RjLWFmZWQtNDRjZC05MmYwLTAxMzIxMTgyYjI2ZC5wZGY%3D#page=8) 2019～2021 出生數 1488、1312、1181，116 指數 89.3。其餘行政區來源 07～14。以 1 比 2 加權。三次審查、當年額滿、近年曾列及三年未列的 85、100、110、120 為編輯假設，非政府標準或實證機率。額外遷入、選校與實收名額預設變化均為零，僅供情境模擬。
+
+## 2026-12-30｜學區結果優先
+
+預測仍採原 22 筆來源及原基準，無新增變因或更動歷史值。保留人口表及 CSV，移除互動試算。
