@@ -17,7 +17,7 @@ const Daily=(function(){
  <h2>今天陪孩子做一件事</h2>${grid(steps().map(stepCard))}
  ${ids.length?'<h2>陪玩、情緒與成長</h2>'+grid(ids.map(card)):''}
  <h2>附近的親子飯店</h2><p>依縣市列出，適齡與陪同限制請逐館確認。</p>${stays.length?grid(stays.slice(0,3).map(card)):'這個縣市還沒有收錄飯店。'}
- <p><a href="hotels.html">查飯店與比較費用（${stays.length}）</a>　<a href="weekly.html">育兒週報</a></p>`)
+ <p><a href="hotels.html">查飯店與比較費用（${stays.length}）</a>　<a href="weekly.html">全部育兒報導</a></p>`)
  }
  const places=[
  [0,'士林區','臺北市立兒童新樂園','先選一項想玩的設施，再查身高與陪同規定。','https://www.tad.gov.tw/m1.aspx?id=A12-00382&sNo=0001090'],
