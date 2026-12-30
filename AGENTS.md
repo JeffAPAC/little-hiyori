@@ -17,3 +17,7 @@
 
 
 單館頁、價格及家長專題由 generate-hotels.cjs 產生。不得直接改產出檔。維護 hotel-research.json 時逐項重查來源、區分公告與歷史價格，保留親子補助等其他專題的入口。勿將作者帳號、照片、兒童姓名或私人報價提交到 GitHub。
+
+## 2026-12-30｜周歲與入學前後
+
+調整 stageGuides 時保留 family.js 的年齡及政策索引。檢查 check-family.cjs 的單齡與兩寶案例，以及首頁、週報、健康頁連結。

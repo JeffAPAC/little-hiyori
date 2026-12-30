@@ -79,19 +79,21 @@ const Daily=(function(){
 
  const milestones='https://www.cdc.gov/act-early/milestones/index.html'
  const nutrition='https://mammy.hpa.gov.tw/Articles/30/3628'
+ const toStep=s=>[s.idx,s.idx,s.title,s.cards[0][1],s.cards[0][2],s.cards[0][4],s.code]
  const guide=[
  [0,0,'孕期','下次產檢前','把最想問的三個問題寫進手冊，跟陪診者約好誰記錄回覆。','https://www.hpa.gov.tw/1142/ebc'],
  [1,3,'出生到 2 個月','輪班交接','交班時說明上一次餵食、換尿布時間和想詢問醫師的事。','https://www.nhs.uk/best-start-in-life/'],
  [4,6,'3～5 個月','跟著寶寶的聲音','面對面模仿一聲咿呀，停下來等寶寶回應。轉頭時先休息。',milestones],
  [7,9,'6～8 個月','共讀一張圖','指著書上的動物說出名字，等孩子看完再翻頁。',milestones],
- [10,12,'9～11 個月','一起找聲音','輪流輕拍自己的膝蓋，聽一聽寶寶有沒有回應。',milestones],
- [13,13,'1 歲','收玩具也能說話','先示範把大布偶放進籃子，再邀孩子一起做。',milestones],
+ [10,10,'9 個月','一起找聲音','輪流輕拍自己的膝蓋，聽一聽寶寶有沒有回應。',milestones,'baby'],
+ ...stageGuides.filter(s=>s.idx<=13).map(toStep),
  [14,14,'2 歲','讓孩子選一件事','睡前拿兩本繪本，讓孩子選今晚想讀的那本。',milestones],
  [15,16,'3～4 歲','練習輪流','假裝開商店，買完一件東西就交換店員和客人的角色。',milestones],
- [17,18,'5 歲到入學前','排練上學的早晨','陪孩子把水壺和手帕放進書包，再請他說說到了學校怎麼找出來。','https://www.nhs.uk/best-start-in-life/'],
- [19,23,'學齡期','討論家庭約定','一起決定一段全家放下手機的時間，試一週再調整。','https://www.healthychildren.org/English/Pages/default.aspx']]
+ [17,17,'5 歲','排練上學的早晨','陪孩子把水壺和手帕放進書包，再請他說說到了學校怎麼找出來。','https://www.nhs.uk/best-start-in-life/','kid'],
+ ...stageGuides.filter(s=>s.idx>=18).map(toStep),
+ [20,23,'7 歲以上','討論家庭約定','一起決定一段全家放下手機的時間，試一週再調整。','https://www.healthychildren.org/English/Pages/default.aspx']]
  const steps=()=>guide.filter(([a,b])=>fits(a,b))
- const stepCard=([,,k,t,s,u])=>tile(k,t,`<p>${s}</p>${link(u,'延伸閱讀')}`)
+ const stepCard=([,,k,t,s,u,code])=>tile(k,t,`<p>${s}</p>${code?'<a href="#'+code+'">陪玩、情緒與成長提醒 →</a>　':''}${link(u,'延伸閱讀')}`)
  const allGuide=()=>grid(steps().map(stepCard))+(f.a?'<details><summary>查看其他階段，含孕期</summary>'+grid(guide.filter(x=>!steps().includes(x)).map(stepCard))+'</details>':'')+'<p>這些是親子互動提案，不用來評分。若有發展疑慮或失去已學會的能力，請及早與兒科醫師討論。</p>'
  const windows=[[1,2,'出生滿 2 週～2 個月'],[3,4,'2～4 個月'],[5,6,'4～6 個月'],[7,12,'6～12 個月'],[13,13,'1～1 歲半、1 歲半～2 歲（兩個時段）'],[14,14,'2～3 歲'],[15,16,'3～5 歲'],[17,19,'5～未滿 7 歲']]
  function health(){
@@ -101,6 +103,7 @@ const Daily=(function(){
  ${grid([tile('接種紀錄','核對疫苗','<p>把手冊上的接種紀錄與時程表核對，漏接種時詢問院所如何安排。</p>'+link('https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA','疾管署時程表')),
  ...(list.length?[tile('未滿 7 歲','發展篩檢','<p>記下孩子最近會做的一件事與一個疑問，預約時詢問可否同時做篩檢。</p>'+link('https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858','國健署')),
  tile('牙齒照護','確認上次塗氟日期','<p>詢問牙科下次可預約日期及補助資格。</p>'+link('https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html','衛福部'))]:[])])}
+ ${grid(stageGuides.filter(s=>fits(s.idx,s.idx)).map(s=>tile(s.title,s.cards[3][1],'<p>'+s.cards[3][2]+'</p><a href="#'+s.code+'">看這個階段的提醒 →</a>')))}
  <h2>預約行事曆</h2><p>自行選擇已約好的日期，下載後匯入個人行事曆。網站不會主動推播。</p>
  <div class="flow"><label>項目<select id="visit"><option>兒童健檢</option><option>疫苗門診</option><option>牙科</option><option>發展篩檢</option></select></label><label>預約日期<input id="when" type="date" required></label><button id="ics">產生行事曆檔</button></div><p id="exportDate" aria-live="polite"></p>
  ${fits(1,12)?`<h2>副食品 · 這週試什麼？</h2><p>以下是已開始副食品的餐點靈感，非完整營養處方。早產、吞嚥或過敏問題請先問醫療人員。讓孩子坐直，全程由大人看顧，依吞嚥能力調整質地。新食材一次只試一種。</p>

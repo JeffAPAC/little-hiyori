@@ -249,3 +249,18 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858
 - https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html
 - https://newpopstrategy.ndc.gov.tw/Content_List.aspx?n=037B62BDF209AD6D
+
+## 2026-12-30｜周歲與入學前後
+
+- [CDC 9 個月](https://www.cdc.gov/act-early/milestones/9-months.html)
+- [CDC 1 歲](https://www.cdc.gov/act-early/milestones/1-year.html)
+- [CDC 噎食預防](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)
+- [CDC 未滿周歲飲食限制](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
+- [NHS 分離焦慮](https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/)
+- [國健署兒童發展篩檢](https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858)
+- [臺北市小一入學準備](https://www.bjps.tp.edu.tw/p/406-1000-3101%2Cr13.php?Lang=zh-tw)
+- [CDC 6～8 歲教養](https://stacks.cdc.gov/view/cdc/155268/cdc_155268_DS1.pdf#page=1)
+- [CDC 睡眠時數與習慣](https://www.cdc.gov/sleep/about/index.html)
+- [美國兒科學會 上學焦慮及就醫](https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx)
+
+10、11 個月為兩個觀察時點之間的編輯選題。遊戲、對話和家庭作息範例為本站撰寫。
