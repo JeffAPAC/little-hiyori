@@ -41,6 +41,10 @@ const hotels = [
       [
         "時段異本",
         "https://hsinchu.lakeshore.com.tw/wp-content/uploads/sites/12/2026/01/%E5%AE%98%E7%B6%B2%E6%96%B0%E5%A2%9EQA%E9%A0%81%E9%9D%A2-%E5%8D%A1%E6%A8%82%E6%AC%A1%E5%85%83.pdf#page=1"
+      ],
+      [
+        "停車問答",
+        "https://hsinchu.lakeshore.com.tw/bucket/QA#page=2"
       ]
     ],
     "points": [
@@ -51,8 +55,12 @@ const hotels = [
       null,
       null,
       3,
-      null
-    ]
+      5
+    ],
+    "proof": "卡樂次元搭配積木島，午間清潔離場後再玩。",
+    "evidence": {
+      "7": "飯店停車場免收費，先看所在館別。"
+    }
   },
   {
     "id": "magi",
@@ -76,6 +84,10 @@ const hotels = [
       [
         "分齡設施",
         "https://magiresort.com/"
+      ],
+      [
+        "童遊家庭房",
+        "https://magiresort.com/zh-Hant/room/401"
       ]
     ],
     "points": [
@@ -84,10 +96,14 @@ const hotels = [
       null,
       15,
       null,
-      null,
+      5,
       null,
       null
-    ]
+    ],
+    "proof": "電動車道和互動球池可分兩段，0–2 歲另有遊樂室。",
+    "evidence": {
+      "5": "童遊家庭房列 6 歲起加人含早餐方案，中班餐費另問。"
+    }
   },
   {
     "id": "royal",
@@ -95,7 +111,7 @@ const hotels = [
     "area": "礁溪",
     "name": "礁溪老爺酒店",
     "title": "想退房再玩一下午，這間最有餘裕",
-    "baby": "未見專屬爬行區規則。先問圖書館能否推車入內。",
+    "baby": "精緻老爺套房可預約嬰兒床。尚未核實 9 個月專區。",
     "kid": "遊戲室要穿襪，另有圖書館及需事先確認的手作活動。",
     "adult": "先問遊戲室能否抱嬰兒陪同。手作時若需大人動手，提前安排輪班。",
     "time": "11:00 前退房。圖書館 24 小時開放，活動場次另計。",
@@ -115,18 +131,28 @@ const hotels = [
       [
         "育樂設施",
         "https://www.hotelroyal.com.tw/zh-tw/chiaohsi/facility/1074"
+      ],
+      [
+        "精緻老爺套房",
+        "https://www.hotelroyal.com.tw/zh-tw/chiaohsi/Rooms/830"
       ]
     ],
     "points": [
       20,
-      null,
+      8,
       10,
       15,
       null,
-      null,
+      5,
       3,
-      null
-    ]
+      5
+    ],
+    "proof": "先在兒童區玩，再到圖書館選書，手作另問名額。",
+    "evidence": {
+      "1": "精緻老爺套房可預約嬰兒床。",
+      "5": "該套房達兒童門檻的不佔床加價含早晚餐，5 歲也要核對 115 公分門檻。",
+      "7": "套房頁列免費停車。"
+    }
   },
   {
     "id": "yehliu",
@@ -134,7 +160,7 @@ const hotels = [
     "area": "萬里",
     "name": "薆悅酒店野柳渡假館",
     "title": "提早到也能玩，退房後還有一小時",
-    "baby": "先確認二館遊戲屋是否有獨立軟墊區及推車停放點。",
+    "baby": "可借嬰兒床或床圍，每房一組，二選一。尚未核實 9 個月專區。",
     "kid": "二館一樓 Ocean Land 有航海主題遊戲屋。",
     "adult": "家長須陪同、脫鞋穿襪。問清楚一館還卡時，兩寶如何一起進出。",
     "time": "入住日 13:00 可先登記。平常分 09:30–12:00、13:00–18:00、18:30–22:00。",
@@ -155,18 +181,28 @@ const hotels = [
       [
         "入住問答",
         "https://yehliu.inhousehotel.com/qa/"
+      ],
+      [
+        "入住與停車",
+        "https://yehliu.inhousehotel.com/information/"
       ]
     ],
     "points": [
       10,
-      null,
+      8,
       null,
       15,
       null,
       null,
       5,
-      null
-    ]
+      5
+    ],
+    "proof": "遊戲屋可分入住日與翌日兩輪，提早登記與退房後的開放時段不同。",
+    "evidence": {
+      "1": "可借嬰兒床或床圍，每房一組，二選一。",
+      "6": "13:00 可先登記使用兒童設施，退房日 09:30–12:00 可使用。",
+      "7": "有房客專用免費停車，雨天先確認下車位置。"
+    }
   },
   {
     "id": "fame",
@@ -174,33 +210,49 @@ const hotels = [
     "area": "龍潭",
     "name": "名人堂花園大飯店",
     "title": "從大型積木玩到迷你廚房",
-    "baby": "未見 0 歲分區規定，先問能否在親子館內抱嬰陪玩。",
+    "baby": "雙人房頁列限量嬰兒床可預約。尚未核實 9 個月專區。",
     "kid": "童樂空間有大型積木和蜂巢爬梯，親子館有迷你廚房。",
     "adult": "未滿 12 歲須家長陪同。帶防滑襪，打擊場另須運動鞋。",
-    "time": "08:00–22:00，12:00–14:00 清潔。",
+    "time": "08:00–22:00，12:00–14:00 清潔。享饗食旅專案可於 14:00 辦理手續後先用休閒設施，退房後不能用。",
     "late": "",
     "plan": "先玩積木，午間清場去用餐。午後再開小廚房，若寶寶想睡就回房。",
     "fee": "官網列房客專屬，非住客另有一日券，先確認球具費。",
     "flags": [
-      "half"
+      "half",
+      "early"
     ],
     "checked": "2026-12-30",
     "sources": [
       [
         "兒童俱樂部",
         "https://hotel.fhgh.com.tw/fac-detail/kidsclub/"
+      ],
+      [
+        "雙人房條件",
+        "https://hotel.fhgh.com.tw/room-detail/2s/"
+      ],
+      [
+        "享饗食旅專案",
+        "https://hotel.fhgh.com.tw/news-detail/2MealsPackage2026/"
       ]
     ],
     "points": [
       20,
-      null,
+      8,
       null,
       15,
       null,
-      null,
-      null,
-      null
-    ]
+      5,
+      3,
+      5
+    ],
+    "proof": "積木、爬梯和迷你廚房可輪流玩，12:00–14:00 清潔。",
+    "evidence": {
+      "1": "雙人房頁列限量嬰兒床可預約。",
+      "5": "未滿 6 歲不佔床含早餐一份，另問第二名兒童。",
+      "6": "限享饗食旅專案，14:00 起辦手續可用設施，退房後不可用。",
+      "7": "每房一輛車免費。"
+    }
   },
   {
     "id": "south",
@@ -238,7 +290,9 @@ const hotels = [
       null,
       null,
       null
-    ]
+    ],
+    "proof": "Dino 親子館把車道和扮演遊戲分開玩，中午安排回房。",
+    "evidence": {}
   },
   {
     "id": "regent",
@@ -348,7 +402,7 @@ const hotels = [
     "time": "依休閒公告及 POPA 場次，兩區分別確認。",
     "late": "",
     "plan": "先玩三樓益智遊具，回房小睡，再依票種決定要不要去 POPA。",
-    "fee": "一般遊戲區收費依專案，另問 POPA 是否含門票和陪同費。",
+    "fee": "福容假期含三樓兒童遊戲室，POPA 另問票價及陪同費。",
     "flags": [
       "half"
     ],
@@ -361,6 +415,14 @@ const hotels = [
       [
         "POPA",
         "https://www.fullon-hotels.com.tw/fw/tw/fac-detail/344/"
+      ],
+      [
+        "體能館與停車",
+        "https://www.fullon-hotels.com.tw/fw/tw/news-detail/2762/"
+      ],
+      [
+        "福容假期",
+        "https://www.fullon-hotels.com.tw/fw/tw/news-detail/2783__2/"
       ]
     ],
     "points": [
@@ -369,10 +431,15 @@ const hotels = [
       null,
       15,
       null,
+      5,
       null,
-      null,
-      null
-    ]
+      5
+    ],
+    "proof": "三樓益智遊具和 POPA 迷宮可分兩段，先核對不同區的票。",
+    "evidence": {
+      "5": "福容假期加人含早餐，115–150 公分每人加 990 元。",
+      "7": "入住期間房客免費停車。"
+    }
   },
   {
     "id": "fulong",
@@ -380,7 +447,7 @@ const hotels = [
     "area": "貢寮",
     "name": "福容大飯店福隆店",
     "title": "雨天留在館內玩積木、看書",
-    "baby": "未列嬰兒地墊區，先問能否同入圖書區。",
+    "baby": "旅館區豪華房可預約嬰兒床，主題房需另確認。尚未核實 9 個月專區。",
     "kid": "一樓遊戲室有遊戲、積木與圖書區。",
     "adult": "6 歲以下需至少一名父母或監護人陪同。親子皆穿襪，飲食留在外面。",
     "time": "遊戲室 08:00–22:00。",
@@ -395,18 +462,32 @@ const hotels = [
       [
         "遊戲室規則",
         "https://www.fullon-hotels.com.tw/fl/tw/fac-detail/gamingroom/"
+      ],
+      [
+        "旅館區豪華房",
+        "https://www.fullon-hotels.com.tw/fl/tw/room/executive/"
+      ],
+      [
+        "主題房專案",
+        "https://www.fullon-hotels.com.tw/fl/tw/news-detail/KidsFantasyIsland_2027/"
       ]
     ],
     "points": [
       20,
-      null,
+      8,
       10,
       15,
       null,
+      5,
       null,
-      null,
-      null
-    ]
+      5
+    ],
+    "proof": "積木、遊戲與圖書區可動靜交替。6 歲以下須有家長或監護人陪同。",
+    "evidence": {
+      "1": "旅館區豪華房可預約嬰兒床，主題房需另確認。",
+      "5": "2027 親子專案含一份兒童早餐與晚餐，額外免費幼童不含餐。",
+      "7": "豪華房列免費停車，車位有限，限高 2 米。"
+    }
   },
   {
     "id": "silks",
@@ -440,7 +521,9 @@ const hotels = [
       null,
       null,
       null
-    ]
+    ],
+    "proof": "雨天改問八樓賽車廊道，九樓好樂窩有讀物與小滑梯。先確認當月表。",
+    "evidence": {}
   },
   {
     "id": "dance",
@@ -527,6 +610,10 @@ const hotels = [
       [
         "喜波波樂園",
         "https://www.sheraton-hsinchu.com/zh-tw/websev?cat=page&id=34"
+      ],
+      [
+        "交通與停車",
+        "https://www.sheraton-hsinchu.com/zh-tw/websev?cat=contact"
       ]
     ],
     "points": [
@@ -537,8 +624,12 @@ const hotels = [
       null,
       null,
       null,
-      null
-    ]
+      5
+    ],
+    "proof": "波波冒險與夢幻島閱讀分兩段，週二至四先核對休館例外。",
+    "evidence": {
+      "7": "住客每日每房免費一車。"
+    }
   },
   {
     "id": "leo",
@@ -580,7 +671,7 @@ const hotels = [
     "area": "礁溪",
     "name": "川湯春天溫泉酒店旗艦館",
     "title": "想少帶行李，又有室內球池",
-    "baby": "嬰兒遊戲床、浴盆、奶瓶消毒器可預約免費借用。",
+    "baby": "先前資料列有遊戲床、浴盆和消毒器，本輪原頁無法重開，請訂房前確認。",
     "kid": "卡茲童樂園有球池滑梯和互動遊戲，先問卡丁車身高門檻。",
     "adult": "問推車停放處與能否抱嬰陪大寶進區。",
     "time": "遊戲區當日場次待問。",
@@ -595,18 +686,24 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.chuang-tang.com.tw/family-hotel-hot-spring-bathing/"
+      ],
+      [
+        "卡茲童樂園",
+        "https://www.chuang-tang.com.tw/katz-playground/"
       ]
     ],
     "points": [
       20,
-      8,
+      null,
       null,
       15,
       null,
       null,
       null,
       null
-    ]
+    ],
+    "proof": "卡茲官網列海底世界與塗鴉區，賽車另有門檻。詳細場次待核。",
+    "evidence": {}
   },
   {
     "id": "mu",
@@ -661,6 +758,10 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.suao.rslhotel.com/fac/other-facility/"
+      ],
+      [
+        "直訂權益",
+        "https://www.suao.rslhotel.com/news-detail/direct-booking-privileges/"
       ]
     ],
     "points": [
@@ -669,10 +770,15 @@ const hotels = [
       10,
       15,
       null,
+      5,
       null,
-      null,
-      null
-    ]
+      5
+    ],
+    "proof": "二樓遊戲室先玩玩具再讀童書，先確認重入規則。",
+    "evidence": {
+      "5": "直訂一泊朝食，4–12 歲加住含早餐，未滿 4 歲餐食另問。",
+      "7": "直訂禮遇列房客免費停車。"
+    }
   },
   {
     "id": "fourpoints",
@@ -680,7 +786,7 @@ const hotels = [
     "area": "礁溪",
     "name": "宜蘭礁溪福朋喜來登酒店",
     "title": "愛搭積木的孩子，記得避開中午清場",
-    "baby": "先問有沒有與小積木分開的軟墊區。",
+    "baby": "可免費預約嬰兒床、澡盆和消毒鍋。尚未核實 9 個月專區。",
     "kid": "Fun 樂園有發光積木牆、球池及可借桌遊。",
     "adult": "兒童要有成人陪同，入場穿襪。",
     "time": "08:30–12:00、13:00–21:30，中午清潔一小時。",
@@ -695,18 +801,32 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.fourpointsbysheraton-jiaoxi.com/fac-detail/Fun_Paradise/"
+      ],
+      [
+        "住宿須知",
+        "https://www.fourpointsbysheraton-jiaoxi.com/booking/"
+      ],
+      [
+        "冬日恬靜假期",
+        "https://www.fourpointsbysheraton-jiaoxi.com/news-detail/SP-winter2026/"
       ]
     ],
     "points": [
       20,
-      null,
+      8,
       null,
       15,
       null,
+      5,
       null,
-      null,
-      null
-    ]
+      5
+    ],
+    "proof": "發光積木牆與桌遊可分兩輪，12:00–13:00 清潔。",
+    "evidence": {
+      "1": "可免費預約嬰兒床、澡盆和消毒鍋。",
+      "5": "6–11 歲有含早加人價，0–5 歲免費入住不代表含早餐。",
+      "7": "冬日專案列住客免費停車，至 2027/2/28，排除 2/4–9。"
+    }
   },
   {
     "id": "westin-yilan",
@@ -729,6 +849,10 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.westin-yilan.com.tw/facility.php?facilityId=15&language=tw"
+      ],
+      [
+        "知味西餐廳",
+        "https://www.westin-yilan.com.tw/restaurant.php?language=tw&restaurantId=12"
       ]
     ],
     "points": [
@@ -737,10 +861,14 @@ const hotels = [
       10,
       15,
       null,
-      null,
+      5,
       null,
       null
-    ]
+    ],
+    "proof": "兒童俱樂部有家家酒和閱讀選擇，DIY 另依場次安排。",
+    "evidence": {
+      "5": "知味列 6 歲以下自助餐免費，未核實嬰兒專屬餐食。"
+    }
   },
   {
     "id": "pin",
@@ -814,13 +942,13 @@ const hotels = [
     "area": "五結",
     "name": "松風文旅",
     "title": "遊戲館分三場，午睡放在場次之間",
-    "baby": "FAQ 列有嬰兒床及兒童澡盆租借。",
+    "baby": "限量備品可預約，主題房只適用遊戲床。",
     "kid": "十樓松兒樂有火車球池、玩具和攀岩區，先問身高。",
     "adult": "詢問能否從靜態區看見大寶，別預設能分區照顧。",
     "time": "09:00–11:30、14:00–17:30、18:30–21:00。",
     "late": "",
     "plan": "午睡結束再上十樓，傍晚清場用餐，飯後視體力決定是否再入場。",
-    "fee": "備品租費及再次入場權益要問清楚。",
+    "fee": "備品免費、數量有限，另問遊戲區重入權益。",
     "flags": [
       "half"
     ],
@@ -848,7 +976,11 @@ const hotels = [
       null,
       null,
       null
-    ]
+    ],
+    "proof": "松兒樂的火車球池和玩具可分場玩，兩場之間留午睡。",
+    "evidence": {
+      "1": "限量備品可預約，主題房只適用遊戲床。"
+    }
   },
   {
     "id": "lysv",
@@ -1195,6 +1327,10 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.yunestatehotel.com/experience/"
+      ],
+      [
+        "官方問答",
+        "https://www.yunestatehotel.com/faq/"
       ]
     ],
     "points": [
@@ -1205,8 +1341,12 @@ const hotels = [
       null,
       null,
       null,
-      null
-    ]
+      5
+    ],
+    "proof": "童玩間先玩小超市再到圖書館，5 歲需要家長陪同。",
+    "evidence": {
+      "7": "住宿免費停車，依到場順序。"
+    }
   },
   {
     "id": "roots",
@@ -1281,7 +1421,7 @@ const hotels = [
     "area": "龍潭",
     "name": "福華石門水庫渡假飯店",
     "title": "冬天先看三樓，別把夏季泳池算進去",
-    "baby": "先問三樓有無嬰兒休息空間。",
+    "baby": "標準家庭房列可提供嬰兒床及澡盆。尚未核實 9 個月專區。",
     "kid": "市府旅遊頁列三樓遊樂設施、兒童遊戲車與球池。",
     "adult": "問各遊具年齡、身高及家長陪同規定。",
     "time": "戶外半露天泳池列 5–10 月，遊樂區場次另問。",
@@ -1296,18 +1436,27 @@ const hotels = [
       [
         "桃園市政府旅遊網",
         "https://travel.tycg.gov.tw/zh-tw/Accommodation/Detail/599"
+      ],
+      [
+        "標準家庭房",
+        "https://shimen-booking.howard-hotels.com.tw/zh/rooms/cmrko0bus0001s601clvwxzqy"
       ]
     ],
     "points": [
       20,
-      null,
+      8,
       null,
       15,
       null,
       null,
       null,
-      null
-    ]
+      5
+    ],
+    "proof": "市府列三樓遊戲車和球池，先問休閒區當日是否開放。",
+    "evidence": {
+      "1": "標準家庭房列可提供嬰兒床及澡盆。",
+      "7": "車位有限，免費但不能預留，入住時領車證。"
+    }
   },
   {
     "id": "aspire",
@@ -1502,6 +1651,10 @@ const hotels = [
       [
         "官方資料 2",
         "https://www.ss-plaza.com.tw/%E5%B0%9A%E9%A0%86%E8%82%B2%E6%A8%82%E5%A4%A9%E5%9C%B0/%E6%94%B6%E8%B2%BB%E8%B3%87%E8%A8%8A/"
+      ],
+      [
+        "停車優惠",
+        "https://www.ss-plaza.com.tw/%E9%A1%A7%E5%AE%A2%E6%9C%8D%E5%8B%99/%E5%81%9C%E8%BB%8A%E8%A8%88%E8%B2%BB%E5%8F%8A%E5%84%AA%E6%83%A0%E6%96%B9%E5%BC%8F/"
       ]
     ],
     "points": [
@@ -1512,8 +1665,12 @@ const hotels = [
       null,
       null,
       null,
-      null
-    ]
+      5
+    ],
+    "proof": "空橋通往室內樂園，旋轉木馬與碰碰車要逐項看身高，門票另計。",
+    "evidence": {
+      "7": "住宿免費停車至退房當日 16"
+    }
   },
   {
     "id": "shine",
@@ -1523,31 +1680,37 @@ const hotels = [
     "title": "喜歡看書與看風景的安靜行程",
     "baby": "先問閱讀區能否帶推車。",
     "kid": "飯店列有遊戲及閱讀區、室內觀景台。",
-    "adult": "問兩區之間是否有台階或可搭電梯。",
+    "adult": "先問閱讀區、觀景台與客房間是否要穿越車道，確認雨天可走的路線。",
     "time": "閱讀區與觀景台開放時間待詢。",
     "late": "",
     "plan": "先從觀景台找三種顏色，再回閱讀區找同色物品。",
     "fee": "先問遊戲與閱讀區是否隨住宿開放。",
-    "flags": [
-      "half"
-    ],
+    "flags": [],
     "checked": "2026-12-30",
     "sources": [
       [
         "官方資料 1",
         "https://www.shinemoodresort.com.tw/"
+      ],
+      [
+        "飛牛牧場專案",
+        "https://www.shinemoodresort.com.tw/news/ins.php?index_id=367"
       ]
     ],
     "points": [
       20,
       null,
       10,
-      15,
+      8,
       null,
       null,
       null,
-      null
-    ]
+      5
+    ],
+    "proof": "官網列遊戲閱讀區與室內觀景台，是否能全程避雨尚待確認。",
+    "evidence": {
+      "7": "2027 上半年飛牛專案含飯店停車，春節除外，牧場停車另計。"
+    }
   },
   {
     "id": "westlake",
@@ -1645,7 +1808,9 @@ const hotels = [
       null,
       null,
       null
-    ]
+    ],
+    "proof": "市府列房內積木牆、球池與滑梯，必須先核對指定房型有哪幾項。",
+    "evidence": {}
   },
   {
     "id": "fresh",
@@ -1668,6 +1833,10 @@ const hotels = [
       [
         "官方資料 1",
         "https://freshfields.com.tw/facilities?id=5"
+      ],
+      [
+        "年終快閃方案",
+        "https://www.freshfields.com.tw/new?cls=&id=905"
       ]
     ],
     "points": [
@@ -1676,10 +1845,14 @@ const hotels = [
       10,
       15,
       null,
-      null,
+      5,
       null,
       null
-    ]
+    ],
+    "proof": "球池、繪本、積木可分段，週一下午避開球池清潔。",
+    "evidence": {
+      "5": "快閃方案滿 7 未滿 12 歲加人含早，5 歲依餐廳現場規定。"
+    }
   },
   {
     "id": "phoenix",
@@ -1702,6 +1875,10 @@ const hotels = [
       [
         "官方資料 1",
         "https://www.hotelphoenix.com.tw/facility-detail/Starland/"
+      ],
+      [
+        "住宿規則",
+        "https://www.hotelphoenix.com.tw/booking/"
       ]
     ],
     "points": [
@@ -1713,6 +1890,8 @@ const hotels = [
       null,
       null,
       null
-    ]
+    ],
+    "proof": "星際樂園可輪流玩角色扮演和探索區，午間休場，住客另購。",
+    "evidence": {}
   }
 ]

@@ -18,7 +18,7 @@ hotels-data.js 是官網資料與編輯筆記的唯一維護入口。固定 id �
 | late | 查到退房後仍可用，未列終止時間或區域時註明待詢，與 late 文字成對 |
 | outside | 另棟或需移動，未核全天候通道，不列入雨天半日 |
 
-每項標籤獨立判斷。目前 baby 2、half 22、early 4、late 3。一打二是否允許均待核，不能把「至少一位陪同」推論為一位成人可照看兩個不同分區。煙波新竹湖濱館的網頁與另一份 FAQ PDF 清場時段不同，請保留兩份來源直至核實。
+每項標籤獨立判斷。目前 baby 2、half 21、early 5、late 3。一打二是否允許均待核，不能把「至少一位陪同」推論為一位成人可照看兩個不同分區。煙波新竹湖濱館的網頁與另一份 FAQ PDF 清場時段不同，請保留兩份來源直至核實。
 
 ## 修改與驗收
 
@@ -44,3 +44,11 @@ points 陣列按 criteria 固定順序逐館編輯，null 表示待查。以有�
 ## SEO
 
 generate-hotels.cjs 維護分區導讀，輸出 hotels-*.html，回填研究室 guides 註解內的內容。更新七區數量時同步調整 check.cjs 的數量斷言與主頁標題。每份指南有獨立 canonical、可直接閱讀的 HTML、麵包屑、ItemList 和原始出處。sitemap.xml 每行一網址，變更時依實際日期調整 lastmod。查詢參數不另建索引。IndexNow 通知不等於搜尋引擎收錄。
+
+
+## 第三階段維護
+
+- hotels-data.js 的 proof 記錄原 22 間的雨天判斷，evidence 依 criteria 的零起算位置補充各欄，sources 保存官方依據。房型、專案、年齡未證實可同時成立時，不得合併成全館保證。享沐時光原候選因跨棟疑慮，先改 8 分。名人堂享饗食旅 14:00 提前使用限專案。
+- hotel-research.json 的 rates 以 a、b 記平日及假日單晚新台幣，links 為原文，status 區分公告、條件試算、雙人、持券與歷史。過期改歷史價。更新 checked 前須全批複查。兩寶情境採兩大、5 歲、9 個月。無空房資料，不能宣稱買得到。
+- posts 可一文多館，以網址去重，body 為繁中摘要。地域、房型、年月及爭議須另核。社群原文不得作為官方分數證據。
+- 產出 50 份 hotel-{id}.html 及 hotel-prices.html、hotel-parents.html。改 ID 需維護舊網址及 sitemap.xml、llms.txt。主頁 ?hotel= 保留對話框。改價同步檢查 generate-hotels.cjs 內比較案例與 check.cjs 數值。hotel-cost.js 用含稅房價加兒童餐食、遊樂停車，減折扣，除以全家可玩時數，無外傳。

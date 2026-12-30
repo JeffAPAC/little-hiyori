@@ -60,3 +60,32 @@ for(const [path,body] of Object.entries(generated.pages)){
 }
 assert.equal(count,50)
 console.log('OK hotel scores, budgets, regional guides and discovery links')
+
+const research=require('./hotel-research.json'),unit=require('./hotel-cost.js')
+assert.equal(hc.list.filter(h=>h.proof).length,22)
+assert.equal(hc.list.filter(h=>h.flags.includes('half')).length,21)
+assert.equal(Object.keys(generated.details).length,hc.list.length+2)
+for(const h of hc.list){
+ const path='hotel-'+h.id+'.html'
+ assert(generated.details[path].includes(h.name))
+ assert(Object.values(generated.pages).some(p=>p.includes('href="'+path+'"')))
+}
+for(const [path,body] of Object.entries(generated.details)){
+ assert.equal(read(path).replaceAll('\r\n','\n'),body,'Regenerate '+path)
+ const u='https://kidlabtw.com/'+path
+ assert(body.includes('rel="canonical" href="'+u+'"'))
+ assert(read('sitemap.xml').includes('<loc>'+u+'</loc>')&&read('llms.txt').includes(u))
+ assert(JSON.parse(body.split('application/ld+json">')[1].split('</script>')[0])['@graph'].length===2)
+}
+for(const x of research.rates){
+ assert(hc.list.some(h=>h.id===x.id)&&x.a>0&&x.b>=x.a&&x.note&&x.status)
+ assert(x.links.length&&x.links.every(u=>new URL(u).protocol==='https:'))
+}
+for(const x of research.posts)assert(x.ids.every(id=>hc.list.some(h=>h.id===id))&&x.body&&new URL(x.url).protocol==='https:')
+assert.equal(unit([5000,0,550,0,5]).unit,1110)
+assert.equal(unit([5000,0,0,5000,2]),null)
+assert.equal(unit([5000,0,0,0,0]),null)
+const meals=research.rates.filter(x=>x.id==='rsl')
+for(const key of ['a','b'])assert.equal(meals[1][key]-meals[0][key],4080)
+console.log('OK',Object.keys(generated.details).length,'pages',research.rates.length,'rates',new Set(research.posts.map(x=>x.url)).size,'parent sources')
+for(const h of hc.list.filter(h=>h.proof))assert(research.rates.some(x=>x.id===h.id),h.name)

@@ -150,3 +150,22 @@ body.lab-page:has(.cmpbar:not([hidden])){padding-bottom:calc(var(--tab-h) + 72px
 .guide a.primary{color:white;text-decoration:none}
 .guide small{display:block;margin:1rem 0}
 .total{flex-wrap:wrap}.qa li{min-width:0}.guide{width:auto}
+
+.featured-tools a,.research .focus{background:#eaf3eb;color:#174735}
+.featured-tools a,.checked a{font-weight:700;text-decoration:underline;color:#215a45}
+.research h2{font-size:1.35rem;margin:1.65rem 0 .6rem}
+.research h3{font-size:1.1rem}
+.research .focus{padding:clamp(14px,3vw,26px);border-radius:18px;margin:1rem 0}
+.research .focus h2{margin-top:0}
+.research .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:.8rem 0}
+.duo>span{padding:.85rem;background:#f2ecde;border-radius:12px}
+.duo b{display:block;font-size:clamp(1rem,4vw,1.45rem);font-variant-numeric:tabular-nums}
+.research fieldset{min-width:0;border:0;padding:0;margin:0}
+.research legend,.research output,#decision{font-weight:700}
+.research label{display:block;margin:.5rem 0}
+.research input,.research select{display:block;width:100%;min-height:44px;padding:.55rem;font-size:1rem;color:#143d31;background:white;border:1px solid #789484;border-radius:8px}
+.grounds div{border-bottom:1px solid #d7ded4;padding:.8rem 0}
+.grounds dt{display:flex;justify-content:space-between;color:#185944;font-weight:700}
+.grounds dd{margin:.25rem 0}
+.research footer{margin-top:2rem;border-top:1px solid #a9bbae}
+@media(max-width:520px){#calc .duo{grid-template-columns:1fr}}

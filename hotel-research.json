@@ -1,0 +1,400 @@
+{
+  "checked": "2026-12-30",
+  "rates": [
+    {
+      "id": "fulong",
+      "a": 7999,
+      "b": 8999,
+      "label": "奇幻冒險島親子房｜一般季",
+      "note": "2027 年 1–4 月及 11–12 月，寒假、連假另計。週一至四與週五、日同價。含兩大一童早晚餐，第四人限 114 公分以下不佔床、不含餐，最多四人，不另加服務費。",
+      "links": [
+        "https://www.fullon-hotels.com.tw/fl/tw/news-detail/KidsFantasyIsland_2027/"
+      ],
+      "status": "公告價"
+    },
+    {
+      "id": "fullon",
+      "a": 6750,
+      "b": 8048,
+      "label": "市景豪華無浴缸｜福容假期",
+      "note": "至 2027/12/30，週日至五及週六。兩客早餐，三樓遊戲室免費，POPA 另核。兩孩均 114 公分以下免加價，115–150 公分每人加 990。四人入住需先確認房型。排除煙火日、跨年和春節。",
+      "links": [
+        "https://www.fullon-hotels.com.tw/fw/tw/news-detail/2783__2/"
+      ],
+      "status": "雙人價"
+    },
+    {
+      "id": "fame",
+      "a": 12590,
+      "b": 15090,
+      "label": "豪華四人家庭房｜享饗食旅",
+      "note": "至 2027/12/30。一般週一至四對週六，含四人早餐及晚餐，晚餐與 DIY 須預約。週五、日 14,090，寒暑假及節日另核，排除春節與清明連假。",
+      "links": [
+        "https://hotel.fhgh.com.tw/news-detail/2MealsPackage2026/"
+      ],
+      "status": "公告價"
+    },
+    {
+      "id": "lihpaofullon",
+      "a": 9399,
+      "b": 11399,
+      "label": "精緻家庭房｜四人含樂園",
+      "note": "2027/1/4–4/30，週一至四對週六，週五、日 10,099 起，連假除外。含四客早餐及四張探索世界門票。若幼童用不到門票，先詢問雙人方案加幼童是否足夠。",
+      "links": [
+        "https://www.fullon-hotels.com.tw/ym/tw/news-detail/3348__112/"
+      ],
+      "status": "條件起價"
+    },
+    {
+      "id": "rsl",
+      "a": 12250,
+      "b": 14450,
+      "label": "一泊朝食｜直訂試算",
+      "note": "2027 年 3 月一般平日與週六。雙人早餐房 10,000／12,000 加一成，再加 5 歲 1,250（含加床、早餐），未滿 4 歲免費。需確認房型容納四人及直訂優惠能否併用。",
+      "links": [
+        "https://suao.rslhotel.com/news-detail/2027_room_rate/",
+        "https://www.suao.rslhotel.com/news-detail/direct-booking-privileges/"
+      ],
+      "status": "條件起價"
+    },
+    {
+      "id": "rsl",
+      "a": 16330,
+      "b": 18530,
+      "label": "一泊二食｜直訂試算",
+      "note": "2027 年 3 月一般平日與週六。13,200／15,200 加一成，再加 5 歲 1,810，含加床、早晚餐，未滿 4 歲免費。確認房型與合併資格，嬰兒餐另問。",
+      "links": [
+        "https://suao.rslhotel.com/news-detail/2027_room_rate/",
+        "https://www.suao.rslhotel.com/news-detail/direct-booking-privileges/"
+      ],
+      "status": "條件起價"
+    },
+    {
+      "id": "phoenix",
+      "a": 4349,
+      "b": 5549,
+      "label": "無窗有浴缸家庭房｜含遊戲票",
+      "note": "至 2027/6/30。純房 3,799 起，假日加 1,200。兩大、5 歲、9 個月進星際樂園另加 100 × 2 ＋ 350。未含餐，稅費及假日依飯店確認。",
+      "links": [
+        "https://www.hotelphoenix.com.tw/news-detail/Stay-only/",
+        "https://www.hotelphoenix.com.tw/booking/"
+      ],
+      "status": "條件起價"
+    },
+    {
+      "id": "phoenix",
+      "a": 4849,
+      "b": 6049,
+      "label": "有窗有浴缸家庭房｜含遊戲票",
+      "note": "至 2027/6/30。純房 4,299 起，假日加 1,200。加星際樂園 550，未含餐，稅費另核。相同玩法，改有窗多 500 元。",
+      "links": [
+        "https://www.hotelphoenix.com.tw/news-detail/Stay-only/",
+        "https://www.hotelphoenix.com.tw/booking/"
+      ],
+      "status": "條件起價"
+    },
+    {
+      "id": "fresh",
+      "a": 4400,
+      "b": 5400,
+      "label": "清新雙人房｜小假日",
+      "note": "限 2026/12/31 前銷售，入住至 2027/6/30，春節除外。含兩客早餐，中假日加 2,200、大假日加 2,500。四人須另查床型，5 歲用餐現場計價，不能當成四口總價。",
+      "links": [
+        "https://www.freshfields.com.tw/new?cls=&id=905"
+      ],
+      "status": "雙人起價"
+    },
+    {
+      "id": "lakeshore",
+      "a": 4600,
+      "b": 6600,
+      "label": "經典家庭房｜四客早餐",
+      "note": "2026 秋季旅展單張 2,900，加 1,700／3,700，含俱樂部。售期已過，持券至 2027/9/30，春節及大假日除外。",
+      "links": [
+        "https://hsinchu.lakeshore.com.tw/bucket/2026itfcca#page=2"
+      ],
+      "status": "持券限定"
+    },
+    {
+      "id": "fame",
+      "a": 7777,
+      "b": 9277,
+      "label": "主題雙人房｜團購紀錄",
+      "note": "2026/11/2 已結團。兩名未滿 6 歲兒童同住條件依原團，早餐份數再確認。一般週六加 1,500，大假日另計。",
+      "links": [
+        "https://thitto.com/deals/7d21ee1a-1679-43d5-a3d5-ed52d742eb3e"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "south",
+      "a": 5888,
+      "b": 7888,
+      "label": "豪華客房｜住宿券紀錄",
+      "note": "頁面顯示售完。兩大兩幼，孩子皆須未滿 115 公分。假日加 2,000，假日升等家庭房另加 1,500，平日升等另有條件。",
+      "links": [
+        "https://shop.mamaclub.com/zh-hant/products/southgarden"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "yehliu",
+      "a": 4868,
+      "b": 6268,
+      "label": "樂活家庭房｜四客早餐",
+      "note": "通路表至 2026/12/30。兩大床，週日至五相對週六。排除春節及萬金石馬拉松，無法沿用至 2027 年。",
+      "links": [
+        "https://younghong.com.tw/product/%E8%96%86%E6%82%85%E9%85%92%E5%BA%97%E9%87%8E%E6%9F%B3%E6%B8%A1%E5%81%87%E9%A4%A8/"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "magi",
+      "a": 5299,
+      "b": 8299,
+      "label": "童遊家庭房｜四客早餐",
+      "note": "酷派 2027 方案，週一至四對一般週六，旺日加 1,800，春節除外。須於 2027/2/28 前回填預訂，確認可住日期、餐數及庫存。",
+      "links": [
+        "https://www.coolprice.com.tw/zh_TW/tickets/1828/information"
+      ],
+      "status": "通路快照"
+    },
+    {
+      "id": "silks",
+      "a": 20600,
+      "b": 23700,
+      "label": "芬朵奇堡家庭四人房｜四客早餐",
+      "note": "酷派列兩大兩小上限，週一至四對一般週六。連假加 4,000，春節除外。需提前超過十天代訂，銷售截止未核，不能當即時報價。",
+      "links": [
+        "https://www.coolprice.com.tw/zh_TW/tickets/1314/information"
+      ],
+      "status": "通路快照"
+    },
+    {
+      "id": "westin-yilan",
+      "a": 7200,
+      "b": 9200,
+      "label": "豪華或精選客房｜兩客早餐",
+      "note": "票券至 2027/6/30，旺日加 1,500，假日加 2,000，大假日加 3,000。最多加兩人不加床，兩寶費用另核，春節不適用此算法。",
+      "links": [
+        "https://westinyilan.ticketeasy.com.tw/product/detail?tno=147"
+      ],
+      "status": "雙人價"
+    },
+    {
+      "id": "shine",
+      "a": 8480,
+      "b": 9480,
+      "label": "和洋客房｜四人含早",
+      "note": "官網參考表，週日至四對週六，週五 8,980。頁面仍引用 2026 日曆，跨年後應重新確認當日房價與稅費。",
+      "links": [
+        "https://www.shinemoodresort.com.tw/room/price.php?index_id=4"
+      ],
+      "status": "公告價"
+    },
+    {
+      "id": "chuang",
+      "a": 6980,
+      "b": 9430,
+      "label": "春天雙人房｜兩大一童早晚餐",
+      "note": "持 2026 團購券，系統列到 2027/12/31。普通週一至四對週六，面額加 2,450。寒假、11–12 月及大假日另核。雙人房未確認可帶第二名孩子，家庭房另補差額。",
+      "links": [
+        "https://rwd.ezhotel.cloud/chuangtangspring/1/promotion/list/132"
+      ],
+      "status": "持券限定"
+    },
+    {
+      "id": "fourpoints",
+      "a": 5380,
+      "b": 7880,
+      "label": "雙人升高級家庭房｜兩客早餐",
+      "note": "2026/11/16 已結團。優惠平日 5,380 起，11–2 月週六加 2,500，3 月週六加 2,200，限至 2027/3/31，春節除外。升等不代表四人免費。",
+      "links": [
+        "https://may1215.tw/11407117725-2/"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "shangshun",
+      "a": 5880,
+      "b": 7080,
+      "label": "四人房｜含早與育樂票",
+      "note": "媽媽經頁面顯示售完，訂房期間至 2027/4/30。週日至五對一般週六，含四客早餐及四張票。春節另計，票券不代表身高符合。",
+      "links": [
+        "https://shop.mamaclub.com/products/groyalhotel2023"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "ballet",
+      "a": 4288,
+      "b": 6688,
+      "label": "城堡家庭套房｜四客早餐",
+      "note": "酷派頁列週一至四及週六價差，無法指定主題。頁面連假日期缺年份，無法確認仍在銷售，請勿當目前報價。",
+      "links": [
+        "https://www.coolprice.com.tw/zh_TW/tickets/50/information"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "hsr",
+      "a": 4699,
+      "b": 4699,
+      "label": "雙人方案｜平假日同價紀錄",
+      "note": "GOMAJI 頁面寫明平假日同價、兩位 7 歲以下兒童同住。週一至四視房況升等，未核實適用年份、餐食與可售狀態。",
+      "links": [
+        "https://www.gomaji.com/store/62519"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "royal",
+      "a": 10200,
+      "b": 14700,
+      "label": "洋式標準套房｜旅展聯合券",
+      "note": "2026 ITF 限持券。雙人一泊二食按 3 張各 3,400 試算，一般假日加 4,500。特定假日及兩孩加價另問，依券面效期。",
+      "links": [
+        "https://www.hotelroyal.com.tw/zh-tw/about/Mediacenter/5923",
+        "https://www.hotelroyal.com.tw/zh-tw/chiaohsi/Tickets/5942"
+      ],
+      "status": "持券限定"
+    },
+    {
+      "id": "yun",
+      "a": 5999,
+      "b": 8799,
+      "label": "土舍雙人房｜兩大一小一幼",
+      "note": "團購銷售 2026/12/30–2027/1/5。以 2027 年 3 月一般週三及週六試算。平日贈一童，週六 7,499 加 5 歲床墊含早 1,300，9 個月不佔床；訂前確認贈送及加人條件。",
+      "links": [
+        "https://bobowin.blog/p4370/",
+        "https://bobowin.blog/wp-content/uploads/20261228213353_0_7b60f6.jpg"
+      ],
+      "status": "通路快照"
+    },
+    {
+      "id": "shihmen",
+      "a": 5300,
+      "b": 5900,
+      "label": "高級家庭房｜市府員工特約",
+      "note": "2026 桃園市政府員工合約限定，須出示識別證。含四客早餐，週六加 600，暑假假日加 1,200。一般旅客不可套用。",
+      "links": [
+        "https://ws.tycg.gov.tw/Download.ashx?n=MTE15bm05pys5bqc5ZOh5bel5Y2h54m557SE5ZWGKDExMTjkuIrnt5opLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUxL3JlbGZpbGUvMTQ5NjMvMTIxODAyOS82N2JlODgxZi0yZjgwLTQyMzUtYTg2My04ODc2N2RiNTQzNWYucGRm#page=7"
+      ],
+      "status": "歷史價"
+    },
+    {
+      "id": "sofun",
+      "a": 4390,
+      "b": 5445,
+      "label": "松好家庭房｜松生活含早餐",
+      "note": "2026 下半年官網優惠表，週一至四對週六，週五、日 4,590，連假 5,645。入住只至 2026/12/31，無法再用這組價安排未來週六。",
+      "links": [
+        "https://www.sofun-hotel.tw/post/%E3%80%90%E6%9D%BE%E7%94%9F%E6%B4%BB%E3%80%912026%E4%B8%8B%E5%8D%8A%E5%B9%B4%E5%84%AA%E6%83%A0-%E4%B8%80%E6%B3%8A%E4%B8%80%E9%A3%9F%E5%B0%88%E6%A1%88",
+        "https://static.wixstatic.com/media/a8b8f4_ede7b5ba298347d283b0ef1f0f32412f~mv2.png"
+      ],
+      "status": "歷史價"
+    }
+  ],
+  "posts": [
+    {
+      "ids": [
+        "lakeshore"
+      ],
+      "url": "https://www.ptt.cc/bbs/BabyMother/M.1663205152.A.14F.html",
+      "date": "2022-09-15",
+      "body": "兩歲多孩子很投入遊戲，家長也提到部分體驗另付費。先挑孩子真的想玩的項目。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "lakeshore"
+      ],
+      "url": "https://www.ptt.cc/bbs/BabyMother/M.1658206708.A.D47.html",
+      "date": "2022-07-19",
+      "body": "帶小月齡寶寶的家庭把活動分成短段，寶寶容易累，隔天才再回到幼兒區。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "lakeshore",
+        "fame"
+      ],
+      "url": "https://www.dcard.tw/f/parentchild/p/261436488",
+      "date": "刊日未核",
+      "body": "這位家長選飯店很在意視線能否跟上孩子，並分享孩子對新竹煙波泳池和早餐活動的好感。",
+      "platform": "Dcard"
+    },
+    {
+      "ids": [
+        "fame"
+      ],
+      "url": "https://www.dcard.tw/f/parentchild/p/254711038",
+      "date": "刊日未核",
+      "body": "帶嬰兒入住的家庭提到餵魚與房內用餐。若也想回房吃，先問能否借餐椅。",
+      "platform": "Dcard"
+    },
+    {
+      "ids": [
+        "fulong"
+      ],
+      "url": "https://www.dcard.tw/f/parentchild/p/254711038",
+      "date": "刊日未核",
+      "body": "約一歲的孩子喜歡遊戲室與房內休憩區，一家人仍花不少時間在海邊，雨天別直接照搬行程。",
+      "platform": "Dcard"
+    },
+    {
+      "ids": [
+        "yehliu"
+      ],
+      "url": "https://www.ptt.cc/bbs/BabyMother/M.1704989545.A.934.html",
+      "date": "2024-01-12",
+      "body": "家長肯定不同年齡能找到玩法，但雨中從停車場搬行李較麻煩，建議問門口下車位置。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "yehliu"
+      ],
+      "url": "https://www.ptt.cc/bbs/BabyMother/M.1599023738.A.CD5.html",
+      "date": "2020-09-02",
+      "body": "較早期的家庭覺得未滿兩歲可參與的活動偏少。兩篇心得時間相隔多年，分齡仍要問現場。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "royal"
+      ],
+      "url": "https://www.ptt.cc/bbs/Hotel/M.1750782808.A.C29.html",
+      "date": "2025-06-25",
+      "body": "家長對泳池人員主動確認孩子狀況印象深刻。個別服務經驗不代表館方提供托育。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "chuang"
+      ],
+      "url": "https://www.ptt.cc/bbs/Hotel/M.1659625290.A.9DC.html",
+      "date": "2022-08-04",
+      "body": "家庭房空間讓家長覺得輕鬆，但冷天孩子很快就不想再玩水，室內備案仍有用。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "shine"
+      ],
+      "url": "https://www.ptt.cc/bbs/Hotel/M.1710671742.A.667.html",
+      "date": "2024-03-17",
+      "body": "家長提到往遊戲室需走出主棟並經過車道。現況未確認，雨天先問有沒有遮雨通道。",
+      "platform": "PTT"
+    },
+    {
+      "ids": [
+        "phoenix"
+      ],
+      "url": "https://www.ptt.cc/bbs/BabyMother/M.1660292650.A.F6F.html",
+      "date": "2022-08-12",
+      "body": "孩子喜歡車床，家長覺得枕頭偏高，也提醒多孩家庭要先看入住人數。這篇住的是主題房。",
+      "platform": "PTT"
+    }
+  ]
+}

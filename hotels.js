@@ -17,13 +17,13 @@ function score(h){
  return known.length?'已評 '+known.length+'/8 項 · '+known.reduce((a,i)=>a+h.points[i],0)+' / '+known.reduce((a,i)=>a+criteria[i][1],0)+' 分':'資料不足，暫不計分'
 }
 const breakdown=h=>criteria.map(([name,max],i)=>name+' '+(h.points[i]===null?'待查':h.points[i]+'/'+max)).join('、')
-const rows=h=>[pair('編輯評分',score(h)+'。'+breakdown(h)+'。未評項目不列入分母，請逐項比較。'),pair('9 個月',h.baby),pair('5 歲',h.kid),pair('一人帶兩寶',h.adult),pair('開放與清場',h.time),pair('退房後',h.late||'尚未確認，別把營業時間當作退房後的使用權。'),pair('費用提醒',h.fee),pair('編輯行程',h.plan)]
+const rows=h=>[pair('編輯評分',score(h)+'。'+breakdown(h)+'。未評項目不列入分母，請逐項比較。'),pair('9 個月',h.baby),pair('5 歲',h.kid),pair('一人帶兩寶',h.adult),pair('開放與清場',h.time),pair('退房後',h.late||(h.id==='fame'?'享饗食旅專案退房後不可用。':'尚未確認，別把營業時間當作退房後的使用權。')),pair('費用提醒',h.fee),pair('編輯行程',h.plan)]
 // 快速判斷只由 flags 推導，不另外新增資料。「待詢」代表官網沒有寫明。
 const quick=h=>[
  ['baby','嬰幼兒專區',h.flags.includes('baby')?'有':'未明列'],
  ['rain','雨天玩半天',h.flags.includes('half')?'編輯建議':'未列入'],
- ['enter','入房前可用設施',h.flags.includes('early')?'有':'未明列'],
- ['exit','退房後可用設施',h.flags.includes('late')?'有':'未確認'],
+ ['enter','入房前可用設施',h.flags.includes('early')?(h.id==='fame'?'限專案':'有'):'未明列'],
+ ['exit','退房後可用設施',h.flags.includes('late')?'有':h.id==='fame'?'專案不含':'未確認'],
  ['users','一人帶兩寶',h.id==='ambassador'?'沙坑限一對一':'待詢'],
  ...(h.flags.includes('outside')?[['pin','遊戲區位置','另棟需移動']]:[])
 ]
@@ -43,7 +43,7 @@ function card(h){
  ${quickList(h,'qa compact')}
  <dl class="ages-fit"><div><dt>${icon('baby',16)}9 個月</dt><dd>${h.baby}</dd></div><div><dt>${icon('child',16)}5 歲</dt><dd>${h.kid}</dd></div></dl>
  <div class="hcard-actions"><button class="primary" data-open="${h.id}">看詳情</button>${addBtn(h)}</div>
- <p class="checked">來源查核 ${h.checked}</p></div></article>`
+ <p class="checked"><a href="hotel-${h.id}.html">完整評分與訂房筆記 →</a>　來源查核 ${h.checked}</p></div></article>`
 }
 function render(){
  $('#areas').innerHTML=regions.map(x=>`<button data-area="${x}" aria-pressed="${area===x}" class="${area===x?'active':''}">${x}${x==='全部'?'':` <small>${hotels.filter(h=>h.region===x).length}</small>`}</button>`).join('')
@@ -72,7 +72,7 @@ function showHotel(h){
  show('',`<div class="dlg-art">${regionArt(h.region,h.region+'地區示意插畫')}</div><p class="dlg-place">${icon('pin',16)}${h.region} · ${h.area}</p><h2 id="title">${h.name}</h2><p class="lead">${h.title}</p>
  <h3 class="qa-title">訂房前先看這幾件事</h3>${quickList(h)}
  <dl class="facts">`+rows(h).map(([a,b])=>`<div${a==='編輯行程'?' class="plan"':''}><dt>${a==='編輯行程'?'編輯建議行程':a}</dt><dd>${b}</dd></div>`).join('')+`</dl>
- <div class="sources"><h3>官方來源</h3><ul>`+h.sources.map(([label,url])=>`<li><a target="_blank" rel="noopener" href="${esc(url)}">${label}${icon('external',15)}</a></li>`).join('')+`</ul>
+ <nav class="guides"><a href="hotel-${h.id}.html">完整評分與住宿筆記</a><a href="hotel-prices.html">平假日比價</a></nav><div class="sources"><h3>官方來源</h3><ul>`+h.sources.map(([label,url])=>`<li><a target="_blank" rel="noopener" href="${esc(url)}">${label}${icon('external',15)}</a></li>`).join('')+`</ul>
  <p>${icon('clock',16)}查核日期 ${h.checked}。查閱飯店或政府旅遊網站，未實地入住或電話確認。設施、時段與費用以入住日公告為準。</p></div>`,false,
  `<button class="outline" data-save="${h.id}" aria-pressed="${isSaved(h)}">${icon('heart',18,isSaved(h))}${isSaved(h)?'已收藏':'收藏'}</button>${addBtn(h)}<button class="outline" data-url="${h.id}">${icon('share',18)}分享</button>`)
 }
@@ -127,7 +127,7 @@ document.addEventListener('click',async e=>{
  write('hiyori-v1',saved);render();if(inDialog)showHotel(h)
  }
  if(d.url){
- const h=get(d.url), url=location.href.split(/[?#]/)[0]+'?hotel='+d.url
+ const h=get(d.url), url=new URL('hotel-'+d.url+'.html',location.href).href
  if(navigator.share){try{await navigator.share({title:h.name+'｜小日和親子飯店研究室',url});return}catch(err){if(err.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);btn.innerHTML=icon('check',18)+'已複製連結'}catch{prompt('請複製飯店網址',url)}
  }

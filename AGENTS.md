@@ -14,3 +14,6 @@
 
 
 更動旅宿、評分或地區指南時執行 `node generate-hotels.cjs` 再執行 `node check.cjs`。同步核對總數、sitemap.xml、llms.txt 與指南資源版本。保留正式網域及驗證檔。禁止把編輯評估標為旅客星等。
+
+
+單館頁、價格及家長專題由 generate-hotels.cjs 產生。不得直接改產出檔。維護 hotel-research.json 時逐項重查來源、區分公告與歷史價格，保留親子補助等其他專題的入口。勿將作者帳號、照片、兒童姓名或私人報價提交到 GitHub。
