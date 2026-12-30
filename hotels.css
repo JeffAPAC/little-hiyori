@@ -11,7 +11,7 @@
 .lab-facts dt{font-size:13px;font-weight:700;color:var(--ink-3);margin-top:4px}
 
 /* Finder: search + filters. Sticky on wide screens only, so phones keep the reading space. */
-.finder{background:rgba(251,248,241,.97);border-bottom:1px solid var(--line);padding:16px 0 14px}
+.finder{background:var(--paper);border-bottom:1px solid var(--line);padding:16px 0 14px}
 @media(min-width:761px){.finder{position:sticky;top:var(--head-h,72px);z-index:15}}
 .finder-row{display:flex;gap:10px;align-items:center}
 .search{flex:1;min-width:0;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 16px;border-radius:var(--pill);background:var(--card);border:1px solid var(--line-2);color:var(--ink-3)}
@@ -66,7 +66,8 @@
 .qa li.yes{background:var(--green-50)}.qa li.yes .ico,.qa li.yes b{color:var(--green)}
 .qa li.ask{background:var(--sun-50)}.qa li.ask .ico,.qa li.ask b{color:var(--sun-700)}
 .qa li.no .ico,.qa li.no b{color:var(--ink-3)}.qa li.no b{font-weight:700}
-.qa.compact li{padding:7px 10px}
+.qa.compact li{padding:8px 10px;grid-template-columns:16px 1fr;row-gap:0;align-items:start}
+.qa.compact li .ico{margin-top:2px}.qa.compact li b{grid-column:2}
 .qa.compact li:nth-child(n+5){display:none}
 .qa.mini{grid-template-columns:1fr;margin:0;gap:4px}
 .qa.mini li{padding:6px 8px;font-size:13px}
@@ -90,7 +91,7 @@ dialog.wide{width:min(100% - 32px,1000px)}
 .sources a{display:inline-flex;align-items:center;gap:6px;min-height:40px;font-weight:700;color:var(--green)}
 .sources p{display:flex;gap:6px;align-items:flex-start;font-size:13px;margin-top:8px;color:var(--ink-3)}
 .sources p .ico{margin-top:3px;flex-shrink:0}
-@media(max-width:560px){.facts div{grid-template-columns:1fr;gap:2px}.qa{grid-template-columns:1fr}.qa.compact{grid-template-columns:repeat(2,minmax(0,1fr))}.qa.compact li{grid-template-columns:16px 1fr;row-gap:0}.qa.compact li b{grid-column:2}}
+@media(max-width:560px){.facts div{grid-template-columns:1fr;gap:2px}.qa{grid-template-columns:1fr}.qa.compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Comparison */
 .comparison{overflow-x:auto;margin:8px calc(clamp(20px,4vw,36px)*-1) 0;padding:0 clamp(20px,4vw,36px) 8px;-webkit-overflow-scrolling:touch}
