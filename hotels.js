@@ -20,9 +20,10 @@ const quick=h=>[
  ['enter','入房前能玩',h.flags.includes('early')?'有':'未明列'],
  ['exit','退房後能玩',h.flags.includes('late')?'有':'未確認'],
  ['users','一人帶兩寶','待詢'],
- ['pin','設施位置',h.flags.includes('outside')?'在另一棟':'館內']
+ ...(h.flags.includes('outside')?[['pin','遊戲區位置','另棟需移動']]:[])
 ]
-const state=v=>['有','編輯建議','館內'].includes(v)?'yes':['待詢','在另一棟'].includes(v)?'ask':'no'
+// 只顯示資料明列的狀態。沒有 outside 旗標不代表確認在館內，所以不顯示位置列。
+const state=v=>['有','編輯建議'].includes(v)?'yes':['待詢','另棟需移動'].includes(v)?'ask':'no'
 function matches(h,region,tag,q){
  return (region==='全部'||h.region===region)&&(tag==='all'||(tag==='saved'?saved.includes(h.name):h.flags.includes(tag)))&&[h.name,h.region,h.area,h.title,h.kid,h.baby].join('').replaceAll('臺','台').includes(q.trim().replaceAll('臺','台'))
 }
@@ -46,7 +47,7 @@ function render(){
  $('#cmpcount').textContent='比較清單 '+chosen.length+'/3'
  $('#cmpnames').textContent=chosen.map(id=>get(id).name).join('、')
  $('#compare').textContent=chosen.length>1?'並排比較 '+chosen.length+' 間':'查看比較清單'
- $('#explain').textContent=hints[need]+' 各館均未確認一位大人可同時帶兩寶入場。'
+ $('#explain').textContent=hints[need]+'各館均未確認一位大人可同時帶兩寶入場。'
  const q=$('#search').value
  const list=hotels.filter(h=>matches(h,area,need,q))
  $('#count').textContent=list.length?'符合條件的 '+list.length+' 間飯店':'沒有符合的飯店'
