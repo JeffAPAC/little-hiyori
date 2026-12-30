@@ -75,7 +75,7 @@ svg{flex-shrink:0}
 .filter button{min-height:42px;padding:8px 16px;border-radius:var(--pill);border:1px solid var(--line-2);background:var(--card);font-size:15px;font-weight:700;color:var(--ink-2)}
 .filter button:hover{border-color:var(--green);color:var(--green)}
 .filter button.active,.filter button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
-@media(max-width:760px){.filter.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);scroll-snap-type:x proximity}.filter.scroll::-webkit-scrollbar{display:none}.filter.scroll button{flex-shrink:0;scroll-snap-align:start}}
+@media(max-width:760px){.filter.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);scroll-padding-inline:var(--gutter);scroll-snap-type:x proximity}.filter.scroll::-webkit-scrollbar{display:none}.filter.scroll button{flex-shrink:0;scroll-snap-align:start}}
 
 /* Section scaffolding */
 main{display:block}
@@ -154,7 +154,7 @@ h2{font-size:clamp(23px,2.5vw,30px);margin-top:6px}
 .lab .more{display:flex;justify-content:flex-end;margin-top:20px;position:relative;z-index:1}
 .lab .more a{color:#fff}
 @media(max-width:860px){.lab-top{grid-template-columns:1fr}.lab-cards{grid-template-columns:1fr;gap:10px}.lab-card{flex-direction:row}.lab-card .scene{width:76px;height:auto;align-self:stretch;flex-shrink:0}.lab-card div{padding:14px}}
-@media(max-width:760px){.lab{border-radius:var(--r-l)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}.quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(clamp(26px,4vw,52px)*-1);padding-inline:clamp(26px,4vw,52px)}.quick::-webkit-scrollbar{display:none}.quick a{flex-shrink:0}.lab .more{justify-content:flex-start}}
+@media(max-width:760px){.lab{border-radius:var(--r-l)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}.quick{flex-wrap:nowrap;overflow-x:auto;scroll-padding-inline:clamp(26px,4vw,52px);scrollbar-width:none;margin-inline:calc(clamp(26px,4vw,52px)*-1);padding-inline:clamp(26px,4vw,52px)}.quick::-webkit-scrollbar{display:none}.quick a{flex-shrink:0}.lab .more{justify-content:flex-start}}
 
 /* Weekly feature */
 .issue-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(22px,3vw,36px);border-radius:var(--r-xl);background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,box-shadow .15s}

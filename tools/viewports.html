@@ -11,7 +11,11 @@ const safe=/^\.\.\/[a-z0-9._-]+\.html([?#][\w=&%,-]*)?$/i.test(src)
 // y：載入後捲到的位置。cmp：預先放入比較清單的飯店 id。act：載入後執行 compare 或 budget。
 const y=+q.get('y')||0, act=q.get('act'), cmp=(q.get('cmp')||'').split(',').filter(x=>/^[-a-z0-9]+$/.test(x)).slice(0,3)
 if(q.has('cmp'))try{localStorage.setItem('hiyori-compare',JSON.stringify(cmp))}catch{}
-f.onload=()=>setTimeout(()=>{const win=f.contentWindow;if(['compare','budget'].includes(act)&&typeof win[act]==='function')win[act]();win.scrollTo(0,y)},500)
+f.onload=()=>setTimeout(()=>{const win=f.contentWindow;if(['compare','budget'].includes(act)&&typeof win[act]==='function')win[act]();win.scrollTo(0,y);report(win)},500)
+// 檢查橫向溢出：列出超出右邊界的元素，方便修版。
+function report(win){const d=win.document,over=d.documentElement.scrollWidth-d.documentElement.clientWidth,el=document.getElementById('label')
+const bad=over>0?[...d.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>d.documentElement.clientWidth+1&&!e.closest('.scroll,.quick,.comparison')).slice(0,4).map(e=>e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.className&&typeof e.className==='string'?'.'+e.className.split(' ')[0]:'')):[]
+el.textContent+=over>0?'　橫向溢出 '+over+'px：'+bad.join('、'):'　無橫向溢出'}
 f.width=w;f.height=h;if(safe)f.src=src
 document.getElementById('label').textContent=safe?w+' × '+h+'　'+src:'只接受站內頁面'
 </script></body></html>
