@@ -386,3 +386,26 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - 好孕連連｜孕婦營養品｜每月最多 1,500 元。孕婦或配偶一方連續設籍滿一年且累計滿 5 年。核准後自申請次月起，到分娩次月起算 3 個月，核實支付。取得媽媽手冊後向縣府申請，按季於 4/10、7/10、10/10、12/10 前檢據請款。 [來源 1](<https://www.beigan.gov.tw/upload/f-20240703093312.pdf#page=3>)
 - 離島兒童居民機票｜約全票 5 折。設籍連江、2 至 11 歲搭乘馬祖與臺灣間航班。實際票價看航線與航空公司。訂票時選離島兒童居民票，未買到者保留票根向交通旅遊局確認補差額期限。 [來源 1](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)
 - 育兒箱｜依胞胎數發給實物。父母一方設籍連江滿一年，新生兒在連江出生。生產後 3 個月內向連江縣衛生局申請，附出生證明、戶籍謄本及私章。 [來源 1](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)
+
+## 2026-12-30｜學區與入學預測
+
+[學區與入學預測](schools.html) 以春季分發、報到公告為準，後續異動分開呈現。台北市採 115 年 10 月 15 日版追蹤異動，汐止採各年區公所報到表與青山 6 月公告。公立國小普通新生，未列入不代表有空位。出生登記以完整年度為限。汐止 2017、2018 年依男女合計。
+
+各區按入學年減七與減六的兩個出生年，以 1 比 2 加權近似 9 月分界，除以各區 2026 年同口徑數量再乘 100。主表用內政部 112～114 年底單齡設籍人口，另以出生登記交叉比較。遷徙、招生名額、學區調整及選校都會影響實際結果。不得解讀成個別學校額滿機率。
+
+1. [台北市 113｜5 月分發表](<https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf#page=2>)
+2. [台北市 114｜分發表](<https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&fId=80#page=1>)
+3. [台北市 115｜10 月更新](<https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e#page=1>)
+4. [汐止 113｜報到表](<https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202403251748390.pdf&filedisplay=113%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8-0325.pdf&flag=doc#page=1>)
+5. [汐止 114｜報到表](<https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202503181104540.pdf&filedisplay=114%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&flag=doc#page=1>)
+6. [汐止 115｜報到表](<https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202603271702160.pdf&filedisplay=115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&flag=doc#page=1>)
+7. [南港｜歷年出生人數](<https://www-ws.gov.taipei/001/Upload/425/relfile/18388/8820/e157ef0f-2082-4065-9b35-8f3fbe6b1eb9.pdf#page=3>)
+8. [南港｜114 年戶籍動態](<https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=Mi0x5ZCE6aCF5oi257GN5YuV5oWL55m76KiY57Wx6KiI6KGoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI1L3JlbGZpbGUvMTgzODgvODg3MC83YzBkNjk4ZC0zN2IwLTQ5YmYtODBkZS0yNjVmMGM1N2RjMjEucGRm#page=2>)
+9. [內湖｜歷年出生人數](<https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5q235bm05Ye655Sf5Lq65pW444CB57KX5Ye655Sf546H44CB5q275Lqh5Lq65pW444CB57KX5q275Lqh546H44CB57WQ5ama5bCN5pW4546H44CB57KX57WQ5ama546H44CB6Zui5ama5bCN5pW444CB57KX6Zui5ama546HLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI2L3JlbGZpbGUvMC8yNzA2MC9jYjIwM2FiZi1mYWEwLTQ1MTAtYTYzNS0xYWQ2OTE4ZTliZmYucGRm>)
+10. [汐止｜出生統計至 112 年](<https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi09%2F202408141117400.pdf&filedisplay=113%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%AC%B0%E5%85%92%E5%87%BA%E7%94%9F%E4%BA%BA%E5%8F%A3%E6%A6%82%E6%B3%81%E5%88%86%E6%9E%90.pdf&flag=doc#page=17>)
+11. [汐止｜出生統計至 114 年](<https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi10%2F202611231202480.pdf&filedisplay=114%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%AC%B0%E5%85%92%E5%87%BA%E7%94%9F%E4%BA%BA%E5%8F%A3%E6%A6%82%E6%B3%81%E5%88%86%E6%9E%90.pdf&flag=doc#page=17>)
+12. [內政部｜112 年人口統計表二](<https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_112.pdf#page=65>)
+13. [內政部｜113 年人口統計表二](<https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_113.pdf#page=65>)
+14. [內政部｜114 年人口統計表二](<https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_114.pdf>)
+15. [北市教育局｜入學年齡](<https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=NS7oh7rljJfluIIxMTXlrbjlubTluqblhaznq4vlnIvmsJHlsI%2FlrbjmlrDnlJ%2FliIbnmbznm7jpl5zllY%2FpoYzoiIfop6PnrZQucGRm&u=LzAwMS9VcGxvYWQvMzE5L3JlbGZpbGUvMTU0ODUvOTU2NTkzOC80MjU5Zjg1My1hZDIxLTQwNjgtODUxMy0xYTJlYzhjNjUyNjQucGRm#page=1>)
+16. [青山｜115 年 6 月名額](<https://www.csjhs.ntpc.edu.tw/app/index.php?Action=downloadfile&cg=147&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMUDlPbEM4NDVyQlFQeEV6WnB5aUphVmZ6aXNPSEswRTJGVW1WQlJWQThrZVo2VmtMRDJnNDhmZlluNVI0K3ltUkRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=SjFJeXpwc2d3RjZhWTBIVW5icWd5dUtzS0QrYWFaVWlvU3RKdDhXUlRCVXlUMkpJc3VuQTVEcEhzUlpXZWJIb0NhNGNqR09kQUZrN29lU2E5SGV1UlVYOW9QbGZFQmh5U1pjbDY1WHA0OVo1QUYvb3dEVXRuMTQ3VkRUU29leWtKTUFaa09QV29jblc5djRUZDY4dlhpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ%3D%3D#page=1>)
