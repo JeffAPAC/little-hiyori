@@ -41,7 +41,7 @@
 @media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .calculator{padding:18px}.report .matrix td small{display:block}}
 @media(max-width:650px){
  .report{padding-top:18px;--gutter:12px}.report section{padding:18px 12px}.report h3{font-size:17px}
- #areas{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:4px}
+ #areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
  #areas button{padding-inline:2px;font-size:14px}
  .links{grid-template-columns:1fr}.links a{padding:10px 0}
  .report table{font-size:13px}.report th,.report td{padding:7px 4px}
@@ -125,3 +125,19 @@
  #outlook th,#outlook td{padding:4px}
  #outlook tbody small{display:inline}
 }
+
+#outlook tbody th:first-child,.matrix td span{white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
+#qingshan{border-left:4px solid #23654f;padding:8px 14px;margin:20px 0;background:#f2f7f2;border-radius:6px}
+#qingshan h2{font-size:1.12rem;margin:4px 0}
+#qingshan p{margin:.55em 0;line-height:1.65}
+.matrix td span{line-height:1.4;padding:4px 1px}
+
+#model>summary{width:fit-content;padding:7px 14px;border-radius:22px;border-color:#82ab97;color:#19523e;background:#f0f7ef}
+#model .how{border:1px solid var(--line);border-radius:16px;padding:0 16px 16px}
+#model .fields{gap:6px}
+#model label{margin:4px 0;max-width:100%}
+#model .fields label{min-width:128px}
+#model ul{padding-left:1.3em}
+#model li{margin-bottom:5px}
+#model #schoolResult{margin:12px 0;padding:14px;background:#f2f7f2;border-radius:12px;color:#173f33}
+#baseline{cursor:pointer;background:transparent;color:#185a46;border:1px solid #82ab97;border-radius:12px;padding:8px 12px;margin-top:6px}
