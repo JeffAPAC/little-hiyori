@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>學區與入學預測｜南港、內湖、汐止國小額滿紀錄｜小日和</title>
+<meta name="description" content="查南港、內湖、汐止公立國小 113 至 115 學年度新生額滿與解除紀錄。試算小一入學年，對照出生趨勢、設籍兒童人口與名額變化。">
+<link rel="canonical" href="https://kidlabtw.com/schools.html">
+<meta property="og:url" content="https://kidlabtw.com/schools.html"><meta property="og:title" content="南港、內湖、汐止｜學區與入學預測"><meta property="og:image" content="https://kidlabtw.com/og-cover.jpg">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=006">
+<style>
+.nav a[href="benefits.html"]{background:#1f5c47;color:white}
+#tabbar a[href="benefits.html"]{background:#e7f0e9;color:#15412f}
+#tabbar a[aria-current="page"]{box-shadow:inset 0 3px var(--green);color:var(--green-d)}
+@media(max-width:760px){#tabbar{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(min-width:761px) and (max-width:1120px){#nav a{padding:8px clamp(4px,calc(3vw - 20px),10px);font-size:14px}.site-head .bar{gap:6px}}
+@media(min-width:761px) and (max-width:875px){.site-head .saved span:not(.count){display:none}.site-head .bar{width:calc(100% - 22px)}}
+.shortcuts a[href="schools.html"]{background:#f9df9a;color:#493919;grid-column:1/-1}
+.shortcuts a[href="schools.html"]:hover{background:#205945;color:white}
+</style>
+<link rel="stylesheet" href="schools.css?v=1"></head>
+<body><a class="skip" href="#main">跳到主要內容</a>
+<header class="site-head"><div class="wrap bar"><a class="brand" href="index.html#home" aria-label="小日和 首頁"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F5C47"/><circle cx="20" cy="18" r="7" fill="#F2B544"/><path d="M4 31c5-6 11-8 16-8s11 2 16 8v1a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#FBF8F1"/></svg><span class="brand-name"><b>小日和</b><small>親子研究室</small></span></a><nav class="nav" id="nav" aria-label="主要分類"><a href="index.html#home">首頁</a><a href="hotels.html">親子飯店</a><a href="benefits.html">育兒政策</a><a href="schools.html" aria-current="page">學區預測</a><a href="index.html#play">一起玩</a><a href="index.html#feel">懂情緒</a><a href="index.html#grow">成長提醒</a><a href="weekly.html">育兒週報</a></nav><a class="saved" href="index.html#saved" aria-label="我的收藏"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3 14.7 3 8.6A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 9 2.2c0 6.1-9 11.9-9 11.9Z"/></svg><span>我的收藏</span><span class="count" id="savedCount"></span></a></div></header>
+<main class="wrap report" id="main">
+<div class="intro"><div><div class="eyebrow">南港　·　內湖　·　汐止　／　2026.12.30 查核</div>
+<h1>學區與入學預測</h1><p>查近三年小一額滿紀錄，看看孩子入學那年，當地同齡人口可能有多少變化。</p>
+<div id="areas" role="group" aria-label="選擇行政區"><button data-area="0" aria-pressed="true">三區比較</button><button data-area="1" aria-pressed="false">南港</button><button data-area="2" aria-pressed="false">內湖</button><button data-area="3" aria-pressed="false">汐止</button></div></div>
+<div class="calculator"><h2>孩子哪一年上小一？</h2>
+<div class="fields"><label>出生年<select id="byear"><option value="">請選擇</option><option value="2026">2026 年</option><option value="2025">2025 年</option><option value="2024">2024 年</option><option value="2023">2023 年</option><option value="2022">2022 年</option><option value="2021">2021 年</option><option value="2020">2020 年</option><option value="2019">2019 年</option><option value="2018">2018 年</option></select></label><label>出生日期<select id="period"><option value="">請選擇</option><option value="0">1/1 ～ 9/1</option><option value="1">9/2 ～ 12/31</option></select></label></div>
+<div aria-live="polite" id="enrol">以入學當年 9 月 1 日滿 6 歲推算。只在本頁計算，不儲存或上傳。</div></div></div>
+<nav class="jump" aria-label="本頁目錄"><a href="#history">額滿紀錄</a><a href="#births">出生趨勢</a><a href="#forecast">入學試算</a><a href="#sources">資料來源</a></nav>
+<section id="history">
+<div class="eyebrow">01　／　小一新生分發</div>
+<h2 class="heading">哪些國小連續三年額滿？</h2>
+<aside id="finding" aria-live="polite">南港東新、內湖潭美、汐止白雲與青山國中小（國小部），連續三年列入額滿審查。想在 2027 年入學，建議先查學區並準備備選校。</aside>
+<h3>三年春季名單與後續異動</h3>
+<p>「審」為額滿且需審查，「列」為列入額滿但免審查，「—」為春季名單未列。</p>
+<div class="matrix"><div class="scroller" tabindex="0"><table id="schools"><thead>
+<tr><th>行政區與校名</th><th>113 / 2024</th><th>114 / 2025</th><th>115 / 2026</th><th>後續異動與判讀</th></tr></thead>
+<tr><td><small>南港｜</small>東新國小</td><td><span class="審">審</span></td><td><span class="審">審</span></td><td><span class="審">審</span></td><td>三屆需審查，最後設籍日波動大</td></tr>
+<tr><td><small>南港｜</small>胡適國小</td><td><span class="審">審</span></td><td><span class="列">列</span></td><td><span class="—">—</span></td><td>審查轉為免審，再退出名單</td></tr>
+<tr><td><small>南港｜</small>南港國小</td><td><span class="列">列</span></td><td><span class="—">—</span></td><td><span class="—">—</span></td><td>近兩屆未列，留意新住宅入住</td></tr>
+<tr><td><small>內湖｜</small>潭美國小</td><td><span class="審">審</span></td><td><span class="審">審</span></td><td><span class="審">審</span></td><td>三屆需審查，優先準備備選校</td></tr>
+<tr><td><small>內湖｜</small>明湖國小</td><td><span class="列">列</span></td><td><span class="—">—</span></td><td><span class="列">列</span></td><td>隔年又列入，接近容量時易變動</td></tr>
+<tr><td><small>內湖｜</small>西湖國小</td><td><span class="—">—</span></td><td><span class="—">—</span></td><td><span class="—">—</span></td><td>2026/8/10 追加額滿</td></tr>
+<tr><td><small>內湖｜</small>麗山國小</td><td><span class="—">—</span></td><td><span class="列">列</span></td><td><span class="列">列</span></td><td>2026/8/21 解除額滿</td></tr>
+<tr><td><small>內湖｜</small>麗湖國小</td><td><span class="—">—</span></td><td><span class="—">—</span></td><td><span class="列">列</span></td><td>2026/8/10 解除額滿</td></tr>
+<tr><td><small>內湖｜</small>內湖國小</td><td><span class="列">列</span></td><td><span class="—">—</span></td><td><span class="列">列</span></td><td>2026/10/15 解除額滿</td></tr>
+<tr><td><small>汐止｜</small>白雲國小</td><td><span class="審">審</span></td><td><span class="審">審</span></td><td><span class="審">審</span></td><td>三屆登記審查，缺候補人數</td></tr>
+<tr><td><small>汐止｜</small>青山國中小（國小部）</td><td><span class="審">審</span></td><td><span class="審">審</span></td><td><span class="審">審</span></td><td>2026 年 6 月已達實收上限 93 人</td></tr></table></div></div>
+<small>只列三年內至少一次出現在公告的學校。台北採分發表，汐止採區公所報到表。兩市流程不同。西湖在春季後才列入，未列不保證現在有缺額。台北最新核對版本為 2026/10/15。</small>
+<div id="dates"><h3>相同的「額滿」，設籍門檻可能相差數年</h3>
+<div class="scroller" tabindex="0"><table id="cutoffs"><thead>
+<tr><th>最後設籍日</th><th>113 學年</th><th>114 學年</th><th>115 學年</th></tr></thead>
+<tr><td>東新</td><td>2021/10/04</td><td>2019/04/02</td><td>2026/01/09</td></tr>
+<tr><td>潭美</td><td>2021/08/24＊</td><td>2018/10/25</td><td>2020/01/20</td></tr></table></div>
+<p>＊潭美 113 學年註明具優先資格。日期為該屆分發結果，不能當下一屆保證。汐止兩校缺少同口徑日期。</p></div><p id="qing">青山 115 學年每班上限由 34 調為 33 人，實際可錄取數仍為 93 人，6 月公告當次無遞補名額。</p>
+<div class="note">資料來源見下方 01–06、16。查核範圍為公立國小普通新生，不涵蓋轉學、私校或特殊班別。</div>
+</section>
+<section id="births"><div class="eyebrow">02　／　出生登記　　2017–2025</div>
+<h2 class="heading">出生數往下走，三區的速度不同</h2>
+<p>2023 到 2025 年，南港減少 16.4%、內湖減少 22.3%、汐止減少 20.0%。南港和內湖在 2024 年都先回升，下一年才下降。</p>
+<b style="color:#006c63">● 南港</b>　<b style="color:#365bad">● 內湖</b>　<b style="color:#b44721">● 汐止</b>　<small style="display:inline">每年出生登記人數</small><div class="scroller" tabindex="0"><svg viewBox="0 0 706 230" role="img" aria-label="2017 年起三區趨勢，數值詳下表"><path d="M50 194H675" stroke="#d2deda"/><text x="41" y="198" text-anchor="end">0</text><path d="M50 165.33333333333334H675" stroke="#d2deda"/><text x="41" y="169.33333333333334" text-anchor="end">500</text><path d="M50 136.66666666666666H675" stroke="#d2deda"/><text x="41" y="140.66666666666666" text-anchor="end">1,000</text><path d="M50 108H675" stroke="#d2deda"/><text x="41" y="112" text-anchor="end">1,500</text><path d="M50 79.33333333333333H675" stroke="#d2deda"/><text x="41" y="83.33333333333333" text-anchor="end">2,000</text><path d="M50 50.66666666666666H675" stroke="#d2deda"/><text x="41" y="54.66666666666666" text-anchor="end">2,500</text><path d="M50 22H675" stroke="#d2deda"/><text x="41" y="26" text-anchor="end">3,000</text><text x="56" y="219" text-anchor="middle">2017</text><text x="132.25" y="219" text-anchor="middle">2018</text><text x="208.5" y="219" text-anchor="middle">2019</text><text x="284.75" y="219" text-anchor="middle">2020</text><text x="361" y="219" text-anchor="middle">2021</text><text x="437.25" y="219" text-anchor="middle">2022</text><text x="513.5" y="219" text-anchor="middle">2023</text><text x="589.75" y="219" text-anchor="middle">2024</text><text x="666" y="219" text-anchor="middle">2025</text><g><polyline stroke="#006c63" stroke-width="3" fill="none" points="56,119.29466666666667 132.25,123.824 208.5,127.264 284.75,139.992 361,147.27333333333334 437.25,152.376 513.5,150.71333333333334 589.75,144.86533333333333 666,157.82266666666666"/><circle cx="56" cy="119.29466666666667" r="4" fill="#006c63"><title>南港 2017｜1303</title></circle>
+<circle cx="132.25" cy="123.824" r="4" fill="#006c63"><title>南港 2018｜1224</title></circle>
+<circle cx="208.5" cy="127.264" r="4" fill="#006c63"><title>南港 2019｜1164</title></circle>
+<circle cx="284.75" cy="139.992" r="4" fill="#006c63"><title>南港 2020｜942</title></circle>
+<circle cx="361" cy="147.27333333333334" r="4" fill="#006c63"><title>南港 2021｜815</title></circle>
+<circle cx="437.25" cy="152.376" r="4" fill="#006c63"><title>南港 2022｜726</title></circle>
+<circle cx="513.5" cy="150.71333333333334" r="4" fill="#006c63"><title>南港 2023｜755</title></circle>
+<circle cx="589.75" cy="144.86533333333333" r="4" fill="#006c63"><title>南港 2024｜857</title></circle>
+<circle cx="666" cy="157.82266666666666" r="4" fill="#006c63"><title>南港 2025｜631</title></circle></g><g><polyline stroke="#365bad" stroke-width="3" fill="none" points="56,26.873333333333335 132.25,43.614666666666665 208.5,48.08666666666667 284.75,64.02533333333332 361,77.26933333333334 437.25,90.16933333333333 513.5,80.308 589.75,74.288 666,105.70666666666666"/><circle cx="56" cy="26.873333333333335" r="4" fill="#365bad"><title>內湖 2017｜2915</title></circle>
+<circle cx="132.25" cy="43.614666666666665" r="4" fill="#365bad"><title>內湖 2018｜2623</title></circle>
+<circle cx="208.5" cy="48.08666666666667" r="4" fill="#365bad"><title>內湖 2019｜2545</title></circle>
+<circle cx="284.75" cy="64.02533333333332" r="4" fill="#365bad"><title>內湖 2020｜2267</title></circle>
+<circle cx="361" cy="77.26933333333334" r="4" fill="#365bad"><title>內湖 2021｜2036</title></circle>
+<circle cx="437.25" cy="90.16933333333333" r="4" fill="#365bad"><title>內湖 2022｜1811</title></circle>
+<circle cx="513.5" cy="80.308" r="4" fill="#365bad"><title>內湖 2023｜1983</title></circle>
+<circle cx="589.75" cy="74.288" r="4" fill="#365bad"><title>內湖 2024｜2088</title></circle>
+<circle cx="666" cy="105.70666666666666" r="4" fill="#365bad"><title>內湖 2025｜1540</title></circle></g><g><polyline stroke="#b44721" stroke-width="3" fill="none" points="56,122.21866666666666 132.25,117.40266666666666 208.5,115.79733333333333 284.75,124.62666666666667 361,130.24533333333335 437.25,132.94 513.5,145.324 589.75,152.204 666,155.07066666666668"/><circle cx="56" cy="122.21866666666666" r="4" fill="#b44721"><title>汐止 2017｜1252</title></circle>
+<circle cx="132.25" cy="117.40266666666666" r="4" fill="#b44721"><title>汐止 2018｜1336</title></circle>
+<circle cx="208.5" cy="115.79733333333333" r="4" fill="#b44721"><title>汐止 2019｜1364</title></circle>
+<circle cx="284.75" cy="124.62666666666667" r="4" fill="#b44721"><title>汐止 2020｜1210</title></circle>
+<circle cx="361" cy="130.24533333333335" r="4" fill="#b44721"><title>汐止 2021｜1112</title></circle>
+<circle cx="437.25" cy="132.94" r="4" fill="#b44721"><title>汐止 2022｜1065</title></circle>
+<circle cx="513.5" cy="145.324" r="4" fill="#b44721"><title>汐止 2023｜849</title></circle>
+<circle cx="589.75" cy="152.204" r="4" fill="#b44721"><title>汐止 2024｜729</title></circle>
+<circle cx="666" cy="155.07066666666668" r="4" fill="#b44721"><title>汐止 2025｜679</title></circle></g></svg></div>
+<div class="scroller" tabindex="0"><table id="birthTable"><thead>
+<tr><th>出生年</th><th>南港</th><th>內湖</th><th>汐止</th><th>主要入學年＊</th></tr></thead>
+<tr><td>2017</td><td>1,303</td><td>2,915</td><td>1,252</td><td>2023</td></tr>
+<tr><td>2018</td><td>1,224</td><td>2,623</td><td>1,336</td><td>2024</td></tr>
+<tr><td>2019</td><td>1,164</td><td>2,545</td><td>1,364</td><td>2025</td></tr>
+<tr><td>2020</td><td>942</td><td>2,267</td><td>1,210</td><td>2026</td></tr>
+<tr><td>2021</td><td>815</td><td>2,036</td><td>1,112</td><td>2027</td></tr>
+<tr><td>2022</td><td>726</td><td>1,811</td><td>1,065</td><td>2028</td></tr>
+<tr><td>2023</td><td>755</td><td>1,983</td><td>849</td><td>2029</td></tr>
+<tr><td>2024</td><td>857</td><td>2,088</td><td>729</td><td>2030</td></tr>
+<tr><td>2025</td><td>631</td><td>1,540</td><td>679</td><td>2031</td></tr></table></div>
+<small>＊通常 1 月 1 日至 9 月 1 日出生者在滿 6 歲當年入學，9 月 2 日以後出生者落在下一屆。2026 年資料尚未涵蓋全年，此處只比較完整年度。</small>
+<h3>出生數與設籍人口有多大差距？</h3>
+<aside>2024 年汐止登記出生 729 人，2025 年底設籍的 1 歲人口卻有 1,032 人。兩者相差 303 人，可能受遷徙、登記時點等影響，無法全數歸為淨移入。</aside>
+<p>同樣比較 2024 出生數與 2025 年底 1 歲人口，南港是 857 與 728 人，內湖是 2,088 與 1,863 人。三區差異方向並不一致。</p>
+<div class="note">來源 07–14。南港 2025 年採戶籍動態全年合計，汐止 2017、2018 年依男、女嬰數相加。</div></section><section id="forecast"><div class="eyebrow">03　／　入學年度推估　　2026–2031</div>
+<h2 class="heading">未來五年，小一人口怎麼變？</h2>
+<p>以各區 2026 年推估同齡人口為 100。數字愈小，同齡人口相對愈少。以下是區域人口指數，不能解讀成錄取率、報名人數或額滿機率。</p>
+<h3>主要推估｜依各出生年設籍兒童數</h3>
+<div class="scroller" tabindex="0"><table id="population"><thead>
+<tr><th>入學年</th><th>南港</th><th>內湖</th><th>汐止</th></tr></thead>
+<tr><td>2026（115）</td><td><span class="meter"><i style="background:#006c63;width:100%"></i></span>100.0</td><td><span class="meter"><i style="background:#365bad;width:100%"></i></span>100.0</td><td><span class="meter"><i style="background:#b44721;width:100%"></i></span>100.0</td></tr>
+<tr><td>2027（116）</td><td><span class="meter"><i style="background:#006c63;width:90.2439024390244%"></i></span>90.2</td><td><span class="meter"><i style="background:#365bad;width:94.44608567208273%"></i></span>94.4</td><td><span class="meter"><i style="background:#b44721;width:92.77273976367134%"></i></span>92.8</td></tr>
+<tr><td>2028（117）</td><td><span class="meter"><i style="background:#006c63;width:81.18466898954703%"></i></span>81.2</td><td><span class="meter"><i style="background:#365bad;width:83.23485967503693%"></i></span>83.2</td><td><span class="meter"><i style="background:#b44721;width:87.99120637537784%"></i></span>88.0</td></tr>
+<tr><td>2029（118）</td><td><span class="meter"><i style="background:#006c63;width:78.1262098335269%"></i></span>78.1</td><td><span class="meter"><i style="background:#365bad;width:80.28064992614478%"></i></span>80.3</td><td><span class="meter"><i style="background:#b44721;width:82.63259137125584%"></i></span>82.6</td></tr>
+<tr><td>2030（119）</td><td><span class="meter"><i style="background:#006c63;width:82.53968253968253%"></i></span>82.5</td><td><span class="meter"><i style="background:#365bad;width:82.11225997045791%"></i></span>82.1</td><td><span class="meter"><i style="background:#b44721;width:83.6218741412476%"></i></span>83.6</td></tr>
+<tr><td>2031（120）</td><td><span class="meter"><i style="background:#006c63;width:71.15756871854433%"></i></span>71.2</td><td><span class="meter"><i style="background:#365bad;width:68.43426883308715%"></i></span>68.4</td><td><span class="meter"><i style="background:#b44721;width:69.13987359164605%"></i></span>69.1</td></tr></table></div>
+<aside>與 2026 年相比，2027 年三區約少 6%～10%。2028～2029 年差距擴大，2030 年三區都有小幅回升的可能。2031 年用到未滿 1 歲的人口，受後續遷徙影響更大。</aside>
+<h3>交叉檢查｜只用年度出生登記數</h3>
+<div class="scroller" tabindex="0"><table id="birthIndex"><thead>
+<tr><th>地區</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th></tr></thead>
+<tr><td>南港</td><td>100.0</td><td>84.4</td><td>74.4</td><td>73.4</td><td>81.0</td><td>69.5</td></tr>
+<tr><td>內湖</td><td>100.0</td><td>89.5</td><td>79.9</td><td>81.6</td><td>87.0</td><td>73.0</td></tr>
+<tr><td>汐止</td><td>100.0</td><td>90.8</td><td>85.7</td><td>73.0</td><td>61.0</td><td>55.2</td></tr></table></div>
+<p>兩種算法對 2030 年汐止的判斷最不同。單靠出生數算出 61.0，改看設籍兒童則是 83.6。建議先用後者規劃，入學前再查學區內的實際人數。</p>
+<h3>調整情境｜如果學校減班或變熱門</h3>
+<label>入學年 <select id="year"><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>2031</option></select></label>
+<label>名額變化 <select id="seats"><option value="0">0%</option><option value="-5">-5%</option><option value="-10">-10%</option><option value="-15">-15%</option><option value="-20">-20%</option><option value="10">10%</option></select></label>
+<label>選校需求變化 <select id="demand"><option value="0">0%</option><option value="5">5%</option><option value="10">10%</option><option value="15">15%</option><option value="20">20%</option><option value="-10">-10%</option></select></label>
+<aside id="result" aria-live="polite"></aside>
+<small>相對壓力＝設籍人口指數 ×（1＋額外選校需求變化）÷（1＋名額變化）。以 2026 年為 100，高於 100 表示壓力增加。這是試算，未假設個別學校目前剛好滿招。只有知道各校基準報名人數和名額才能估算是否超額。</small>
+<div class="note">資料來源 07–15。名額與選校偏好預設不變。網頁可調整情境，列印只保留目前選擇。</div></section>
+<section id="sources"><div class="eyebrow">04　／　資料、假設與查核方式</div><h2 class="heading">把出生年對回小一入學年</h2>
+<p>依 9 月 1 日滿 6 歲原則，2027 年入學通常對應 2020/9/2～2021/9/1 出生。由於只有整年資料，以前一年約 4 個月、後一年約 8 個月估算，未校正出生季節差異。</p>
+<h3>設籍人口基礎表｜人</h3>
+<div class="scroller" tabindex="0"><table id="residents"><thead>
+<tr><th>出生年</th><th>觀察年底</th><th>足歲</th><th>南港</th><th>內湖</th><th>汐止</th></tr></thead>
+<tr><td>2019</td><td>2023</td><td>4</td><td>981</td><td>2,370</td><td>1,303</td></tr>
+<tr><td>2020</td><td>2024</td><td>4</td><td>801</td><td>2,200</td><td>1,168</td></tr>
+<tr><td>2021</td><td>2025</td><td>4</td><td>765</td><td>2,097</td><td>1,104</td></tr>
+<tr><td>2022</td><td>2025</td><td>3</td><td>666</td><td>1,769</td><td>1,049</td></tr>
+<tr><td>2023</td><td>2025</td><td>2</td><td>676</td><td>1,833</td><td>979</td></tr>
+<tr><td>2024</td><td>2025</td><td>1</td><td>728</td><td>1,863</td><td>1,032</td></tr>
+<tr><td>2025</td><td>2025</td><td>0</td><td>555</td><td>1,385</td><td>742</td></tr></table></div>
+<p>以南港為例，2026 年基準約為（981＋2 × 801）÷ 3＝861 人，2027 年約為（801＋2 × 765）÷ 3＝777 人。兩者相除再乘 100，得到 90.2。</p>
+<small>為避免把五歲以上五年齡組均分，2019 與 2020 年出生者分別採 2023、2024 年底的 4 歲人口，其餘採 2025 年底人口。觀察年齡不同，越遠期越不確定。未納入私校、跨區就學、遷居、學區邊界調整或招生政策變更。</small>
+<h3>每年更新時，先向學校確認三個數字</h3>
+<p>先查當屆學區內設籍適齡人數，再問核定班數與實際可收人數，最後查前一屆審查後改分發或候補人數。若有大型住宅交屋，另查所在里鄰的幼兒數。</p>
+<h3>官方公告與原始表格</h3><div class="links"><a target="_blank" rel="noreferrer" href="https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf#page=2">01　台北市 113｜5 月分發表</a>
+<a target="_blank" rel="noreferrer" href="https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&amp;fId=80#page=1">02　台北市 114｜分發表</a>
+<a target="_blank" rel="noreferrer" href="https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e#page=1">03　台北市 115｜10 月更新</a>
+<a target="_blank" rel="noreferrer" href="https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202403251748390.pdf&amp;filedisplay=113%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8-0325.pdf&amp;flag=doc#page=1">04　汐止 113｜報到表</a>
+<a target="_blank" rel="noreferrer" href="https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202503181104540.pdf&amp;filedisplay=114%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&amp;flag=doc#page=1">05　汐止 114｜報到表</a>
+<a target="_blank" rel="noreferrer" href="https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202603271702160.pdf&amp;filedisplay=115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&amp;flag=doc#page=1">06　汐止 115｜報到表</a>
+<a target="_blank" rel="noreferrer" href="https://www-ws.gov.taipei/001/Upload/425/relfile/18388/8820/e157ef0f-2082-4065-9b35-8f3fbe6b1eb9.pdf#page=3">07　南港｜歷年出生人數</a>
+<a target="_blank" rel="noreferrer" href="https://www-ws.gov.taipei/Download.ashx?icon=..pdf&amp;n=Mi0x5ZCE6aCF5oi257GN5YuV5oWL55m76KiY57Wx6KiI6KGoLnBkZg%3D%3D&amp;u=LzAwMS9VcGxvYWQvNDI1L3JlbGZpbGUvMTgzODgvODg3MC83YzBkNjk4ZC0zN2IwLTQ5YmYtODBkZS0yNjVmMGM1N2RjMjEucGRm#page=2">08　南港｜114 年戶籍動態</a>
+<a target="_blank" rel="noreferrer" href="https://www-ws.gov.taipei/Download.ashx?icon=..pdf&amp;n=5q235bm05Ye655Sf5Lq65pW444CB57KX5Ye655Sf546H44CB5q275Lqh5Lq65pW444CB57KX5q275Lqh546H44CB57WQ5ama5bCN5pW4546H44CB57KX57WQ5ama546H44CB6Zui5ama5bCN5pW444CB57KX6Zui5ama546HLnBkZg%3D%3D&amp;u=LzAwMS9VcGxvYWQvNDI2L3JlbGZpbGUvMC8yNzA2MC9jYjIwM2FiZi1mYWEwLTQ1MTAtYTYzNS0xYWQ2OTE4ZTliZmYucGRm">09　內湖｜歷年出生人數</a>
+<a target="_blank" rel="noreferrer" href="https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi09%2F202408141117400.pdf&amp;filedisplay=113%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%AC%B0%E5%85%92%E5%87%BA%E7%94%9F%E4%BA%BA%E5%8F%A3%E6%A6%82%E6%B3%81%E5%88%86%E6%9E%90.pdf&amp;flag=doc#page=17">10　汐止｜出生統計至 112 年</a>
+<a target="_blank" rel="noreferrer" href="https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi10%2F202611231202480.pdf&amp;filedisplay=114%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%B1%90%E6%AD%A2%E5%8D%80%E5%AC%B0%E5%85%92%E5%87%BA%E7%94%9F%E4%BA%BA%E5%8F%A3%E6%A6%82%E6%B3%81%E5%88%86%E6%9E%90.pdf&amp;flag=doc#page=17">11　汐止｜出生統計至 114 年</a>
+<a target="_blank" rel="noreferrer" href="https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_112.pdf#page=65">12　內政部｜112 年人口統計表二</a>
+<a target="_blank" rel="noreferrer" href="https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_113.pdf#page=65">13　內政部｜113 年人口統計表二</a>
+<a target="_blank" rel="noreferrer" href="https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_114.pdf">14　內政部｜114 年人口統計表二</a>
+<a target="_blank" rel="noreferrer" href="https://www-ws.gov.taipei/Download.ashx?icon=.pdf&amp;n=NS7oh7rljJfluIIxMTXlrbjlubTluqblhaznq4vlnIvmsJHlsI%2FlrbjmlrDnlJ%2FliIbnmbznm7jpl5zllY%2FpoYzoiIfop6PnrZQucGRm&amp;u=LzAwMS9VcGxvYWQvMzE5L3JlbGZpbGUvMTU0ODUvOTU2NTkzOC80MjU5Zjg1My1hZDIxLTQwNjgtODUxMy0xYTJlYzhjNjUyNjQucGRm#page=1">15　北市教育局｜入學年齡</a>
+<a target="_blank" rel="noreferrer" href="https://www.csjhs.ntpc.edu.tw/app/index.php?Action=downloadfile&amp;cg=147&amp;file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMUDlPbEM4NDVyQlFQeEV6WnB5aUphVmZ6aXNPSEswRTJGVW1WQlJWQThrZVo2VmtMRDJnNDhmZlluNVI0K3ltUkRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&amp;fname=SjFJeXpwc2d3RjZhWTBIVW5icWd5dUtzS0QrYWFaVWlvU3RKdDhXUlRCVXlUMkpJc3VuQTVEcEhzUlpXZWJIb0NhNGNqR09kQUZrN29lU2E5SGV1UlVYOW9QbGZFQmh5U1pjbDY1WHA0OVo1QUYvb3dEVXRuMTQ3VkRUU29leWtKTUFaa09QV29jblc5djRUZDY4dlhpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ%3D%3D#page=1">16　青山｜115 年 6 月名額</a></div>
+<div class="note">資料查核日 2026/12/30　·　教育局、區公所、戶政事務所、內政部及學校公告。年度數據與估算請分開使用。</div></section>
+<div class="exports"><button onclick="window.print()">列印／存成 PDF</button><button id="csv">下載三區資料 CSV</button><a href="#main">回到上方 ↑</a></div>
+</main>
+<nav class="tabbar" id="tabbar" aria-label="快速切換">
+<a href="index.html#home"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4Z"/><path d="M10 20v-5h4v5"/></svg><span>首頁</span></a>
+<a href="hotels.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>飯店</span></a>
+<a href="benefits.html"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.2c-.5-.8-1.5-1.3-2.8-1.3-1.6 0-2.8.8-2.8 2s1 1.7 2.8 2.1 2.9 1 2.9 2.2-1.3 2-2.9 2c-1.4 0-2.4-.6-2.9-1.4M12 6.3v1.6m0 8.2v1.6"/></svg><span>政策</span></a>
+<a href="schools.html" aria-current="page"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Zm0 15A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span>學區</span></a>
+<a href="index.html#play"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><rect x="13" y="12" width="7" height="7" rx="1.5"/><path d="M6 21l2-5 2 5"/><path d="m16.5 3 3 5h-6Z"/></svg><span>一起玩</span></a>
+<a href="index.html#feel"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M8.8 14.2q3.2 3 6.4 0"/></svg><span>懂情緒</span></a>
+<a href="index.html#saved"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S3 14.7 3 8.6A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 9 2.2c0 6.1-9 11.9-9 11.9Z"/></svg><span>收藏</span></a>
+</nav>
+<script src="schools.js?v=1"></script></body></html>

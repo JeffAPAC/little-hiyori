@@ -147,9 +147,9 @@ function inner(){
 }
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
- const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
+ const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['schools','學區預測','schools.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
  $('#nav').innerHTML=top.map(([k,v,h])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${v}</a>`).join('')
- const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['benefits','政策','benefits.html','coin'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
+ const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['benefits','政策','benefits.html','coin'],['schools','學區','schools.html','book'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
  $('#tabbar').innerHTML=tabs.map(([k,v,h,g])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${icon(g,22)}<span>${v}</span></a>`).join('')
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
@@ -157,6 +157,10 @@ function render(){
  const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home():home()):inner()
  $('main').innerHTML=(daily?Family.controls():'')+body
  if(daily){
+ const schoolsLink=document.createElement('a')
+ schoolsLink.href='schools.html'
+ schoolsLink.textContent='學區與入學預測'
+ $('.shortcuts').append(schoolsLink)
  Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
  daily.bind(page)
  }

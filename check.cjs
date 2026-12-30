@@ -105,3 +105,23 @@ for(const id of [2,5,6,7,9,10,11,12,13,14,16,17,18,19,20,21]){
 }
 assert(!read('app.js').includes('家庭福利指南'))
 console.log('OK',welfareCards.length,'local welfare cards')
+
+// 學區頁使用同一組設籍人口推算靜態表與互動結果。
+{
+ const page=read('schools.html')
+ new vm.Script(read('schools.js'))
+ for(const file of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
+ for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
+ assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,16)
+ const table=id=>page.split('<table id="'+id+'">')[1].split('</table>')[0].split('<tr>').slice(2)
+ assert.equal(table('schools').length,11)
+ const numbers=id=>table(id).map(row=>Array.from(row.matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/g),m=>Number(m[1].replace(/<[^>]+>/g,'').replaceAll(',',''))).slice(-3))
+ const residents=numbers('residents'), index=numbers('population')
+ assert.equal(residents.length,7)
+ assert.equal(index.length,6)
+ for(let j=0;j<3;j++){
+  const weighted=i=>residents[i][j]+2*residents[i+1][j]
+  index.forEach((r,i)=>assert.equal(r[j],Number((100*weighted(i)/weighted(0)).toFixed(1))))
+ }
+ console.log('OK schools: 11 schools, 16 sources, 18 cohort indices')
+}
