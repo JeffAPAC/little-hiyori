@@ -126,3 +126,5 @@ index.html 使用 app.js v017 和 family.js v3。#care、#outings、#services �
 ## 2026-12-30｜展開式導覽
 
 桌機與手機共用 navItem 和 groups。點摘要原地開合。舊分類連結載入首頁並展開對應選單。
+
+手機 #tabbar 現在位於 .site-head 內，與桌機同樣從頂部開啟，子項導向原網址。

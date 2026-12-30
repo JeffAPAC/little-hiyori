@@ -250,3 +250,4 @@ for(const key of ['care','outings','services']){
  assert.equal(vm.runInNewContext('page',ctx),'home')
 }
 console.log('OK category disclosures, legacy URLs and nested links')
+assert(read('index.html').split('</header>')[0].includes('id="tabbar"'))
