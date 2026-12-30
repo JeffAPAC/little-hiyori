@@ -27,3 +27,7 @@
 檢查三組選單切換、外點與 Esc 收合、子項連結，以及從 #care、#outings、#services 進入時的預設展開。
 
 手機捲動後驗證導覽仍在上方，展開不改變原有頁面位置。
+
+## 2026-12-30｜共用頁首
+
+執行 node generate-hotels.cjs、node generate-discovery.cjs 與 node check.cjs。上線後從補助頁開啟出遊選單並進入飯店與餐廳，再由育兒日常回分齡工具。

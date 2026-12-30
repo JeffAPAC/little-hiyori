@@ -3,11 +3,11 @@ const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/
 const read=p=>fs.readFileSync(p,'utf8')
 const el={classList:{toggle(){}},showModal(){},close(){}}
 const ctx={document:{querySelector:()=>el},location:{hash:''},window:{},scrollTo(){}}
-vm.runInNewContext(read('hotels-data.js')+'\n'+read('content.js')+'\n'+read('art.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
+vm.runInNewContext(read('hotels-data.js')+'\n'+read('content.js')+'\n'+read('art.js')+'\n'+read('site-nav.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
 assert.equal(new Set(ctx.data.map(x=>x[2])).size,ctx.data.length)
 for(const route of ctx.routes){ctx.location.hash='#'+route;ctx.window.onhashchange()}
 ctx.data.forEach((_,i)=>{ctx.openCard(i);ctx.toggle(i);ctx.toggle(i)})
-for(const p of fs.readdirSync('.').filter(p=>/\.(html|md)$/.test(p)||p==='app.js')){
+for(const p of fs.readdirSync('.').filter(p=>/\.(html|md)$/.test(p)||p==='app.js'||p==='site-nav.js')){
  for(const [,link] of read(p).matchAll(/(?:href="|src="|\]\()([a-zA-Z0-9_.-]+\.[a-z]+)(?=[?"#)])/g))assert(fs.existsSync(link),p+' missing '+link)
 }
 for(const name of fs.readdirSync('.').filter(x=>/^weekly-.*\.html$/.test(x)))assert(read('weekly.html').includes(name))
@@ -115,7 +115,7 @@ console.log('OK',welfareCards.length,'local welfare cards')
  assert(!/<details[^>]+ open\b/.test(page))
  for(const m of read('schools.js').matchAll(/\bel\('([\w-]+)'\)/g))assert(page.includes('id="'+m[1]+'"'),m[1])
  new vm.Script(read('schools.js'))
- for(const file of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
+ for(const file of ['index.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
  assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,22)
  const table=id=>page.split('<table id="'+id+'"')[1].split('</table>')[0].split('<tr>').slice(2)
@@ -219,7 +219,7 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
 
 {
  const html=read('restaurants.html')
- for(const f of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(f).includes('restaurants.html'))
+ for(const f of ['index.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(f).includes('restaurants.html'))
  const items=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0]).itemListElement
  assert.equal(items.length,10)
  assert.equal(new Set(items.map(x=>x.item.url)).size,items.length)
@@ -239,15 +239,20 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
 
 for(const key of ['care','outings','services']){
  const [title,glyph,links]=vm.runInNewContext('groups.'+key,ctx)
- for(const mobile of [true,false]){
-  const markup=ctx.navItem(key,title,'#'+key,glyph,mobile,key)
+ for(const base of ["","index.html"]){
+  const markup=ctx.navItem(key,title,'#home',key,base)
   assert(markup.includes(' open><summary')&&markup.includes(title))
   assert(!markup.includes('href="#'+key+'"'))
-  for(const [href] of links)assert(markup.includes('href="'+href+'"'))
+  for(const [href] of links)assert(markup.includes('href="'+(href.startsWith('#')?base:'')+href+'"'))
  }
  ctx.location.hash='#'+key
  ctx.window.onhashchange()
  assert.equal(vm.runInNewContext('page',ctx),'home')
 }
 console.log('OK category disclosures, legacy URLs and nested links')
-assert(read('index.html').split('</header>')[0].includes('id="tabbar"'))
+for(const path of fs.readdirSync('.').filter(x=>x.endsWith('.html'))){
+ const s=read(path)
+ assert.equal((s.match(/id="kidlab-header"/g)||[]).length,1,path)
+ assert.equal((s.match(/src="site-nav\.js\?v=1"/g)||[]).length,1,path)
+ assert(!s.includes('<nav class="tabbar"'),path)
+}

@@ -5,7 +5,6 @@ function generate(db){
  places:['family-map','免費親子館與室內景點地圖','從住家附近找一個雨天去處。選擇場館後，可直接查看位置或規劃路線。','親子館以 0～6 歲親子自由探索為主，課程、材料或臨托可能另收費。新北原則上一名家長陪 1～2 名幼兒，實際場次及混齡限制請先問館方。'],
  goods:['baby-prices','尿布與濕巾價格簿','包裝不同，換算成每片、每抽就好比。輸入一天用量，看看一個月要花多少。','通路公開標價快照，未計運費、會員券或回饋。每款依相同通路與規格逐次記錄。售完保留歷史，不列入預設比較。請到原頁確認現價。']
  }
- const nav=Object.values(configs).map(([slug,name])=>'<a href="'+slug+'.html">'+name+'</a>').join('')
  const select=(name,label,values)=>'<label>'+label+'<select id="'+name+'">'+values.map(x=>'<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>').join('')+'</select></label>'
  const ext=(url,title)=>'<a target="_blank" rel="noreferrer" href="'+esc(url)+'">'+title+' ↗</a>'
  const files={}
@@ -33,7 +32,7 @@ function generate(db){
   const canonical='https://kidlabtw.com/'+slug+'.html'
   files[slug+'.html']=`<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}｜小日和・親子研究室</title><meta name="description" content="${desc}"><meta property="og:title" content="${title}｜小日和"><meta property="og:description" content="${desc}"><meta property="og:url" content="${canonical}"><link rel="canonical" href="${canonical}"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="find.css?v=1"></head>
-<body data-page="${kind}"><header><a class="brand" href="index.html">☀ 小日和</a><nav>${nav}</nav></header>
+<body data-page="${kind}"><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=1"></script>
 <main><div class="hero"><small>親子研究室　／　${goods?'日常採買':'週末出門'}</small><h1>${title}</h1><p>${desc}</p></div>
 <form id="filters">${inputs}<button type="reset">重設</button></form>
 <p class="note">${note}</p>

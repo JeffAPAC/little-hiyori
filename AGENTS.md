@@ -32,10 +32,14 @@
 
 ## 2026-12-30｜出遊與育兒分類
 
-分類入口集中在 app.js 的 groups，保留舊網址，勿在 Family.controls 重建捷徑列。增刪餐廳同步維護清單、卡片、ItemList、check.cjs 與 SOURCES.md。
+分類入口集中在 site-nav.js 的 groups，保留舊網址，勿在 Family.controls 重建捷徑列。增刪餐廳同步維護清單、卡片、ItemList、check.cjs 與 SOURCES.md。
 
 ## 2026-12-30｜展開式導覽
 
 保留原生 details / summary 和子項網址，點大分類不換頁。
 
 保持桌機與手機導覽都在頁首，勿恢復底部導覽或分類中間頁。
+
+## 2026-12-30｜共用頁首
+
+每個公開 HTML 頁面保留唯一 #kidlab-header 及緊鄰的 site-nav.js。導覽資料只改 site-nav.js 的 groups。改版需同步兩個產生器與所有引用頁。

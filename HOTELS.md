@@ -60,3 +60,7 @@ generate-hotels.cjs 維護分區導讀，輸出 hotels-*.html，回填研究室 
 ## 2026-12-30｜出遊與育兒分類
 
 首頁從 [親子出遊](index.html#outings) 進入飯店研究室，同一分類也有 [雙北親子餐廳](restaurants.html)。餐廳推薦不計入旅宿評分。
+
+## 2026-12-30｜共用頁首
+
+generate-hotels.cjs 為單館、地區、價格及家長專題加入全站頂部選單，保留麵包屑導覽。

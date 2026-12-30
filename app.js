@@ -14,117 +14,6 @@ const issues=[
  {no:'001',date:'2026.12.30',href:'weekly-2026-12-30.html',title:'兩個孩子，一本書怎麼玩？',summary:'一起讀一頁的方法、三本繪本的價格和人氣、礁溪住宿券怎麼算，以及托嬰交接的兩個問題。'}
 ]
 const daily=typeof Daily!=='undefined'?Daily:null
-const groups={
- "care": [
-  "育兒日常",
-  "play",
-  [
-   [
-    "#guide",
-    "孕期到入學",
-    "按年齡找照顧重點"
-   ],
-   [
-    "#health",
-    "副食品與健康",
-    "吃飯、睡眠與健康照顧"
-   ],
-   [
-    "#compare",
-    "用品與送托",
-    "整理採買和送托需求"
-   ],
-   [
-    "baby-prices.html",
-    "尿布與濕巾查價",
-    "換算單片價格，看看歷史紀錄"
-   ],
-   [
-    "#play",
-    "一起玩",
-    "在家就能玩的親子遊戲"
-   ],
-   [
-    "#feel",
-    "懂情緒",
-    "了解孩子的脾氣和回應方法"
-   ],
-   [
-    "#grow",
-    "成長提醒",
-    "最近可以觀察哪些變化"
-   ]
-  ]
- ],
- "outings": [
-  "親子出遊",
-  "pin",
-  [
-   [
-    "restaurants.html",
-    "雙北親子餐廳嚴選",
-    "看招牌菜、兒童椅與推車空間"
-   ],
-   [
-    "weekend.html",
-    "雙北週末活動",
-    "找有日期的活動"
-   ],
-   [
-    "family-map.html",
-    "免費親子地圖",
-    "找附近的親子館與室內景點"
-   ],
-   [
-    "hotels.html",
-    "親子飯店",
-    "比較住宿、設施與雨天玩法"
-   ],
-   [
-    "#weekend",
-    "週末去哪玩",
-    "從家庭行程靈感開始"
-   ]
-  ]
- ],
- "services": [
-  "補助與入學",
-  "book",
-  [
-   [
-    "benefits.html",
-    "育兒政策與補助",
-    "看各地申請條件與期限"
-   ],
-   [
-    "schools.html",
-    "學區與入學預測",
-    "查歷年額滿資料與預測"
-   ]
-  ]
- ]
-}
-function navItem(key,label,url,glyph,mobile,initial){
- const title=mobile?icon(glyph,22)+'<span>'+label+'</span>':label
- if(!Object.hasOwn(groups,key))return '<a href="'+url+'"'+(page===key?' aria-current="page"':'')+'>'+title+'</a>'
- const links=groups[key][2]
- const active=links.some(([href])=>href==='#'+page)
- const content=links.map(([href,text])=>'<a href="'+href+'"'+(href==='#'+page?' aria-current="page"':'')+'>'+text+'</a>').join('')
- return '<details class="nav-group" name="categories"'+(initial===key?' open':'')+'><summary'+(active?' class="selected"':'')+'>'+title+'</summary><div class="submenu">'+content+'</div></details>'
-}
-function closeMenus(except){
- for(const menu of document.querySelectorAll('.nav-group[open]'))if(menu!==except)menu.open=false
-}
-if(daily){
- document.addEventListener('click',e=>closeMenus(e.target.closest('summary')?.parentElement))
- document.addEventListener('focusin',e=>closeMenus(e.target.closest('.nav-group')))
- document.addEventListener('keydown',e=>{
-  if(e.key!=='Escape')return
-  const menu=document.querySelector('.nav-group[open]')
-  if(menu){menu.open=false;menu.querySelector('summary').focus()}
- })
- window.matchMedia('(max-width:760px)').addEventListener('change',()=>closeMenus())
-}
 const pages={...Object.fromEntries(Object.entries(groups).map(([k,v])=>[k,v[0]])),...daily?.pages,home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
 const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
 const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
@@ -313,16 +202,8 @@ function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
  const initial=Object.hasOwn(groups,page)?page:null
  if(initial)page="home"
- const top=[['home','首頁','#home','house'],...Object.entries(groups).map(([key,[title,glyph]])=>[key,title,'#'+key,glyph]),['weekly','育兒報導','weekly.html','grow']]
- function nav(mobile){
-  const expand=initial&&daily&&mobile===window.matchMedia('(max-width:760px)').matches
-  return top.map(args=>navItem(...args,mobile,expand?initial:null)).join('')
- }
- $('#nav').innerHTML=nav(false)
- $('#tabbar').innerHTML=nav(true)
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
- $('#savedCount').textContent=n?String(n):''
- $('.saved').classList.toggle('active',page==='saved')
+ kidNav('#'+page,initial,n)
  const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
  $('main').innerHTML=(daily?Family.controls():'')+body
  if(daily){

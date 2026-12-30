@@ -121,10 +121,14 @@ app.js 的 reports() 同時用於分齡首頁與一般首頁，出刊時兩種�
 
 ## 2026-12-30｜出遊與育兒分類
 
-index.html 使用 app.js v017 和 family.js v3。#care、#outings、#services 各自展開子選單，收藏在頁首。親子出遊可進 restaurants.html。十張卡片的分享 ID 請勿更動，手機測試要涵蓋從舊連結進入、返回清單及切換分類。
+index.html 使用 app.js v018 和 family.js v3。#care、#outings、#services 各自展開子選單，收藏在頁首。親子出遊可進 restaurants.html。十張卡片的分享 ID 請勿更動，手機測試要涵蓋從舊連結進入、返回清單及切換分類。
 
 ## 2026-12-30｜展開式導覽
 
 桌機與手機共用 navItem 和 groups。點摘要原地開合。舊分類連結載入首頁並展開對應選單。
 
-手機 #tabbar 現在位於 .site-head 內，與桌機同樣從頂部開啟，子項導向原網址。
+手機導覽現在位於 #kidlab-header 內，與桌機同樣從頂部開啟，子項導向原網址。
+
+## 2026-12-30｜共用頁首
+
+site-nav.js v1 共用選單使用 Shadow DOM 隔離各頁樣式。app.js v018 更新目前分類和收藏數。所有公開頁都需帶頁首，詳見 TEMPLATE.md。
