@@ -6,7 +6,7 @@
 <script>
 // 設計檢查用：?src=../index.html&w=375&h=812，以固定寬度預覽頁面。只接受站內相對路徑。
 const q=new URLSearchParams(location.search), f=document.getElementById('f')
-const src=q.get('src')||'../index.html', w=Math.min(1920,Math.max(320,+q.get('w')||375)), h=Math.min(4000,Math.max(400,+q.get('h')||812))
+const src=q.get('src')||'../index.html', w=Math.min(1920,Math.max(320,+q.get('w')||375)), h=Math.min(12000,Math.max(400,+q.get('h')||812))
 const safe=/^\.\.\/[a-z0-9._-]+\.html([?#][\w=&%-]*)?$/i.test(src)
 f.width=w;f.height=h;if(safe)f.src=src
 document.getElementById('label').textContent=safe?w+' × '+h+'　'+src:'只接受站內頁面'
