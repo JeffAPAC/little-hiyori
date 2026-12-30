@@ -88,3 +88,7 @@ benefits.html 內有 16 個 data-place 托育窗口和 54 張 benefit 卡。跨�
 ## 2026-12-30｜小一額滿簡表
 
 schools.html 的 #outlook 為主表，#schools 留存春季明細，115 異動顯示在主表。116 預測為本站依三年額滿審查紀錄與區域人口趨勢作的編輯判斷。新年度公告後需把預測改為公告結果並重評下一屆，更新兩表、摘要、CSV 欄名、資源版本與 check.cjs。地區切換時 #predicted 取自主表。列印預設只有簡表，要列印其他內容可先展開。
+
+## 2026-12-30｜首期育兒日報與月報
+
+報導總覽沿用 weekly.html，首頁 app.js 保留 issues 週報陣列，日報及月報各有獨立入口。日報檔名 daily-YYYY-MM-DD.html，月報 monthly-YYYY-MM.html 依觀察月份命名。本次刊出 12/30 日報與 11 月回顧。下期保留歷史頁，更新總覽、首頁、RSS、sitemap、llms 與來源。日報及月報排程同樣只整理草稿，本次僅授權這兩篇刊登。

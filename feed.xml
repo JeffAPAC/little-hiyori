@@ -1,12 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>小日和週報</title>
+  <title>小日和育兒報導</title>
   <link>https://kidlabtw.com/weekly.html</link>
   <atom:link href="https://kidlabtw.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>給台灣家長的育兒週報：每期一個家裡真的會遇到的問題，附今晚可以做的事和來源。</description>
+  <description>給台灣家長的育兒日報、週報與月報。</description>
   <language>zh-TW</language>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:00:00 +0000</lastBuildDate>
+  <item>
+    <title>新北補發兒童補助，存摺上怎麼看？｜小日和育兒日報 2026.12.30</title>
+    <link>https://kidlabtw.com/daily-2026-12-30.html</link>
+    <guid isPermaLink="true">https://kidlabtw.com/daily-2026-12-30.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <description>查對補發金額、看懂輪狀病毒疫苗的月齡上限，再看高雄公托換手與桃園親子活動。</description>
+  </item>
+  <item>
+    <title>托嬰還是找保母？先算進接送和請假的時間｜小日和育兒月報 2026.11</title>
+    <link>https://kidlabtw.com/monthly-2026-11.html</link>
+    <guid isPermaLink="true">https://kidlabtw.com/monthly-2026-11.html</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <description>11 月育兒回顧，從送托、奶瓶清洗機到兩寶出遊，整理幼兒疫苗與小一入學時程。</description>
+  </item>
   <item>
     <title>兩個孩子，一本書怎麼玩？｜小日和週報 001</title>
     <link>https://kidlabtw.com/weekly-2026-12-30.html</link>

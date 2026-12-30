@@ -413,3 +413,34 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-30｜小一額滿簡表
 
 沿用本頁上列 01～16 的資料。主表 113、114 取春季名單，115 納入台北 10 月 15 日版異動，西湖追加，麗山、麗湖與內湖解除。汐止依區公所報到表。116 學年三區同齡人口指數均下降，假定名額與學區不變，連續三年列入且需審查的校預測會滿，其餘預測不會滿。這是本站依歷史紀錄做的方向判斷，沒有逐校報名或實際名額資料，未驗證準確率。明湖、西湖的不確定性較高。
+
+## 2026-12-30｜首期育兒日報與月報
+
+台北時間 2026-12-30 13:56 查核。12/30 日報觀察近 24 小時及政策生效提醒，另回查 11 月。各頁附原始連結、適用範圍、限制及可見互動。公開社群樣本不足以推論排名，影片指標均為索引累積快照。
+
+### [2026.12.30 日報](daily-2026-12-30.html)
+
+- [新北市政府社會局｜六大社福津貼調升補發半年](https://www.ntpc.gov.tw/ch/home.jsp?dataserno=65b247becd41db114ec427185480543e&id=e8ca970cde5c00e1)
+- [疾管署｜輪狀病毒疫苗問答](https://www.cdc.gov.tw/Category/QAPage/XRNsmjyRt6JVQJyVK4RRng)
+- [《知新聞》12 月 29 日 16:43 的報導](https://www.knews.com.tw/news/3F979363ADAB64E26165D1D1E95A264F)
+- [公托換老闆 老師不續任 60嬰童沒人顧 家長氣炸](https://www.youtube.com/watch?v=uEtDdwc4jRY)
+- [苦等半年爆停托危機！家長突接通知跳腳 社會局：可放心送托](https://www.youtube.com/watch?v=2njUJ7xiVSA)
+- [查看館方課程與報名狀態](https://www.typl.gov.tw/kids/Activity/Content/10472)
+- [標準檢驗局召回清單](https://www.bsmi.gov.tw/SafetyGIP/wSite/lp?ctNode=8206&mp=65)
+
+### [2026.11 月報](monthly-2026-11.html)
+
+- [一位家長在 PTT BabyMother 分享送托經驗](https://www.ptt.cc/bbs/BabyMother/M.1795761557.A.164.html)
+- [市府開館公告](https://www.taichung.gov.tw/3422784/post)
+- [台中首座三合一育兒基地！東區親子館、公托開幕](https://www.youtube.com/watch?v=3DJ5BzY-MGY)
+- [11 月 10 日的 PTT 採購心得](https://www.ptt.cc/bbs/BabyMother/M.1794282603.A.B6E.html)
+- [11 月 19 日的奶瓶清洗機討論](https://www.ptt.cc/bbs/BabyMother/M.1795023352.A.2D0.html)
+- [新北市 11 月 5 日公布的童趣嘉年華](https://www.ntpc.gov.tw/ch/home.jsp?dataserno=9e25eb721ecf6c0c98ee36f1361d5efd&id=e8ca970cde5c00e1)
+- [2026 新北歡樂耶誕城【萌幻啟程，耶誕開城秀】](https://www.youtube.com/watch?v=y0RHB35VfZw)
+- [本屆耶誕城](https://www.ntpc.gov.tw/ch/home.jsp?dataserno=013b4ed46323e6c01cd74953d1e5900e&id=e8ca970cde5c00e1)
+- [疾管署 11 月 3 日公告](https://www.cdc.gov.tw/Bulletin/Detail/mXGXp81PJ_IN6eJ__i5Y3A?typeid=9)
+- [11 月 7 日、14 日安排線上說明會](https://www.pces.ntpc.edu.tw/p/406-1000-12652%2Cr69.php)
+- [10 月 22 日刊登的實施計畫](https://www.hdes.ntpc.edu.tw/p/406-1000-10623%2Cr23.php)
+- [新北市圖三重東區分館親子聖誕劇場與手作](https://atpass.ntpclib.gov.tw/activities/detail?cntId=df61411d3adb454cb39702ef76701e2e&svcId=8e109e8bb57a4b44b21e31c34db87dba)
+- [新北市浮洲非營利幼兒園](https://www.banqiao.ntpc.gov.tw/uploaddowndoc?dis=news&file=news%2F202612010914410.pdf&filedisplay=20261201-01.pdf&flag=doc#page=1)
+- [標準檢驗局召回清單](https://www.bsmi.gov.tw/SafetyGIP/wSite/lp?ctNode=8206&mp=65)

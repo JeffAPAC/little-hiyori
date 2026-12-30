@@ -8,7 +8,7 @@
 
 - [首頁](https://kidlabtw.com/)：依年齡看的陪玩、情緒與成長提醒卡片
 - [親子飯店研究室](https://kidlabtw.com/hotels.html)：宜蘭、台北、新北、桃園、新竹、苗栗、台中共 50 間親子飯店篩選、三館比較與費用試算
-- [育兒週報目錄](https://kidlabtw.com/weekly.html)
+- [育兒報導目錄](https://kidlabtw.com/weekly.html)
 
 ## 分區指南（編輯評估不作星等排名）
 
@@ -19,6 +19,14 @@
 - [新竹親子飯店 6 間](https://kidlabtw.com/hotels-hsinchu.html)
 - [苗栗親子飯店 3 間](https://kidlabtw.com/hotels-miaoli.html)
 - [台中親子飯店 4 間](https://kidlabtw.com/hotels-taichung.html)
+
+## 最新日報
+
+- [2026.12.30 新北補發兒童補助，存摺上怎麼看？](https://kidlabtw.com/daily-2026-12-30.html)
+
+## 最新月報
+
+- [2026.11 托嬰還是找保母？先算進接送和請假的時間](https://kidlabtw.com/monthly-2026-11.html)
 
 ## 最新週報
 
