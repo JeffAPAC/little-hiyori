@@ -3,7 +3,7 @@ const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/
 const read=p=>fs.readFileSync(p,'utf8')
 const el={classList:{toggle(){}},showModal(){},close(){}}
 const ctx={document:{querySelector:()=>el},location:{hash:''},window:{},scrollTo(){}}
-vm.runInNewContext(read('hotels-data.js')+'\n'+read('content.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
+vm.runInNewContext(read('hotels-data.js')+'\n'+read('content.js')+'\n'+read('art.js')+'\n'+read('app.js')+'\nthis.data=entries;this.routes=Object.keys(pages)',ctx)
 assert.equal(new Set(ctx.data.map(x=>x[2])).size,ctx.data.length)
 for(const route of ctx.routes){ctx.location.hash='#'+route;ctx.window.onhashchange()}
 ctx.data.forEach((_,i)=>{ctx.openCard(i);ctx.toggle(i);ctx.toggle(i)})
@@ -15,7 +15,7 @@ console.log('OK',ctx.data.length,'entries',ctx.routes.length,'routes and local l
 
 const nodes={}
 const hc={location:{search:''},window:{},URLSearchParams,document:{addEventListener(){},querySelector(s){return nodes[s]??={value:'',classList:{toggle(){}},showModal(){}}}}}
-vm.runInNewContext(read('hotels-data.js')+'\n'+read('hotels.js')+'\nthis.list=hotels;this.total=sum',hc)
+vm.runInNewContext(read('hotels-data.js')+'\n'+read('art.js')+'\n'+read('hotels.js')+'\nthis.list=hotels;this.total=sum',hc)
 assert.equal(new Set(hc.list.map(h=>h.id)).size,hc.list.length)
 for(const h of hc.list){
  assert(h.sources.length && h.sources.every(s=>s[0] && new URL(s[1]).protocol==='https:'))

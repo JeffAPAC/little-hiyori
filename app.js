@@ -1,4 +1,5 @@
-// Keep old bookmark keys. The lab is the single live source for hotel cards.
+// 首頁與分類頁。保留舊收藏鍵 hiyori-v1（以標題為鍵），研究室資料是飯店卡片的唯一來源。
+// 圖示與地區插畫來自 art.js。設計規範見 DESIGN.md。
 if(typeof hotels!=='undefined'){
  for(const h of hotels){
  const old=entries.findIndex(e=>e[0]==='親子飯店'&&e[2]===h.name)
@@ -7,15 +8,20 @@ if(typeof hotels!=='undefined'){
  }
 }
 const $=s=>document.querySelector(s)
-const heart=on=>`<svg width="21" height="21" viewBox="0 0 24 24" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="1.9"><path d="M12 21S2 14.5 2 8a5.4 5.4 0 0 1 10-2.5A5.4 5.4 0 0 1 22 8c0 6.5-10 13-10 13Z"/></svg>`
-$('.heart').innerHTML=heart(false)
-const pages={home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏'}
-const art=[
-'<path d="M9 55V20H62V55Z" fill="#ffcf75"/><path d="M3 22L35 4L69 22Z" fill="#da7448"/><path d="M29 55V40q7-9 14 0v15" fill="#fff9e7"/><path d="M18 29h5m10 0h5m10 0h5" stroke="#568898" stroke-width="7"/><path d="M69 54V39" stroke="#705737"/><ellipse cx="69" cy="32" rx="10" ry="14" fill="#649368"/>',
-'<g transform="rotate(-10 27 38)"><rect x="6" y="29" width="29" height="27" rx="3" fill="#69a495"/><path d="M3 29L20 7L38 29Z" fill="#f28d62"/><circle cx="20" cy="42" r="6" fill="#fff2cf"/></g><circle cx="53" cy="41" r="17" fill="#ffbd46"/><path d="M39 31Q60 28 63 54M46 56Q48 39 64 29" stroke="white" fill="none" stroke-width="3"/>',
-'<path d="M38 56Q-6 31 10 13Q23 1 38 19Q54 0 68 14Q83 33 38 56" fill="#f39374"/><path d="M28 27v4m19-4v4m-15 5q6 7 12 0" stroke="#60392a" stroke-width="3.4" stroke-linecap="round" fill="none"/>']
+const heart=on=>icon('heart',22,on)
+// 週報入口。新增一期時加在陣列最前面，並同步 weekly.html。
+const issues=[
+ {no:'001',date:'2026.12.30',href:'weekly-2026-12-30.html',title:'兩個孩子，一本書怎麼玩？',summary:'一起讀一頁的方法、三本繪本的價格和人氣、礁溪住宿券怎麼算，以及托嬰交接的兩個問題。'}
+]
+const pages={home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
+const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
+const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
+const glyph={'一起玩':'play','懂情緒':'feel','成長提醒':'grow','親子飯店':'house'}
+const tips={play:'選個孩子現在有精神玩的遊戲。跟著孩子的反應走，不必玩到最後一步。',feel:'每個孩子的氣質不同。從剛才發生的事開始看，試一句今天用得上的話。',grow:'發展指標是觀察線索。若有疑慮、尚未達到指標或原有能力退步，請及早和兒科醫師討論。',hotel:'各地住宿筆記。更多地區、退房後時段和費用試算，請到親子飯店研究室。',saved:'收藏保存在這個瀏覽器，清除網站資料後會移除。',baby:'寶寶的玩法、情緒和成長觀察。每個寶寶步調不同，看今天用得上的就好。',kid:'中班孩子的遊戲、情緒和成長觀察。先挑一件今晚能試的事。',both:'兩個孩子一起時的玩法和情緒情境，大人一次只顧得了一邊也沒關係。'}
+const flagLabel={baby:'嬰幼兒專區',half:'雨天半日',early:'入房前能玩',late:'退房後能玩',outside:'設施在另棟'}
 let saved=[],filter='全部',page,offset=0
-try{saved=JSON.parse(localStorage.getItem('hiyori-v1')||'[]')}catch{}
+const load=()=>{try{saved=JSON.parse(localStorage.getItem('hiyori-v1')||'[]')}catch{saved=[]};if(!Array.isArray(saved))saved=[]}
+load()
 const liked=i=>saved.includes(entries[i][2])
 const dialog=$('dialog')
 function toggle(i){
@@ -24,47 +30,114 @@ function toggle(i){
  render()
  if(dialog.open)openCard(i)
 }
-function card(i,icon=-1){
- const [group,age,name,desc]=entries[i]
- return `<article class="card"><button onclick="openCard(${i})">${icon<0?'':'<svg class="art" viewBox="0 0 82 64">'+art[icon]+'</svg>'}<span class="tag">${group}　·　${age}</span><h3>${name}</h3><p>${desc}</p></button><button class="fav" aria-label="收藏${name}" aria-pressed="${liked(i)}" onclick="toggle(${i})">${heart(liked(i))}</button></article>`
+const chips=i=>`<span class="chip ${tone[entries[i][0]]}">${icon(glyph[entries[i][0]],15)}${entries[i][0]}</span><span class="chip">${entries[i][1]}</span>`
+const favBtn=i=>`<button class="fav" aria-label="${liked(i)?'取消收藏':'收藏'}：${entries[i][2]}" aria-pressed="${liked(i)}" onclick="toggle(${i})">${heart(liked(i))}</button>`
+function card(i){
+ const [group,,name,desc]=entries[i]
+ return `<article class="card"><button class="open" onclick="openCard(${i})"><span class="meta">${chips(i)}</span><h3>${name}</h3><p>${desc}</p><span class="go">${group==='親子飯店'?'看重點':'閱讀'}${icon('arrow',16)}</span></button>${favBtn(i)}</article>`
+}
+function rowitem(i){
+ const [,age,name,desc]=entries[i]
+ return `<div class="rowitem"><button class="open" onclick="openCard(${i})"><span class="bubble">${icon('feel',22)}</span><span><small>${age}</small><b>${name}</b><span>${desc}</span></span></button>${favBtn(i)}</div>`
+}
+function growcard(i){
+ const [,age,name,desc]=entries[i]
+ return `<article class="growcard"><button class="open" onclick="openCard(${i})"><span class="meta"><span class="chip sky">${icon('grow',15)}${age}</span></span><h3>${name}</h3><p>${desc}</p><span class="ghost">看觀察重點${icon('arrow',16)}</span></button>${favBtn(i)}</article>`
 }
 function openCard(i){
- const [group,age,name,desc,notes,url]=entries[i]
- $('#story').innerHTML=`<span class="tag">${group}　·　${age}</span><h2>${name}</h2><p>${desc}</p>`+notes.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')+
- (group==='親子飯店'?`<a href="hotels.html?hotel=${entries[i][6]}">看這間的時段、陪同與費用</a><p class="notice">行程為編輯建議。設施、費用與年齡限制請以入住日公告為準。</p>`:'')+
- (url?`<a target="_blank" rel="noopener" href="${url}">${group==='親子飯店'?'查看飯店官方設施說明':'查看 CDC 發展指標'}</a>`:'')+
- `<div class="actions"><button class="outline" onclick="toggle(${i})">${heart(liked(i))} ${liked(i)?'取消收藏':'加入收藏'}</button>${group==='一起玩'?'<button class="primary" onclick="nextGame('+i+')">換個玩法</button>':''}</div>`
+ const [group,,name,desc,notes,url,id]=entries[i]
+ const isHotel=group==='親子飯店'
+ $('#story').innerHTML=`<div class="dlg-body"><p class="meta">${chips(i)}</p><h2 id="dlg-title">${name}</h2><p class="lead">${desc}</p>`+notes.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')+
+ (isHotel?'<p class="medical">行程為編輯建議。設施、費用與年齡限制請以入住日飯店公告為準。</p>':'')+
+ (url?`<div class="links"><a target="_blank" rel="noopener" href="${url}">${isHotel?'查看飯店官方設施說明':'查看 CDC 發展指標'}${icon('external',16)}</a></div>`:'')+
+ `</div><div class="dlg-actions"><button class="outline" aria-pressed="${liked(i)}" onclick="toggle(${i})">${heart(liked(i))}${liked(i)?'取消收藏':'加入收藏'}</button>`+
+ (group==='一起玩'?`<button class="primary" onclick="nextGame(${i})">${icon('refresh',18)}換個玩法</button>`:'')+
+ (isHotel?`<a class="primary" href="hotels.html?hotel=${id}">時段、陪同與費用${icon('arrow',18)}</a>`:'')+'</div>'
  if(!dialog.open)dialog.showModal()
  dialog.scrollTop=0
 }
-dialog.onclick=e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)dialog.close()}
+// 點對話框外的半透明背景即可關閉。
+dialog.onclick=e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}
 function nextGame(i){
  const ids=entries.map((e,j)=>e[0]==='一起玩'&&(page!=='play'||filter==='全部'||e[1]===filter)?j:-1).filter(j=>j>=0)
  openCard(ids[(ids.indexOf(i)+1)%ids.length])
 }
 function selectAge(age){filter=age;render()}
-const tips={play:'選個現在有精神玩的遊戲。跟著孩子的反應走，不必玩到最後一步。',feel:'每個孩子的氣質不同。從剛才發生的事開始看，試一句今天用得上的話。',grow:'發展指標是觀察線索。若有疑慮、尚未達到指標或原有能力退步，請及早和兒科醫師討論。',hotel:'各地住宿筆記。更多地區、退房後時段和費用試算，請到親子飯店研究室。',saved:'收藏保存在這個瀏覽器，清除網站資料後會移除。'}
-window.onpageshow=()=>{try{saved=JSON.parse(localStorage.getItem('hiyori-v1')||'[]')}catch{};render()}
+function shuffle(){offset++;render();const t=$('#today');if(t&&t.scrollIntoView)t.scrollIntoView({block:'start',behavior:'smooth'})}
+window.onpageshow=()=>{load();render()}
+window.onscroll=()=>$('.site-head').classList.toggle('scrolled',window.scrollY>4)
+const hotelChips=h=>h.flags.filter(f=>flagLabel[f]).slice(0,2).map(f=>`<span class="chip ${f==='outside'?'clay':'green'}">${flagLabel[f]}</span>`).join('')||'<span class="chip clay">先問入場條件</span>'
+function home(){
+ const ids=entries.map((_,i)=>i)
+ const of=g=>ids.filter(i=>entries[i][0]===g)
+ const day=Math.floor((Date.now()+288e5)/864e5)
+ const plays=of('一起玩'), at=(day+offset)%plays.length, pick=plays[at]
+ const others=[1,2].map(k=>plays[(at+k)%plays.length]).filter(i=>i!==pick)
+ const list=typeof hotels==='undefined'?[]:hotels
+ const latest=list.map(h=>h.checked).sort().pop()||''
+ const count=f=>list.filter(h=>h.flags.includes(f)).length
+ const featured=list.length?[...new Set([0,1,2].map(k=>list[(day+k*Math.ceil(list.length/3))%list.length]))]:[]
+ const ageCount=a=>ids.filter(i=>entries[i][1]===a&&entries[i][0]!=='親子飯店').length
+ const mine=saved.map(n=>entries.findIndex(e=>e[2]===n)).filter(i=>i>=0)
+ const issue=issues[0]
+ return `<section class="hero wrap" aria-labelledby="hero-title"><div><p class="eyebrow">台灣家長的育兒研究室</p><h1 id="hero-title">陪孩子長大，<br>讓日常<em>輕鬆一點</em></h1><p class="lead">寶寶和中班孩子怎麼一起玩、情緒卡住時可以說什麼、成長該留意什麼，還有逐館查過官網的親子飯店。免費閱讀，不用註冊。</p>
+ <div class="actions"><a class="primary" href="hotels.html">${icon('house',18)}找親子飯店</a><a class="outline" href="#today">今天玩什麼</a></div>
+ <ul class="trust">${list.length?`<li>${icon('check',18)}${list.length} 間飯店逐館查官網</li><li>${icon('clock',18)}最近查核 ${latest}</li>`:''}<li>${icon('heart',18)}收藏只存在你的裝置</li></ul></div>
+ <figure class="hero-art"><picture><source type="image/webp" srcset="picnic-760.webp 760w, picnic-1200.webp 1200w" sizes="(max-width:860px) 100vw, 50vw"><img src="picnic-1200.jpg" width="1200" height="800" alt="爸爸陪兩個孩子在草地上玩躲貓貓的插畫" fetchpriority="high"></picture><figcaption><button onclick="openCard(0)">${icon('sun',18)}兩寶一起玩躲貓貓</button></figcaption></figure></section>
+
+ <section class="section wrap" aria-labelledby="ages-title"><div class="sec-head"><div><p class="eyebrow">依年齡看</p><h2 id="ages-title">孩子現在幾歲？</h2></div></div>
+ <div class="ages"><a class="age a1" href="#baby"><span class="age-ico">${icon('baby',26)}</span><span><b>9 個月寶寶</b><span>咿呀對話、分離焦慮、托嬰觀察 · ${ageCount('9 個月')} 則</span></span>${icon('arrow')}</a>
+ <a class="age a2" href="#kid"><span class="age-ico">${icon('child',26)}</span><span><b>5 歲中班</b><span>輸贏情緒、說故事、扮家家酒 · ${ageCount('5 歲')} 則</span></span>${icon('arrow')}</a>
+ <a class="age a3" href="#both"><span class="age-ico">${icon('users',26)}</span><span><b>兩寶一起</b><span>一個大人顧兩個孩子的玩法 · ${ageCount('兩寶一起')} 則</span></span>${icon('arrow')}</a></div></section>
+
+ <section class="section wrap" id="today" aria-labelledby="today-title"><div class="sec-head"><div><p class="eyebrow">今日親子互動</p><h2 id="today-title">今晚花 10 分鐘，一起玩這個</h2></div><button class="ghost" onclick="shuffle()">${icon('refresh',18)}換一個</button></div>
+ <div class="today"><div class="today-main"><p class="meta">${chips(pick)}</p><h3>${entries[pick][2]}</h3><p>${entries[pick][3]}</p>
+ <ol class="today-steps">${entries[pick][4].slice(0,3).map(([h,p])=>`<li><div><b>${h}</b><span>${p}</span></div></li>`).join('')}</ol>
+ <div class="actions"><button class="primary" onclick="openCard(${pick})">看完整玩法</button><button class="outline" aria-pressed="${liked(pick)}" onclick="toggle(${pick})">${heart(liked(pick))}${liked(pick)?'已收藏':'收藏'}</button></div></div>
+ <div class="today-side"><h4>也可以試試</h4>${others.map(i=>`<button class="mini" onclick="openCard(${i})">${icon('play',20)}<span><span class="tagline">${entries[i][1]}</span><b>${entries[i][2]}</b><span>${entries[i][3]}</span></span></button>`).join('')}<a class="ghost" href="#play">看全部玩法${icon('arrow',16)}</a></div></div></section>
+
+ ${list.length?`<section class="section wrap" aria-labelledby="lab-title"><div class="lab"><div class="lab-top"><div><p class="eyebrow">親子飯店研究室</p><h2 id="lab-title">帶兩寶出門，先查清楚再訂</h2><p class="lead">適合幾歲、下雨能不能玩、退房後能待多久、費用怎麼算。每間都附官方來源和查核日期。</p></div>
+ <dl class="stats"><div><dd>${list.length}</dd><dt>間飯店</dt></div><div><dd>${new Set(list.map(h=>h.region)).size}</dd><dt>個地區</dt></div><div><dd>${count('baby')}</dd><dt>間有嬰幼兒專區</dt></div><div><dd>${count('late')}</dd><dt>間退房後能玩</dt></div></dl></div>
+ <div class="quick"><a href="hotels.html?need=baby">${icon('baby',18)}嬰幼兒專區</a><a href="hotels.html?need=half">${icon('rain',18)}雨天半日</a><a href="hotels.html?need=early">${icon('enter',18)}入房前能玩</a><a href="hotels.html?need=late">${icon('exit',18)}退房後能玩</a></div>
+ <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
+ <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}
+
+ <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">本週育兒精選</p><h2 id="weekly-title">小日和週報</h2></div><a class="ghost" href="weekly.html">歷期週報${icon('arrow',16)}</a></div>
+ <a class="issue-card" href="${issue.href}"><span class="issue-no"><small>NO.</small>${issue.no}</span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀本期</span></a></section>
+
+ <section class="section wrap" aria-labelledby="feel-title"><div class="sec-head"><div><p class="eyebrow">孩子情緒與行為</p><h2 id="feel-title">卡住的時候，可以這樣說</h2></div><a class="ghost" href="#feel">全部情境${icon('arrow',16)}</a></div>
+ <div class="rows">${of('懂情緒').map(rowitem).join('')}</div></section>
+
+ <section class="section wrap" aria-labelledby="grow-title"><div class="sec-head"><div><p class="eyebrow">成長注意事項</p><h2 id="grow-title">這個年紀，可以留意什麼？</h2></div></div>
+ <div class="grow">${of('成長提醒').map(growcard).join('')}</div>
+ <p class="medical">${icon('alert',18)}<span>分齡資訊參考 CDC 發展指標，供日常觀察，不是診斷。若有疑慮或孩子失去原有能力，請及早與兒科醫師討論。</span></p></section>
+
+ <section class="section wrap" aria-labelledby="mine-title"><div class="savedbox"><div><b id="mine-title">${mine.length?`我的收藏 · ${mine.length} 則`:'我的收藏'}</b>${mine.length?`<div class="savedlist">${mine.slice(0,4).map(i=>`<button onclick="openCard(${i})">${entries[i][2]}</button>`).join('')}</div>`:'<p>看到想留著的內容，按愛心就能收進這裡。不用註冊，只存在這個瀏覽器。</p>'}</div><a class="${mine.length?'primary':'outline'}" href="#saved">${heart(mine.length>0)}${mine.length?'查看全部收藏':'打開收藏'}</a></div></section>`
+}
+function inner(){
+ const byAge=Object.hasOwn(ageOf,page)
+ const ids=entries.map((_,i)=>i).filter(i=>page==='saved'?liked(i):byAge?entries[i][1]===ageOf[page]&&entries[i][0]!=='親子飯店':entries[i][0]===pages[page])
+ const key=byAge?0:1
+ const choices=['全部',...new Set(ids.map(i=>entries[i][key]))]
+ if(!choices.includes(filter))filter='全部'
+ const shown=ids.filter(i=>filter==='全部'||entries[i][key]===filter)
+ return `<div class="wrap"><div class="page-head"><p class="crumb"><a href="#home">首頁</a> / ${byAge?'依年齡':'分類'}</p><h1>${pages[page]}</h1><p class="hint">${tips[page]}</p></div>`+
+ (['hotel','saved'].includes(page)?`<div class="toolbar"><a class="primary" href="hotels.html${page==='saved'?'?need=saved':''}">${icon('house',18)}${page==='saved'?'在研究室看收藏的飯店':'開啟親子飯店研究室'}</a></div>`:'')+
+ (page==='saved'||choices.length<3?'':`<div class="filter scroll" role="group" aria-label="篩選">${choices.map(v=>`<button class="${v===filter?'active':''}" aria-pressed="${v===filter}" onclick="selectAge('${v}')">${v}</button>`).join('')}</div>`)+
+ (ids.length?`<div class="grid">${shown.map(card).join('')}</div>`:`<div class="empty"><b>還沒有收藏</b><p>點卡片上的愛心，就能把喜歡的內容留在這裡。</p><a class="primary" href="#home">看看今日靈感</a></div>`)+
+ (page==='grow'?`<p class="medical">${icon('alert',18)}<span>若發展有疑慮或孩子失去原有能力，請及早與兒科醫師討論。</span></p>`:'')+
+ (page==='hotel'?`<details class="notice"><summary>訂房前，打電話確認這 5 件事</summary>${['嬰兒床、澡盆是否已保留？','兩個年齡能一起進遊戲區嗎？需要幾位大人？','下雨時哪些室內設施照常開放？','入住前、退房後能使用設施嗎？有清場時段嗎？','中班孩子的早餐、備品和活動要加多少錢？'].map(q=>'<label><input type="checkbox"> '+q+'</label>').join('')}</details>`:'')+'</div>'
+}
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
- $('nav').innerHTML=Object.entries(pages).slice(0,-1).map(([k,v])=>`<a class="${page===k?'active':''}" href="${k==='hotel'?'hotels.html':'#'+k}">${v}</a>`).join('')
+ const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒週報','weekly.html']]
+ $('#nav').innerHTML=top.map(([k,v,h])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${v}</a>`).join('')
+ const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
+ $('#tabbar').innerHTML=tabs.map(([k,v,h,g])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${icon(g,22)}<span>${v}</span></a>`).join('')
+ const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
+ $('#savedCount').textContent=n?String(n):''
  $('.saved').classList.toggle('active',page==='saved')
- let ids=entries.map((_,i)=>i)
- const main=$('main')
- if(page==='home'){
- const day=Math.floor((Date.now()+28800000)/86400000)
- const pick=g=>{const list=ids.filter(i=>entries[i][0]===g);return list[(day+offset)%list.length]}
- main.innerHTML=`<section class="hero"><div class="intro"><div class="meta">✦　5 歲中班　＋　9 個月寶寶</div><h1>今天，陪孩子<br><em>玩點什麼？</em></h1><p>從放學後的十分鐘，到週末的親子小旅行，<br>一起找到適合兩個孩子的玩法。</p><div class="actions"><button class="primary" onclick="openCard(0)">一起玩躲貓貓</button><button class="outline" onclick="location.href='hotels.html'">找親子飯店</button></div></div><img src="picnic.png" alt="爸爸陪兩個孩子在草地上玩躲貓貓"></section>
- <a class="weekly" href="weekly-2026-12-30.html"><span>小日和週報　·　001</span><b>兩個孩子，一本書怎麼玩？</b><u>閱讀本期</u></a><div class="row"><h2>今天的親子靈感</h2><button onclick="offset++;render()">↻　換一組</button></div><div class="grid feature">${['親子飯店','一起玩','懂情緒'].map((g,i)=>card(pick(g),i)).join('')}</div><div class="row"><h2>這個年紀，留意什麼？</h2></div><div class="grid">${ids.filter(i=>entries[i][0]==='成長提醒').map(i=>card(i)).join('')}</div>`
- return
- }
- ids=ids.filter(i=>page==='saved'?liked(i):entries[i][0]===pages[page])
- const choices=['全部',...new Set(ids.map(i=>entries[i][1]))]
- main.innerHTML=`<h1 class="page">${pages[page]}</h1><p class="hint">${tips[page]}</p>`+
- (['hotel','saved'].includes(page)?'<a class="primary" href="hotels.html">開啟親子飯店研究室</a>':'')+
- (page==='saved'?'':`<div class="row"><div class="filter">${choices.map(age=>`<button class="${age===filter?'active':''}" onclick="selectAge('${age}')">${age}</button>`).join('')}</div></div>`)+
- (ids.length?`<div class="grid">${ids.filter(i=>filter==='全部'||entries[i][1]===filter).map(i=>card(i)).join('')}</div>`:'<div class="notice">還沒有收藏。點選卡片的愛心，就能把喜歡的內容留在這裡。　<a href="#home">看看今日靈感</a></div>')+
- (page==='hotel'?`<details class="notice"><summary>訂房前，打電話確認這 5 件事</summary>${['嬰兒床、澡盆是否已保留？','兩個年齡能一起進遊戲區嗎？需要幾位大人？','下雨時哪些室內設施照常開放？','入住前、退房後能使用設施嗎？有清場時段嗎？','中班孩子的早餐、備品和活動要加多少錢？'].map(q=>'<label><input type="checkbox"> '+q+'</label>').join('')}</details>`:'' )
+ $('main').innerHTML=page==='home'?home():inner()
 }
-window.onhashchange=()=>{dialog.close();filter='全部';render();scrollTo(0,0)}
+window.onhashchange=()=>{dialog.close();filter='全部';render();if(!location.hash.startsWith('#today'))scrollTo(0,0)}
 render()
