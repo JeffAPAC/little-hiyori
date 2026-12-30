@@ -7,19 +7,24 @@ const read=(key)=>{try{const val=JSON.parse(localStorage.getItem(key));return Ar
 const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
 const dialog=$('dialog'), detail=$('#detail')
 let area='全部', need='all', chosen=read('hiyori-compare').filter(get).slice(0,3),saved=read('hiyori-v1')
-const regions=['全部','宜蘭','台北','新北','桃園','新竹']
-const filters={all:'所有需求',baby:'嬰幼兒專區',half:'雨天半日',early:'入房前能玩',late:'退房後能玩',saved:'我的收藏'}
+const regions=['全部','宜蘭','台北','新北','桃園','新竹','苗栗','台中']
+const filters={all:'所有需求',baby:'嬰幼兒專區',half:'雨天半日',early:'入房前可用設施',late:'退房後可用設施',saved:'我的收藏'}
 const filterIcon={all:'check',baby:'baby',half:'rain',early:'enter',late:'exit',saved:'heart'}
-const hints={all:'從宜蘭、雙北、桃園與新竹開始。每間都有官方來源與訂房前要問的事。',baby:'只列官方明示適用 9 個月大的專區。請再問 5 歲孩子能否跟著進去。',half:'編輯選出能安排多段室內活動的候選，包含用餐和午休。請先確認場次及兩區之間的動線。',early:'官網明列比入住時間早的遊戲權益，不代表客房可以提早入住。',late:'官網明列交還房卡後的使用時間，不代表可以延遲退房。',saved:'此處只顯示飯店收藏。一般育兒內容請回首頁查看。'}
+const hints={all:'想留在飯店玩，先選「雨天半日」。部分住宿僅確認備品或房型。每間都有官方來源與訂房前要問的事。',baby:'只列官方明示適用 9 個月大的專區。請再問 5 歲孩子能否跟著進去。',half:'編輯選出能安排多段室內活動的候選，包含用餐和午休。請先確認場次及兩區之間的動線。',early:'官網明列比入住時間早的設施權益，兒童區另問，不代表客房可以提早入住。',late:'官網明列交還房卡後的設施使用權，適用區域與時間另問，不代表可以延遲退房。',saved:'此處只顯示飯店收藏。一般育兒內容請回首頁查看。'}
 const pair=(k,v)=>[k,v]
-const rows=h=>[pair('9 個月',h.baby),pair('5 歲',h.kid),pair('一人帶兩寶',h.adult),pair('開放與清場',h.time),pair('退房後',h.late||'尚未確認，別把營業時間當作退房後的使用權。'),pair('費用提醒',h.fee),pair('編輯行程',h.plan)]
+function score(h){
+ const known=h.points.flatMap((v,i)=>v===null?[]:[i])
+ return known.length?'已評 '+known.length+'/8 項 · '+known.reduce((a,i)=>a+h.points[i],0)+' / '+known.reduce((a,i)=>a+criteria[i][1],0)+' 分':'資料不足，暫不計分'
+}
+const breakdown=h=>criteria.map(([name,max],i)=>name+' '+(h.points[i]===null?'待查':h.points[i]+'/'+max)).join('、')
+const rows=h=>[pair('編輯評分',score(h)+'。'+breakdown(h)+'。未評項目不列入分母，請逐項比較。'),pair('9 個月',h.baby),pair('5 歲',h.kid),pair('一人帶兩寶',h.adult),pair('開放與清場',h.time),pair('退房後',h.late||'尚未確認，別把營業時間當作退房後的使用權。'),pair('費用提醒',h.fee),pair('編輯行程',h.plan)]
 // 快速判斷只由 flags 推導，不另外新增資料。「待詢」代表官網沒有寫明。
 const quick=h=>[
  ['baby','嬰幼兒專區',h.flags.includes('baby')?'有':'未明列'],
  ['rain','雨天玩半天',h.flags.includes('half')?'編輯建議':'未列入'],
- ['enter','入房前能玩',h.flags.includes('early')?'有':'未明列'],
- ['exit','退房後能玩',h.flags.includes('late')?'有':'未確認'],
- ['users','一人帶兩寶','待詢'],
+ ['enter','入房前可用設施',h.flags.includes('early')?'有':'未明列'],
+ ['exit','退房後可用設施',h.flags.includes('late')?'有':'未確認'],
+ ['users','一人帶兩寶',h.id==='ambassador'?'沙坑限一對一':'待詢'],
  ...(h.flags.includes('outside')?[['pin','遊戲區位置','另棟需移動']]:[])
 ]
 // 只顯示資料明列的狀態。沒有 outside 旗標不代表確認在館內，所以不顯示位置列。
@@ -34,10 +39,11 @@ const quickList=(h,cls='qa')=>`<ul class="${cls}">`+quick(h).map(([g,k,v])=>`<li
 function card(h){
  return `<article class="hcard"><div class="hcard-art">${regionArt(h.region,h.region+'地區示意插畫')}<span class="hcard-place">${icon('pin',15)}${h.region} · ${h.area}</span>${saveBtn(h)}</div>
  <div class="hcard-body"><h3><button data-open="${h.id}">${h.name}</button></h3><p class="sub">${h.title}</p>
+ <p class="scoreline">${score(h)}</p>
  ${quickList(h,'qa compact')}
  <dl class="ages-fit"><div><dt>${icon('baby',16)}9 個月</dt><dd>${h.baby}</dd></div><div><dt>${icon('child',16)}5 歲</dt><dd>${h.kid}</dd></div></dl>
  <div class="hcard-actions"><button class="primary" data-open="${h.id}">看詳情</button>${addBtn(h)}</div>
- <p class="checked">官網查核 ${h.checked}</p></div></article>`
+ <p class="checked">來源查核 ${h.checked}</p></div></article>`
 }
 function render(){
  $('#areas').innerHTML=regions.map(x=>`<button data-area="${x}" aria-pressed="${area===x}" class="${area===x?'active':''}">${x}${x==='全部'?'':` <small>${hotels.filter(h=>h.region===x).length}</small>`}</button>`).join('')
@@ -66,8 +72,8 @@ function showHotel(h){
  show('',`<div class="dlg-art">${regionArt(h.region,h.region+'地區示意插畫')}</div><p class="dlg-place">${icon('pin',16)}${h.region} · ${h.area}</p><h2 id="title">${h.name}</h2><p class="lead">${h.title}</p>
  <h3 class="qa-title">訂房前先看這幾件事</h3>${quickList(h)}
  <dl class="facts">`+rows(h).map(([a,b])=>`<div${a==='編輯行程'?' class="plan"':''}><dt>${a==='編輯行程'?'編輯建議行程':a}</dt><dd>${b}</dd></div>`).join('')+`</dl>
- <div class="sources"><h3>飯店官方資料</h3><ul>`+h.sources.map(([label,url])=>`<li><a target="_blank" rel="noopener" href="${esc(url)}">${label}${icon('external',15)}</a></li>`).join('')+`</ul>
- <p>${icon('clock',16)}查核日期 ${h.checked}。逐頁查閱官網，未實地入住或電話確認。設施、時段與費用以入住日公告為準。</p></div>`,false,
+ <div class="sources"><h3>官方來源</h3><ul>`+h.sources.map(([label,url])=>`<li><a target="_blank" rel="noopener" href="${esc(url)}">${label}${icon('external',15)}</a></li>`).join('')+`</ul>
+ <p>${icon('clock',16)}查核日期 ${h.checked}。查閱飯店或政府旅遊網站，未實地入住或電話確認。設施、時段與費用以入住日公告為準。</p></div>`,false,
  `<button class="outline" data-save="${h.id}" aria-pressed="${isSaved(h)}">${icon('heart',18,isSaved(h))}${isSaved(h)?'已收藏':'收藏'}</button>${addBtn(h)}<button class="outline" data-url="${h.id}">${icon('share',18)}分享</button>`)
 }
 function compare(){
@@ -79,16 +85,17 @@ function compare(){
  `<tr><th scope="row">查核日期</th>${list.map(h=>'<td>'+h.checked+'</td>').join('')}</tr></tbody></table></div>`,true,
  (list.length<3?`<button class="outline" data-close="1">${icon('compare',18)}再加 ${3-list.length} 間</button>`:'')+`<button class="primary" data-budget="1">${icon('calc',18)}試算住宿費</button>`)
 }
-const fields=['每晚房價（含稅）','住宿晚數','兒童加價合計','另付餐費合計','遊樂與停車合計','折扣合計']
-const fieldHint=['飯店報價，含服務費','','加床、兒童早餐等','未含在房價裡的餐','遊樂券、停車費','優惠券、住宿券']
-let amounts=['',1,'','','','']
+const fields=['每晚房價（含稅）','住宿晚數','兒童加價合計','另付餐費合計','遊樂與停車合計','折扣合計','全家預算（選填）']
+const fieldHint=['飯店報價，含服務費','','加床、兒童早餐等','未含在房價裡的餐','遊樂券、停車費','優惠券、住宿券','僅用於計算預算符合度']
+let amounts=['',1,'','','','','']
 const sum=([night,n,extra,food,play,discount])=>Math.round(night*n+extra+food+play-discount)
 const money=n=>'NT$ '+Math.round(n).toLocaleString('zh-TW')
+const budgetPoints=(total,limit)=>limit>0?(total<=limit*.8?15:total<=limit?10:0):null
 function calculate(){
  const inputs=Array.from(detail.querySelectorAll('input'))
  amounts=inputs.map(x=>x.value)
  const v=amounts.map(Number), total=sum(v), ok=inputs.every(x=>x.checkValidity())&&total>=0&&v[0]>0
- $('.total').innerHTML=ok?`<span>全家總計</span><b>${money(total)}</b>`:'<span>請檢查房價、晚數和折扣金額</span>'
+ $('.total').innerHTML=ok?`<span>全家總計</span><b>${money(total)}</b>${v[6]>0?`<span>預算符合度 ${budgetPoints(total,v[6])}/15</span>`:""}`:'<span>請檢查房價、晚數和折扣金額</span>'
  $('#breakdown').innerHTML=ok?`<li><span>房價 ${money(v[0])} × ${v[1]} 晚</span><b>${money(v[0]*v[1])}</b></li><li><span>兒童、餐費、遊樂與停車</span><b>${money(v[2]+v[3]+v[4])}</b></li><li><span>折扣</span><b>${v[5]?'− '+money(v[5]):'—'}</b></li><li><span>平均每晚</span><b>${money(total/v[1])}</b></li>`:''
 }
 function budget(){

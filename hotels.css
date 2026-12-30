@@ -138,3 +138,15 @@ body.lab-page:has(.cmpbar:not([hidden])){padding-bottom:calc(var(--tab-h) + 72px
 .lab-notes{margin-top:40px}
 .lab-notes .notice p{margin-top:10px}
 .fine-print{font-size:14px;color:var(--ink-3)}
+
+.scoreline{font-weight:700;color:#225d49;font-size:.93rem;margin:.4rem 0}
+.guides{display:flex;gap:.55rem;flex-wrap:wrap;margin:1rem 0}
+.guides a,.guide a{color:#205941;text-decoration:underline;text-underline-offset:4px}
+.guides a{display:inline-flex;align-items:center;min-height:44px;padding:0 .85rem;border:1px solid #bed2c6;border-radius:24px;background:#fff}
+.guide{max-width:780px;margin:0 auto;padding:2rem 5% 7rem;line-height:1.85;overflow-wrap:anywhere;box-sizing:content-box}
+.guide article{padding:1.5rem 0;border-top:1px solid #bacdc0;scroll-margin-top:5rem}
+.guide p,.guide h2{margin:.65rem 0}
+.guide h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.35;margin:1rem 0}
+.guide a.primary{color:white;text-decoration:none}
+.guide small{display:block;margin:1rem 0}
+.total{flex-wrap:wrap}.qa li{min-width:0}.guide{width:auto}

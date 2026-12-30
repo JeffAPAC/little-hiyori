@@ -93,3 +93,8 @@
 - `node check.cjs`：資料、路由、連結、研究室篩選、比較與試算。
 - `tools/viewports.html`：設計檢查用預覽頁，不連到網站。參數 `src`（只接受站內 ../*.html）、`w`、`h`、`y`（捲動位置）、`cmp`（預放比較的飯店 id）、`act`（compare 或 budget）、`wait`（延後載入毫秒）。標題列會顯示「無橫向溢出」或列出超出畫面的元素。範例：`tools/viewports.html?src=../hotels.html&w=375&h=812&cmp=lakeshore,magi,royal&act=compare`。
 - 改版前後截圖在 docs/screenshots/。
+
+
+## 住宿指南
+
+研究室使用 .scoreline 顯示已評項數和有效分母，.guides 供地區連結換行，.guide 限制內文寬度。苗栗為拱橋，台中為摩天輪，均為地區示意。維護版面時同步查看研究室、地區靜態頁和單館對話框，確認長標籤及試算金額可換行。

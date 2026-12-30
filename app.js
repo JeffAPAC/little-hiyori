@@ -18,7 +18,7 @@ const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
 const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
 const glyph={'一起玩':'play','懂情緒':'feel','成長提醒':'grow','親子飯店':'house'}
 const tips={play:'選個孩子現在有精神玩的遊戲。跟著孩子的反應走，不必玩到最後一步。',feel:'每個孩子的氣質不同。從剛才發生的事開始看，試一句今天用得上的話。',grow:'發展指標是觀察線索。若有疑慮、尚未達到指標或原有能力退步，請及早和兒科醫師討論。',hotel:'各地住宿筆記。更多地區、退房後時段和費用試算，請到親子飯店研究室。',saved:'收藏保存在這個瀏覽器，清除網站資料後會移除。',baby:'寶寶的玩法、情緒和成長觀察。每個寶寶步調不同，看今天用得上的就好。',kid:'中班孩子的遊戲、情緒和成長觀察。先挑一件今晚能試的事。',both:'兩個孩子一起時的玩法和情緒情境，大人一次只顧得了一邊也沒關係。'}
-const flagLabel={baby:'嬰幼兒專區',half:'雨天半日',early:'入房前能玩',late:'退房後能玩',outside:'設施在另棟'}
+const flagLabel={baby:'嬰幼兒專區',half:'雨天半日',early:'入房前可用設施',late:'退房後可用設施',outside:'設施在另棟'}
 let saved=[],filter='全部',page,offset=0
 const load=()=>{try{saved=JSON.parse(localStorage.getItem('hiyori-v1')||'[]')}catch{saved=[]};if(!Array.isArray(saved))saved=[]}
 load()
@@ -80,9 +80,9 @@ function home(){
  const ageCount=a=>ids.filter(i=>entries[i][1]===a&&entries[i][0]!=='親子飯店').length
  const mine=saved.map(n=>entries.findIndex(e=>e[2]===n)).filter(i=>i>=0)
  const issue=issues[0]
- return `<section class="hero wrap" aria-labelledby="hero-title"><div><p class="eyebrow">台灣家長的育兒研究室</p><h1 id="hero-title">陪孩子長大，<br>讓日常<em>輕鬆一點</em></h1><p class="lead">寶寶和中班孩子怎麼一起玩、情緒卡住時可以說什麼、成長該留意什麼，還有逐館查過官網的親子飯店。免費閱讀，不用註冊。</p>
+ return `<section class="hero wrap" aria-labelledby="hero-title"><div><p class="eyebrow">台灣家長的育兒研究室</p><h1 id="hero-title">陪孩子長大，<br>讓日常<em>輕鬆一點</em></h1><p class="lead">寶寶和中班孩子怎麼一起玩、情緒卡住時可以說什麼、成長該留意什麼，還有查過官方資料的親子飯店。免費閱讀，不用註冊。</p>
  <div class="actions"><a class="primary" href="hotels.html">${icon('house',18)}找親子飯店</a><a class="outline" href="#today">今天玩什麼</a></div>
- <ul class="trust">${list.length?`<li>${icon('check',18)}${list.length} 間飯店逐館查官網</li><li>${icon('clock',18)}最近查核 ${latest}</li>`:''}<li>${icon('heart',18)}收藏只存在你的裝置</li></ul></div>
+ <ul class="trust">${list.length?`<li>${icon('check',18)}${list.length} 間飯店附官方來源</li><li>${icon('clock',18)}最近查核 ${latest}</li>`:''}<li>${icon('heart',18)}收藏只存在你的裝置</li></ul></div>
  <figure class="hero-art"><picture><source type="image/webp" srcset="picnic-760.webp 760w, picnic-1200.webp 1200w" sizes="(max-width:860px) 100vw, 50vw"><img src="picnic-1200.jpg" width="1200" height="800" alt="爸爸陪兩個孩子在草地上玩躲貓貓的插畫" fetchpriority="high"></picture><figcaption><button onclick="openCard(0)">${icon('sun',18)}兩寶一起玩躲貓貓</button></figcaption></figure></section>
 
  <section class="section wrap" aria-labelledby="ages-title"><div class="sec-head"><div><p class="eyebrow">依年齡看</p><h2 id="ages-title">孩子現在幾歲？</h2></div></div>
@@ -97,8 +97,8 @@ function home(){
  <div class="today-side"><h4>也可以試試</h4>${others.map(i=>`<button class="mini" onclick="openCard(${i})">${icon('play',20)}<span><span class="tagline">${entries[i][1]}</span><b>${entries[i][2]}</b><span>${entries[i][3]}</span></span></button>`).join('')}<a class="ghost" href="#play">看全部玩法${icon('arrow',16)}</a></div></div></section>
 
  ${list.length?`<section class="section wrap" aria-labelledby="lab-title"><div class="lab"><div class="lab-top"><div><p class="eyebrow">親子飯店研究室</p><h2 id="lab-title">帶兩寶出門，先查清楚再訂</h2><p class="lead">適合幾歲、下雨能不能玩、退房後能待多久、費用怎麼算。每間都附官方來源和查核日期。</p></div>
- <dl class="stats"><div><dt>間飯店</dt><dd>${list.length}</dd></div><div><dt>個地區</dt><dd>${new Set(list.map(h=>h.region)).size}</dd></div><div><dt>間有嬰幼兒專區</dt><dd>${count('baby')}</dd></div><div><dt>間退房後能玩</dt><dd>${count('late')}</dd></div></dl></div>
- <div class="quick"><a href="hotels.html?need=baby">${icon('baby',18)}嬰幼兒專區</a><a href="hotels.html?need=half">${icon('rain',18)}雨天半日</a><a href="hotels.html?need=early">${icon('enter',18)}入房前能玩</a><a href="hotels.html?need=late">${icon('exit',18)}退房後能玩</a></div>
+ <dl class="stats"><div><dt>間飯店</dt><dd>${list.length}</dd></div><div><dt>個地區</dt><dd>${new Set(list.map(h=>h.region)).size}</dd></div><div><dt>間有嬰幼兒專區</dt><dd>${count('baby')}</dd></div><div><dt>間退房後可用設施</dt><dd>${count('late')}</dd></div></dl></div>
+ <div class="quick"><a href="hotels.html?need=baby">${icon('baby',18)}嬰幼兒專區</a><a href="hotels.html?need=half">${icon('rain',18)}雨天半日</a><a href="hotels.html?need=early">${icon('enter',18)}入房前可用設施</a><a href="hotels.html?need=late">${icon('exit',18)}退房後可用設施</a></div>
  <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
  <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}
 

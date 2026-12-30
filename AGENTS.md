@@ -11,3 +11,6 @@
 ## 飯店任務
 
 先讀 HOTELS.md 和 SOURCES.md。不得從營業時間推斷退房後權益，亦不得從家長陪同推斷可一人帶兩寶。變更 hotels-data.js 時更新 index.html 和 hotels.html 的版本參數。請勿將私人報價或訂房資料寫入網站。除原測試外，驗證研究室條件組合、收藏、三館比較及費用試算。
+
+
+更動旅宿、評分或地區指南時執行 `node generate-hotels.cjs` 再執行 `node check.cjs`。同步核對總數、sitemap.xml、llms.txt 與指南資源版本。保留正式網域及驗證檔。禁止把編輯評估標為旅客星等。

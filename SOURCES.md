@@ -51,3 +51,43 @@
 ## 網站設定 2026-12-30
 
 [GitHub Pages 自訂網域](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) 和本站 Search Console 驗證畫面。
+
+
+## 2026-12-30｜第二階段新增 34 間
+
+各筆對應 hotels-data.js 同名館別，時間、費用、限制見各館。只查公開文件。編輯玩法與評分不屬於飯店承諾。新竹豐邑喜來登另按原設施頁更新清場時段。
+
+- 宜蘭｜川湯春天溫泉酒店旗艦館（chuang）[官方資料 1](<https://www.chuang-tang.com.tw/family-hotel-hot-spring-bathing/>)。想少帶行李，又有室內球池。
+- 宜蘭｜礁溪寒沐酒店（mu）[官方資料 1](<https://www.muhotels.com/zh-tw/pages/17>)。先分清楚兒童休憩區與電競室。
+- 宜蘭｜瓏山林蘇澳冷熱泉度假飯店（rsl）[官方資料 1](<https://www.suao.rslhotel.com/fac/other-facility/>)。童書與玩具可以輪著玩。
+- 宜蘭｜宜蘭礁溪福朋喜來登酒店（fourpoints）[官方資料 1](<https://www.fourpointsbysheraton-jiaoxi.com/fac-detail/Fun_Paradise/>)。愛搭積木的孩子，記得避開中午清場。
+- 宜蘭｜宜蘭力麗威斯汀度假酒店（westin-yilan）[官方資料 1](<https://www.westin-yilan.com.tw/facility.php?facilityId=15&language=tw>)。喜歡扮家家酒，也想做一份手作。
+- 宜蘭｜品文旅礁溪（pin）[官方資料 1](<https://www.hotel-pin.com/pin_tw/contact/7/11/35>)。想訂小閣樓，先確認嬰兒床放哪裡。
+- 宜蘭｜煙波大飯店蘇澳四季雙泉館（suao）[官方資料 1](<https://suao.lakeshore.com.tw/faq/hotel>)。能先使用設施，別和新竹館混淆。
+- 宜蘭｜松風文旅（sofun）[官方資料 1](<https://www.sofun-hotel.tw/facilities-sno-2>)、[官方資料 2](<https://www.sofun-hotel.tw/facilities>)、[官方資料 3](<https://www.sofun-hotel.tw/about/faq?appDefId=14c92d28-031e-7910-c9a8-a670011e062d&categoryId=6c6a9707-a64e-46ec-ab90-92f48bf3359a>)。遊戲館分三場，午睡放在場次之間。
+- 宜蘭｜蘭陽烏石港海景酒店（lysv）[官方資料 1](<https://www.lysvhotel.com/fac-detail/playroom/>)。中班先別把球池列入必玩。
+- 宜蘭｜村却國際溫泉酒店（cuncyue）[官方資料 1](<https://www.cuncyue.com/facility-detail/kid-ground/>)。遊戲室開到晚上，別忘了襪子。
+- 台北｜台北花園大酒店（garden）[官方資料 1](<https://www.taipeigarden.com.tw/rooms/premier-family-room/>)。親子房標示三人，先確認四人入住。
+- 台北｜君品酒店（palais）[官方資料 1](<https://www.palaisdechinehotel.com/pdc-tw/pages/28/26/75>)、[官方資料 2](<https://www.palaisdechinehotel.com/p/pdc-tw/rooms/superior-room>)。官方列有遊戲室，先問今天有沒有開。
+- 台北｜台北凱達大飯店（metro）[官方資料 1](<https://www.caesarmetro.com/news-detail/QA/>)。小孩不佔床免房費，餐食要另看。
+- 台北｜路境行旅府前館（finders）[官方資料 1](<https://fuqian.findershotel.com/>)。市區有遊戲室，借嬰兒床要看房型。
+- 台北｜美麗信花園酒店（miramar）[官方資料 1](<https://www.miramargarden.com.tw/zh-tw/%E5%8F%B0%E5%8C%97%E7%BE%8E%E9%BA%97%E4%BF%A1/Room>)。選對房型，房裡就有積木牆。
+- 新北｜板橋凱撒大飯店（banqiao）[官方資料 1](<https://banqiao.caesarpark.com.tw/faq/0/>)。需要溫奶器或開車過夜，先看這間。
+- 新北｜白金花園酒店（platinum）[官方資料 1](<https://www.platinumhotel.com.tw/zh-tw/room/content/1973>)。主題家庭房適合扮演遊戲，但不能指定主題。
+- 新北｜趣淘漫旅台北（cham）[官方資料 1](<https://taipei.chamcham.com.tw/service/ins.php?index_id=28>)。不想自帶推車，先確認能否預留。
+- 新北｜蘊泉庄（yun）[官方資料 1](<https://www.yunestatehotel.com/experience/>)。3–7 歲可在童玩間開自己的小店。
+- 新北｜大板根森林溫泉酒店（roots）[官方資料 1](<https://www.thegreatroots.com/room-introduction/room-parent-child-new/>)。四口之家先量身高，別只看親子房名稱。
+- 桃園｜福容徠旅中壢（jli）[官方資料 1](<https://www.fullon-hotels.com.tw/fullon-poshtels/jl/tw/fac-detail/33/>)。遊戲室內有簡易尿布台。
+- 桃園｜福華石門水庫渡假飯店（shihmen）[桃園市政府旅遊網](<https://travel.tycg.gov.tw/zh-tw/Accommodation/Detail/599>)。冬天先看三樓，別把夏季泳池算進去。
+- 桃園｜渴望會館（aspire）[桃園市政府旅遊網](<https://travel.tycg.gov.tw/zh-tw/accommodation/detail/527>)。去主題樂園前後的休息據點。
+- 桃園｜福容大飯店桃園店（fullon-ty）[官方資料 1](<https://www.fullon-hotels.com.tw/ty/tw/room-detail/ClassicRoom/>)。兒童按身高計費，先確認房型上限。
+- 新竹｜新竹國賓大飯店（ambassador）[官方資料 1](<https://www.ambassador-hotels.com/images/files/hsinchu/announcemen/%E9%A4%A8%E5%85%A7%E6%B2%99%E5%9D%91%E4%BD%BF%E7%94%A8%E8%A6%8F%E7%AF%84/%E6%96%B0%E7%AB%B9%E5%9C%8B%E8%B3%93%E5%A4%A7%E9%A3%AF%E5%BA%9711%E6%A8%93%E5%85%92%E7%AB%A5%E6%B2%99%E5%9D%91%E4%BD%BF%E7%94%A8%E9%9C%80%E7%9F%A5_2026.pdf>)、[官方資料 2](<https://www.ambassador-hotels.com/tc/hsinchu/services/fitness-facilities>)。室內沙坑限定一大一小。
+- 新竹｜新竹安捷國際酒店（aj）[官方資料 1](<https://www.ajhotel.com.tw/?p=3393>)、[官方資料 2](<https://www.ajhotel.com.tw/?page_id=679>)。想在房內搭帳篷，先確認專案日期。
+- 新竹｜新竹老爺酒店（royal-hc）[官方資料 1](<https://www.hotelroyal.com.tw/zh-tw/hsinchu/facility/1339>)。寶寶想睡，大寶能把桌遊借回房。
+- 苗栗｜尚順君樂飯店（shangshun）[官方資料 1](<https://www.ss-plaza.com.tw/%E5%B0%9A%E9%A0%86%E8%82%B2%E6%A8%82%E5%A4%A9%E5%9C%B0/>)、[官方資料 2](<https://www.ss-plaza.com.tw/%E5%B0%9A%E9%A0%86%E8%82%B2%E6%A8%82%E5%A4%A9%E5%9C%B0/%E6%94%B6%E8%B2%BB%E8%B3%87%E8%A8%8A/>)。二樓空橋連通室內遊樂園。
+- 苗栗｜享沐時光莊園渡假酒店（shine）[官方資料 1](<https://www.shinemoodresort.com.tw/>)。喜歡看書與看風景的安靜行程。
+- 苗栗｜西湖渡假村（westlake）[官方資料 1](<https://www.westlake.com.tw/>)。生態教室有維護公告，平日先別排滿。
+- 台中｜麗寶福容大飯店（lihpaofullon）[官方資料 1](<https://www.fullon-hotels.com.tw/ym/tw/fac-detail/16__5/>)。不進樂園也能用一樓遊戲區。
+- 台中｜台中芭蕾城堡酒店（ballet）[臺中市政府旅遊網](<https://travel.taichung.gov.tw/zh-tw/shop/consume/5863>)。房裡就能玩，訂前先確認是哪一型。
+- 台中｜清新溫泉飯店（fresh）[官方資料 1](<https://freshfields.com.tw/facilities?id=5>)。先玩球池，再去閱讀區挑書。
+- 台中｜台中鳳凰酒店（phoenix）[官方資料 1](<https://www.hotelphoenix.com.tw/facility-detail/Starland/>)。星際樂園要另算大人票。

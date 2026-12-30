@@ -31,3 +31,32 @@ hc.list.slice(0,3).forEach(h=>hc.change(h.id))
 hc.compare()
 assert(nodes['#detail'].innerHTML.includes('退房後'))
 console.log('OK',hc.list.length,'hotel detail views, sources, filters, comparison and costs')
+
+const generated=require('./generate-hotels.cjs')
+assert.equal(hc.list.length,50)
+assert.equal(new Set(hc.list.map(h=>h.name)).size,50)
+const criteria=vm.runInNewContext('criteria',hc)
+assert.equal(criteria.reduce((s,c)=>s+c[1],0),100)
+for(const h of hc.list){
+ assert.equal(h.points.length,8)
+ assert(h.points.every((x,i)=>x===null||Number.isInteger(x)&&x>=0&&x<=criteria[i][1]))
+ assert.equal(h.points[4],null)
+ assert.equal(h.points[3]===15,h.flags.includes('half'))
+ assert.equal(h.points[1]===15,h.flags.includes('baby'))
+ assert(!hc.score(h).includes('NaN'))
+ assert(/^\d{4}-\d{2}-\d{2}$/.test(h.checked))
+}
+assert.deepEqual([800,1000,1001,1250].map(t=>vm.runInNewContext('budgetPoints('+t+',1000)',hc)),[15,10,0,0])
+assert(read('hotels.html').includes(generated.method+generated.nav))
+assert.equal(Object.keys(generated.pages).length,7)
+let count=0
+for(const [path,body] of Object.entries(generated.pages)){
+ assert.equal(read(path).replaceAll('\r\n','\n'),body,'Regenerate '+path)
+ const url='https://kidlabtw.com/'+path
+ assert(read('sitemap.xml').includes('<loc>'+url+'</loc>')&&read('llms.txt').includes(url))
+ assert(body.includes('rel="canonical" href="'+url+'"'))
+ const schema=JSON.parse(body.split('application/ld+json">')[1].split('</script>')[0])
+ count+=schema['@graph'][0].mainEntity.numberOfItems
+}
+assert.equal(count,50)
+console.log('OK hotel scores, budgets, regional guides and discovery links')

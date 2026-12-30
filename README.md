@@ -12,7 +12,7 @@
 
 ## [全台親子飯店研究室](https://kidlabtw.com/hotels.html)
 
-首批 16 間，宜蘭 5、台北 3、新北 3、桃園 2、新竹縣市 3。查核方式、欄位與擴區流程見 [HOTELS.md](HOTELS.md)。可用 ?hotel=royal 分享單館，?need=baby 篩選嬰幼兒區。新增飯店只編輯 hotels-data.js，既有 content.js 的三筆飯店僅供舊版降級顯示。啟動後 app.js 按名稱整合成 28 則內容。請在根目錄執行 node check.cjs。
+共 50 間，宜蘭 15、台北 8、新北 8、桃園 6、新竹縣市 6、苗栗 3、台中 4。查核方式、欄位與擴區流程見 [HOTELS.md](HOTELS.md)。可用 ?hotel=royal 分享單館，?need=baby 篩選嬰幼兒區。新增飯店只編輯 hotels-data.js，既有 content.js 的三筆飯店僅供舊版降級顯示。啟動後 app.js 按名稱整合成 62 則內容。七份靜態地區指南與主頁評分說明由 node generate-hotels.cjs 產生，再執行 node check.cjs。
 
 ## 維護內容
 
@@ -26,4 +26,4 @@
 
 直接開啟 index.html，或在根目錄執行 python -m http.server 8000。無須安裝套件。以 node --check content.js 及 node --check app.js 檢查語法，再測試分齡、收藏、切換遊戲及外部連結。
 
-GitHub Pages 使用 main 分支根目錄。修改後確認 Pages 部署成功與手機版呈現。
+GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成功與手機版呈現。

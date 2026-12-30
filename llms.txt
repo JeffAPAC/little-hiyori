@@ -1,12 +1,22 @@
 # 小日和｜親子研究室
 
-> 給台灣家長的育兒研究室（繁體中文）。內容包含分齡陪玩、讀懂孩子情緒、成長提醒，以及逐館查官網的親子飯店研究室（適合年齡、雨天、入房前與退房後設施、費用試算），每筆資料附來源與查核日期。免費閱讀、免註冊。分齡資訊供日常觀察，不是診斷；飯店資訊以入住日官方公告為準。
+> 給台灣家長的育兒研究室（繁體中文）。內容包含分齡陪玩、讀懂孩子情緒、成長提醒，以及查閱官方資料的親子飯店研究室（適合年齡、雨天、入房前與退房後設施、費用試算），每筆資料附來源與查核日期。免費閱讀、免註冊。分齡資訊供日常觀察，不是診斷；飯店資訊以入住日官方公告為準。
 
 ## 主要頁面
 
 - [首頁](https://kidlabtw.com/)：依年齡看的陪玩、情緒與成長提醒卡片
-- [親子飯店研究室](https://kidlabtw.com/hotels.html)：宜蘭、台北、新北、桃園、新竹親子飯店篩選、三館比較與費用試算
+- [親子飯店研究室](https://kidlabtw.com/hotels.html)：宜蘭、台北、新北、桃園、新竹、苗栗、台中共 50 間親子飯店篩選、三館比較與費用試算
 - [育兒週報目錄](https://kidlabtw.com/weekly.html)
+
+## 分區指南（編輯評估不作星等排名）
+
+- [宜蘭親子飯店 15 間](https://kidlabtw.com/hotels-yilan.html)
+- [台北親子飯店 8 間](https://kidlabtw.com/hotels-taipei.html)
+- [新北親子飯店 8 間](https://kidlabtw.com/hotels-new-taipei.html)
+- [桃園親子飯店 6 間](https://kidlabtw.com/hotels-taoyuan.html)
+- [新竹親子飯店 6 間](https://kidlabtw.com/hotels-hsinchu.html)
+- [苗栗親子飯店 3 間](https://kidlabtw.com/hotels-miaoli.html)
+- [台中親子飯店 4 間](https://kidlabtw.com/hotels-taichung.html)
 
 ## 最新週報
 
