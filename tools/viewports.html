@@ -16,6 +16,7 @@ f.onload=()=>setTimeout(()=>{const win=f.contentWindow;if(['compare','budget'].i
 function report(win){const d=win.document,over=d.documentElement.scrollWidth-d.documentElement.clientWidth,el=document.getElementById('label')
 const bad=over>0?[...d.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>d.documentElement.clientWidth+1&&!e.closest('.scroll,.quick,.comparison')).slice(0,4).map(e=>e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.className&&typeof e.className==='string'?'.'+e.className.split(' ')[0]:'')):[]
 el.textContent+=over>0?'　橫向溢出 '+over+'px：'+bad.join('、'):'　無橫向溢出'}
-f.width=w;f.height=h;if(safe)f.src=src
+// wait：延後載入頁面（毫秒），讓自動化工具先擷取空白外框，省下大量文字快照。
+f.width=w;f.height=h;if(safe)setTimeout(()=>f.src=src,Math.min(5000,+q.get('wait')||0))
 document.getElementById('label').textContent=safe?w+' × '+h+'　'+src:'只接受站內頁面'
 </script></body></html>
