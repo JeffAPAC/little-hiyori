@@ -1,28 +1,41 @@
 <!doctype html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>全台親子飯店研究室｜小日和</title><meta name="description" content="計畫帶寶寶和中班孩子去宜蘭、台北、新北、桃園、新竹？篩選嬰幼兒專區、雨天半日行程與退房後設施，並排比較住宿費用與陪同限制。">
-<link rel="stylesheet" href="style.css?v=001"><link rel="stylesheet" href="hotels.css?v=1"></head>
-<body>
-<header class="wrap bar"><a class="brand" href="./"><svg width="41" height="41" viewBox="0 0 44 44"><path d="M22 2v4M8 8l3 3M36 8l-3 3M2 22h4M38 22h4M22 38v4M8 36l3-3m25 3-3-3" stroke="#ec9c34" stroke-width="3.4" stroke-linecap="round"/><circle cx="22" cy="22" r="13" fill="#ffc354"/><path d="M17 20v2m10-2v2m-8 4q3 3 6 0" fill="none" stroke="#70451e" stroke-width="2" stroke-linecap="round"/></svg>小日和</a><div class="actions"><a href="./">回首頁</a><a href="weekly.html">育兒週報</a></div></header>
-<main class="wrap">
-<section class="banner"><div><div class="meta">小日和　／　帶兩寶去旅行</div><h1>全台親子飯店研究室</h1><p>5 歲想放電，9 個月想爬爬。<br>先找兩寶都能玩的地方，再看退房後能待多久。</p></div>
-<svg viewBox="0 0 430 215" aria-hidden="true"><circle cx="327" cy="60" r="43" fill="#ffbd52"/><path fill="#fffff6" d="M40 65q0-13 21-14q18-45 51-9q24-5 28 23M238 89q1-19 26-18q17-37 49 0q28-3 29 18"/>
-<path fill="#92beb1" d="M0 168Q58 123 122 125T259 117Q390 45 430 112V215H0"/><path fill="#689d80" d="M0 200Q83 136 233 165Q320 160 430 108V215H0"/>
-<path fill="#fff7db" d="M117 100h177v91H117Z"/><path fill="#d7754d" d="M99 105l31-39h151l30 39Z"/><path fill="#fff0bf" d="M170 191V90l35-40 35 40v101"/><path d="M160 97l45-50 45 50" stroke="#b34e32" stroke-width="9" fill="none" stroke-linejoin="round"/>
-<g fill="#48746b"><circle cx="205" cy="95" r="10"/><path d="M192 190v-30a13 13 0 0 1 26 0v30"/><path id="win" d="M130 118h11v17h-11zm20 0h11v17h-11zm100 0h11v17h-11zm20 0h11v17h-11z"/><use href="#win" y="29"/></g>
-<g id="tree"><rect x="80" y="150" width="6" height="42" fill="#764b35"/><ellipse cx="83" cy="134" rx="23" ry="42" fill="#33785a"/></g><use href="#tree" x="248" y="2"/><use href="#tree" x="290" y="17"/>
-<path d="M0 196Q70 165 202 190T430 175V215H0Z" fill="#b7cd76"/><path fill="#f6d6a4" d="M189 188h31l64 27h-94l18-12Z"/></svg></section>
-<div class="tools"><label>搜尋飯店或地點<input id="search" placeholder="例如：礁溪、竹北、煙波" type="search"></label><button class="outline" id="budget">住宿費試算</button><button class="primary" id="compare">比較清單（0）</button></div>
-<div class="filter" id="areas" aria-label="地區"></div>
-<div class="filter" id="needs" aria-label="需求"></div>
-<p class="hint" id="explain">「雨天半日」是編輯建議，包含用餐和休息。未確認一位大人能同時帶兩寶入場，請先詢問。</p>
-<div class="row"><h2 id="count" aria-live="polite"></h2><button id="reset">清除篩選</button></div>
-<div id="list" class="grid"></div>
+<meta name="theme-color" content="#FBF8F1">
+<meta property="og:type" content="website"><meta property="og:locale" content="zh_TW"><meta property="og:site_name" content="小日和｜親子研究室">
+<meta property="og:title" content="全台親子飯店研究室｜小日和"><meta property="og:description" content="適合幾歲、下雨能不能玩、退房後能待多久、費用怎麼算。逐館查官網，附來源和查核日期。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=006"><link rel="stylesheet" href="hotels.css?v=9"></head>
+<body class="lab-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-head"><div class="wrap bar"><a class="brand" href="index.html" aria-label="小日和 首頁"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F5C47"/><circle cx="20" cy="18" r="7" fill="#F2B544"/><path d="M4 31c5-6 11-8 16-8s11 2 16 8v1a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#FBF8F1"/></svg><span class="brand-name"><b>小日和</b><small>親子研究室</small></span></a><nav class="nav" id="nav" aria-label="主要分類"><a href="index.html#home">首頁</a><a href="hotels.html" aria-current="page">親子飯店</a><a href="index.html#play">一起玩</a><a href="index.html#feel">懂情緒</a><a href="index.html#grow">成長提醒</a><a href="weekly.html">育兒週報</a></nav><a class="saved" href="index.html#saved" aria-label="我的收藏"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3 14.7 3 8.6A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 9 2.2c0 6.1-9 11.9-9 11.9Z"/></svg><span>我的收藏</span><span class="count" id="savedCount"></span></a></div></header>
+<main id="main" tabindex="-1">
+<section class="lab-head"><div class="wrap"><p class="crumb"><a href="index.html">首頁</a> / 親子飯店研究室</p>
+<div class="lab-head-row"><div><h1>親子飯店研究室</h1><p class="lead">寶寶想爬、大寶想放電。先看兩個孩子都能玩的地方，再看下雨、退房後和費用。</p></div>
+<dl class="lab-facts" id="facts"></dl></div></div></section>
+<div class="finder" id="finder"><div class="wrap">
+<div class="finder-row"><label class="search"><span class="visually-hidden">搜尋飯店或地點</span><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="搜尋飯店或地點，如礁溪" autocomplete="off" enterkeyhint="search"></label>
+<button class="outline" id="budget"></button></div>
+<div class="finder-filters"><div class="seg filter scroll" id="areas" role="group" aria-label="地區"></div>
+<div class="filter scroll needs" id="needs" role="group" aria-label="需求"></div></div></div></div>
+<div class="wrap">
+<div class="results-head"><h2 id="count" aria-live="polite"></h2><button class="ghost" id="reset">清除篩選</button></div>
+<p class="hint" id="explain">「雨天半日」是編輯建議，包含用餐和休息。</p>
+<div id="list" class="hgrid"></div>
+<div class="lab-notes">
 <details class="notice"><summary>訂房電話怎麼問？</summary>
 <p>「我們有一個 5 歲孩子和一個 9 個月寶寶。如果只有一位大人陪，能抱著寶寶進遊戲室嗎？大寶能一起進嬰兒區嗎？」</p>
 <p>再確認入房前、午睡清場、退房後可玩時段，推車和電梯動線，嬰兒床、澡盆是否保留。最後請飯店報包含兩個孩子、餐食、稅金、停車和遊樂券的總價，並確認取消期限。</p></details>
-<details class="notice" id="method"><summary>哪些資料已經確認？</summary>逐間查閱官方網頁與設施表，查閱日期與原始連結列在各館詳情。未實地入住或電話確認。時間、權益、費用會依專案異動，待確認不等於沒有。半日行程與休息安排是編輯建議，不保證托育、空位或連續開放。沒有付費排名。</details>
+<details class="notice" id="method"><summary>哪些資料已經確認？</summary><p>逐間查閱官方網頁與設施表，查閱日期與原始連結列在各館詳情。未實地入住或電話確認。時間、權益、費用會依專案異動，待確認不等於沒有。半日行程與休息安排是編輯建議，不保證托育、空位或連續開放。沒有付費排名。照片僅使用自繪地區插畫，不代表飯店實景。</p></details>
+<p class="fine-print">發現資料有誤？歡迎到 <a href="https://github.com/JeffAPAC/little-hiyori/issues" rel="noopener">公開勘誤</a> 告訴我們。</p>
+</div></div>
 </main>
-<footer class="wrap">小日和　·　清單與收藏僅存在這個瀏覽器　·　<a href="https://github.com/JeffAPAC/little-hiyori/issues">公開勘誤</a></footer>
-<dialog aria-labelledby="title"><form method="dialog"><button class="close" aria-label="關閉">×</button></form><div id="detail"></div></dialog>
-<script src="hotels-data.js?v=1"></script><script src="hotels.js?v=1"></script></body></html>
+<div class="cmpbar" id="cmpbar" hidden><div class="wrap"><div class="cmp-info"><b id="cmpcount"></b><span id="cmpnames"></span></div><button class="primary" id="compare">開始比較</button></div></div>
+<dialog aria-labelledby="title"><div class="dlg-bar"><form method="dialog"><button class="close" aria-label="關閉"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form></div><div id="detail"></div></dialog>
+<footer class="site-foot"><div class="wrap"><div class="cols"><div class="about"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F5C47"/><circle cx="20" cy="18" r="7" fill="#F2B544"/><path d="M4 31c5-6 11-8 16-8s11 2 16 8v1a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#FBF8F1"/></svg><span class="brand-name"><b>小日和</b><small>親子研究室</small></span></a><p>給台灣家長的育兒研究室。陪玩、情緒、成長和親子住宿，查證後再寫，讓日常輕鬆一點。</p></div>
+<div><h2>每天陪伴</h2><ul><li><a href="index.html#play">一起玩</a></li><li><a href="index.html#feel">懂情緒</a></li><li><a href="index.html#grow">成長提醒</a></li><li><a href="index.html#saved">我的收藏</a></li></ul></div>
+<div><h2>出門與閱讀</h2><ul><li><a href="hotels.html">親子飯店研究室</a></li><li><a href="hotels.html?need=baby">有嬰幼兒專區的飯店</a></li><li><a href="weekly.html">歷期育兒週報</a></li></ul></div>
+<div><h2>參考來源</h2><ul><li><a href="https://www.cdc.gov/act-early/milestones/9-months.html" rel="noopener">CDC 9 個月發展指標</a></li><li><a href="https://www.cdc.gov/act-early/milestones/5-years.html" rel="noopener">CDC 5 歲發展指標</a></li></ul></div></div>
+<p class="fine">分齡資訊供日常觀察，不是診斷。若發展有疑慮或孩子失去原有能力，請及早與兒科醫師討論。飯店設施、費用與年齡限制以入住日官方公告為準。收藏只存在目前的瀏覽器，不會上傳。</p></div></footer>
+<nav class="tabbar" id="tabbar" aria-label="快速切換"><a href="index.html#home"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4Z"/><path d="M10 20v-5h4v5"/></svg><span>首頁</span></a><a href="hotels.html" aria-current="page"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>飯店</span></a><a href="index.html#play"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><rect x="13" y="12" width="7" height="7" rx="1.5"/><path d="M6 21l2-5 2 5"/><path d="m16.5 3 3 5h-6Z"/></svg><span>一起玩</span></a><a href="index.html#feel"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M8.8 14.2q3.2 3 6.4 0"/></svg><span>懂情緒</span></a><a href="index.html#saved"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S3 14.7 3 8.6A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 9 2.2c0 6.1-9 11.9-9 11.9Z"/></svg><span>收藏</span></a></nav>
+<script src="hotels-data.js?v=1"></script><script src="art.js?v=1"></script><script src="hotels.js?v=6"></script></body></html>

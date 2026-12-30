@@ -8,7 +8,7 @@
 
 先讀 [AGENTS.md](AGENTS.md)，再查 [HANDOFF.md](HANDOFF.md) 和遠端 main。經營方向見 [ROADMAP.md](ROADMAP.md)，選題、價格與社群判讀見 [EDITORIAL.md](EDITORIAL.md)，證據見 [SOURCES.md](SOURCES.md)，新稿從 [TEMPLATE.md](TEMPLATE.md) 開始。變動記在 [CHANGELOG.md](CHANGELOG.md)。
 
-網頁與 Markdown 都在根目錄。首頁由 index.html、app.js、content.js、style.css 組成。週報是獨立 HTML，可分享單期網址。weekly.html 保留歷期入口。每期從前一期複製版型，替換所有標題、日期、來源與內文，首頁入口在 app.js。維護文件不會自動變成文章。
+網頁與 Markdown 都在根目錄。首頁由 index.html、app.js、content.js、style.css 與 art.js（圖示和插畫）組成，視覺規則見 [DESIGN.md](DESIGN.md)。週報是獨立 HTML，可分享單期網址。weekly.html 保留歷期入口。每期從前一期複製版型，替換所有標題、日期、來源與內文，首頁入口在 app.js。維護文件不會自動變成文章。
 
 ## [全台親子飯店研究室](https://jeffapac.github.io/little-hiyori/hotels.html)
 
