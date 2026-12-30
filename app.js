@@ -14,7 +14,101 @@ const issues=[
  {no:'001',date:'2026.12.30',href:'weekly-2026-12-30.html',title:'兩個孩子，一本書怎麼玩？',summary:'一起讀一頁的方法、三本繪本的價格和人氣、礁溪住宿券怎麼算，以及托嬰交接的兩個問題。'}
 ]
 const daily=typeof Daily!=='undefined'?Daily:null
-const pages={...daily?.pages,home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
+const groups={
+ "care": [
+  "育兒日常",
+  "play",
+  [
+   [
+    "#guide",
+    "孕期到入學",
+    "按年齡找照顧重點"
+   ],
+   [
+    "#health",
+    "副食品與健康",
+    "吃飯、睡眠與健康照顧"
+   ],
+   [
+    "#compare",
+    "用品與送托",
+    "整理採買和送托需求"
+   ],
+   [
+    "baby-prices.html",
+    "尿布與濕巾查價",
+    "換算單片價格，看看歷史紀錄"
+   ],
+   [
+    "#play",
+    "一起玩",
+    "在家就能玩的親子遊戲"
+   ],
+   [
+    "#feel",
+    "懂情緒",
+    "了解孩子的脾氣和回應方法"
+   ],
+   [
+    "#grow",
+    "成長提醒",
+    "最近可以觀察哪些變化"
+   ]
+  ]
+ ],
+ "outings": [
+  "親子出遊",
+  "pin",
+  [
+   [
+    "restaurants.html",
+    "雙北親子餐廳嚴選",
+    "看招牌菜、兒童椅與推車空間"
+   ],
+   [
+    "weekend.html",
+    "雙北週末活動",
+    "找有日期的活動"
+   ],
+   [
+    "family-map.html",
+    "免費親子地圖",
+    "找附近的親子館與室內景點"
+   ],
+   [
+    "hotels.html",
+    "親子飯店",
+    "比較住宿、設施與雨天玩法"
+   ],
+   [
+    "#weekend",
+    "週末去哪玩",
+    "從家庭行程靈感開始"
+   ]
+  ]
+ ],
+ "services": [
+  "補助與入學",
+  "book",
+  [
+   [
+    "benefits.html",
+    "育兒政策與補助",
+    "看各地申請條件與期限"
+   ],
+   [
+    "schools.html",
+    "學區與入學預測",
+    "查歷年額滿資料與預測"
+   ]
+  ]
+ ]
+}
+function directory(key){
+ const [name,,links]=groups[key]
+ return '<div class="wrap directory"><a href="#home">← 首頁</a><h1>'+name+'</h1><div>'+links.map(([url,title,hint])=>'<a href="'+url+'"><strong>'+title+'</strong><span>'+hint+'</span></a>').join('')+'</div></div>'
+}
+const pages={...Object.fromEntries(Object.entries(groups).map(([k,v])=>[k,v[0]])),...daily?.pages,home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
 const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
 const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
 const glyph={'一起玩':'play','懂情緒':'feel','成長提醒':'grow','親子飯店':'house'}
@@ -200,30 +294,23 @@ function inner(){
 }
 function render(){
  page=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'home'
- const top=[['home','首頁','#home'],['hotel','親子飯店','hotels.html'],['benefits','育兒政策','benefits.html'],['schools','學區預測','schools.html'],['play','一起玩','#play'],['feel','懂情緒','#feel'],['grow','成長提醒','#grow'],['weekly','育兒報導','weekly.html']]
- $('#nav').innerHTML=top.map(([k,v,h])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${v}</a>`).join('')
- const tabs=[['home','首頁','#home','house'],['hotel','飯店','hotels.html','pin'],['benefits','政策','benefits.html','coin'],['schools','學區','schools.html','book'],['play','一起玩','#play','play'],['feel','懂情緒','#feel','feel'],['saved','收藏','#saved','heart']]
- $('#tabbar').innerHTML=tabs.map(([k,v,h,g])=>`<a href="${h}"${page===k?' aria-current="page"':''}>${icon(g,22)}<span>${v}</span></a>`).join('')
+ const top=[['home','首頁','#home','house'],...Object.entries(groups).map(([key,[title,glyph]])=>[key,title,'#'+key,glyph]),['weekly','育兒報導','weekly.html','grow']]
+ function nav(mobile){
+  return top.map(([key,label,url,glyph])=>{
+   const current=page===key?' aria-current="page"':groups[key]?.[2].some(([href])=>href==='#'+page)?' aria-current="true"':''
+   return '<a href="'+url+'"'+current+'>'+(mobile?icon(glyph,22)+'<span>'+label+'</span>':label)+'</a>'
+  }).join('')
+ }
+ $('#nav').innerHTML=nav(false)
+ $('#tabbar').innerHTML=nav(true)
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
  $('.saved').classList.toggle('active',page==='saved')
- const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
- $('main').innerHTML=(daily?Family.controls():'')+body
+ const body=Object.hasOwn(groups,page)?directory(page):daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
+ $('main').innerHTML=(daily&&!Object.hasOwn(groups,page)?Family.controls():'')+body
  if(daily){
- const schoolsLink=document.createElement('a')
- schoolsLink.href='schools.html'
- schoolsLink.textContent='學區與入學預測'
- $('.shortcuts').append(schoolsLink)
- const tools=[['weekend.html','雙北找活動'],['restaurants.html','親子餐廳嚴選'],['family-map.html','免費親子地圖'],['baby-prices.html','尿布濕巾查價']]
- for(const [url,label] of tools){
-  const a=document.createElement('a')
-  a.href=url
-  a.textContent=label
-  a.className='discovery'
-  $('.shortcuts').append(a)
- }
- Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
- daily.bind(page)
+ if(!Object.hasOwn(groups,page))Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
+ if(!Object.hasOwn(groups,page))daily.bind(page)
  if(!dialog.open&&location.hash.startsWith("#card-")){
   const i=entries.findIndex(e=>cardSlugs[e[2]]===location.hash.slice(1))
   if(i>=0)openCard(i)

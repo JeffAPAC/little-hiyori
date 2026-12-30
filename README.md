@@ -52,4 +52,8 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 
 ## 2026-12-30｜雙北親子餐廳嚴選
 
-[雙北親子餐廳嚴選](restaurants.html) 收錄三間餐廳，依用餐需求選店。
+[雙北親子餐廳嚴選](restaurants.html) 收錄 10 間餐廳，依用餐需求選店。
+
+## 2026-12-30｜出遊與育兒分類
+
+[育兒日常](index.html#care) 整合分齡、健康、送托、查價及親子互動。[親子出遊](index.html#outings) 整合餐廳、活動、地圖與飯店。[補助與入學](index.html#services) 提供政策與學區工具。首頁保留家庭設定，右上角可開啟收藏。

@@ -56,3 +56,7 @@ generate-hotels.cjs 維護分區導讀，輸出 hotels-*.html，回填研究室 
 ## 2026-12-30 地方育兒福利
 
 地方托育補助及臨托費率見 benefits.html，與旅館托育服務分開，未納入住宿 CP 值。
+
+## 2026-12-30｜出遊與育兒分類
+
+首頁從 [親子出遊](index.html#outings) 進入飯店研究室，同一分類也有 [雙北親子餐廳](restaurants.html)。餐廳推薦不計入旅宿評分。

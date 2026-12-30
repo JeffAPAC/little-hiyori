@@ -221,7 +221,14 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
  const html=read('restaurants.html')
  for(const f of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(f).includes('restaurants.html'))
  const items=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0]).itemListElement
- assert.equal(items.length,3)
+ assert.equal(items.length,10)
+ assert.equal(new Set(items.map(x=>x.item.url)).size,items.length)
+ assert.equal((html.match(/<article id=/g)||[]).length,items.length)
+ const menus=vm.runInNewContext('groups',ctx)
+ const urls=Object.values(menus).flatMap(v=>v[2].map(pair=>pair[0]))
+ assert.equal(new Set(urls).size,urls.length)
+ for(const href of urls)assert(href.startsWith('#')?read('daily.js').includes(href.slice(1))||ctx.routes.includes(href.slice(1)):fs.existsSync(href),href)
+ assert(!read('family.js').includes('class="shortcuts"'))
  for(const {item} of items){
   const id=new URL(item.url).hash.slice(1)
   assert(html.includes('id="'+id+'"')&&html.includes('href="#'+id+'"'))
