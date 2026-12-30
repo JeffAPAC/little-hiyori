@@ -409,3 +409,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 14. [內政部｜114 年人口統計表二](<https://www.ris.gov.tw/documents/data/5/2/Demographic_Fact_Book_114.pdf>)
 15. [北市教育局｜入學年齡](<https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=NS7oh7rljJfluIIxMTXlrbjlubTluqblhaznq4vlnIvmsJHlsI%2FlrbjmlrDnlJ%2FliIbnmbznm7jpl5zllY%2FpoYzoiIfop6PnrZQucGRm&u=LzAwMS9VcGxvYWQvMzE5L3JlbGZpbGUvMTU0ODUvOTU2NTkzOC80MjU5Zjg1My1hZDIxLTQwNjgtODUxMy0xYTJlYzhjNjUyNjQucGRm#page=1>)
 16. [青山｜115 年 6 月名額](<https://www.csjhs.ntpc.edu.tw/app/index.php?Action=downloadfile&cg=147&file=VSt4WU5uRGxCcEJqQmxXUzhvR0hMUDlPbEM4NDVyQlFQeEV6WnB5aUphVmZ6aXNPSEswRTJGVW1WQlJWQThrZVo2VmtMRDJnNDhmZlluNVI0K3ltUkRMcHdWVnQxbTNyamZBbkNUZHhsMVk9&fname=SjFJeXpwc2d3RjZhWTBIVW5icWd5dUtzS0QrYWFaVWlvU3RKdDhXUlRCVXlUMkpJc3VuQTVEcEhzUlpXZWJIb0NhNGNqR09kQUZrN29lU2E5SGV1UlVYOW9QbGZFQmh5U1pjbDY1WHA0OVo1QUYvb3dEVXRuMTQ3VkRUU29leWtKTUFaa09QV29jblc5djRUZDY4dlhpbFVIK0lUWVhBNlpQSnhBSEgxWkJrPQ%3D%3D#page=1>)
+
+## 2026-12-30｜小一額滿簡表
+
+沿用本頁上列 01～16 的資料。主表 113、114 取春季名單，115 納入台北 10 月 15 日版異動，西湖追加，麗山、麗湖與內湖解除。汐止依區公所報到表。116 學年三區同齡人口指數均下降，假定名額與學區不變，連續三年列入且需審查的校預測會滿，其餘預測不會滿。這是本站依歷史紀錄做的方向判斷，沒有逐校報名或實際名額資料，未驗證準確率。明湖、西湖的不確定性較高。

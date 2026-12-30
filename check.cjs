@@ -113,8 +113,22 @@ console.log('OK',welfareCards.length,'local welfare cards')
  for(const file of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
  assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,16)
- const table=id=>page.split('<table id="'+id+'">')[1].split('</table>')[0].split('<tr>').slice(2)
+ const table=id=>page.split('<table id="'+id+'"')[1].split('</table>')[0].split('<tr>').slice(2)
  assert.equal(table('schools').length,11)
+ const outlook=table('outlook')
+ assert.equal(outlook.length,11)
+ assert(page.includes('116 <span>預測</span>'))
+ table('schools').forEach((row,i)=>{
+  const original=row.split('</td>')[0].split('｜</small>')[1].replace('（國小部）','')
+  assert(outlook[i].includes('｜</small>'+original+'</th>'))
+  const review=(row.match(/>審<\/span>/g)||[]).length===3
+  assert(outlook[i].includes(review?'>會滿</b>':'>不會滿</b>'))
+  const cells=Array.from(outlook[i].matchAll(/<td>([^<]+)<\/td>/g),m=>m[1])
+  const expected=Array.from(row.matchAll(/>(審|列|—)<\/span>/g),m=>m[1]==='—'?'未列':'額滿')
+  if(row.includes('追加額滿'))expected[2]='額滿'
+  if(row.includes('解除額滿'))expected[2]='解除'
+  assert.deepEqual(cells,expected)
+ })
  const numbers=id=>table(id).map(row=>Array.from(row.matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/g),m=>Number(m[1].replace(/<[^>]+>/g,'').replaceAll(',',''))).slice(-3))
  const residents=numbers('residents'), index=numbers('population')
  assert.equal(residents.length,7)
