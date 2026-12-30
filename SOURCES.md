@@ -91,3 +91,48 @@
 - 台中｜台中芭蕾城堡酒店（ballet）[臺中市政府旅遊網](<https://travel.taichung.gov.tw/zh-tw/shop/consume/5863>)。房裡就能玩，訂前先確認是哪一型。
 - 台中｜清新溫泉飯店（fresh）[官方資料 1](<https://freshfields.com.tw/facilities?id=5>)。先玩球池，再去閱讀區挑書。
 - 台中｜台中鳳凰酒店（phoenix）[官方資料 1](<https://www.hotelphoenix.com.tw/facility-detail/Starland/>)。星際樂園要另算大人票。
+
+
+## 2026-12-30｜家庭福利
+
+依 benefits.html 內各項官方連結查核。嘉義縣資料較早，不採為 115 年額度。屏東列營養補助。2027 成長津貼暫不列為可入帳。
+
+- [臺北市](https://www.gov.tw/News_Content_26_635581)
+- [新北市](https://wedid.ntpc.gov.tw/governance/detail/p753P4DYPZkV)
+- [基隆市](https://www.klcg.gov.tw/tw/civil/2210-300799.html)
+- [桃園市](https://youth.tycg.gov.tw/News_Content.aspx?n=27555&s=1969829)
+- [新竹市](https://icity.hccg.gov.tw/cityland/app/data/view?id=10&module=municipalnews&serno=afde071b-5522-4ec0-b68d-95cd43759a76)
+- [新竹縣](https://ws.hsinchu.gov.tw/Download.ashx?n=5paw56u557ij5pS%2F5bqc5paw55Sf5YWS54ef6aSK6KOc5Yqp5a%2Bm5pa96KaB6bueMTE1MDIyNi5wZGY%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjUvMzcxMy8yY2M1NmE5MC0wOWZlLTQ3ZTYtYTY1ZC03YTM2OWQyNzlmNTQucGRm#page=1)
+- [宜蘭縣](https://sntroot.e-land.gov.tw/News_Content.aspx?n=11276&s=133324)
+- [苗栗縣](https://www.miaoli.gov.tw/News_Content.aspx?Create=1&n=5615&s=260739)
+- [臺中市](https://www.society.taichung.gov.tw/13768/13768/461494/post)
+- [彰化縣](https://ctrl.chcg.gov.tw/files/58_20261008113918601_%E8%82%B2%E6%9C%89%E6%96%B0%E7%94%9F%E5%85%92%E5%8F%8A%E5%B9%BC%E5%85%92%E7%9B%B8%E9%97%9C%E8%A3%9C%E5%8A%A91151006.pdf#page=1)
+- [南投縣](https://glrs.nantou.gov.tw/LawContent.aspx?id=GL000080)
+- [雲林縣](https://law.yunlin.gov.tw/LawContent.aspx?KeyWord=%E7%94%9F%E8%82%B2%E6%B4%A5%E8%B2%BC&id=GL000080)
+- [嘉義市](https://icmp-ws.chiayi.gov.tw/Download.ashx?n=5ZiJ576p5biC6K2w5pyD56ysMTHlsYbnrKw15qyh5a6a5pyf5pyD5biC6ZW35pa95pS%2F5aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDQwL3JlbGZpbGUvMTI0NjUvODUzNDk4L2NlOWY3YTg4LWM1OGEtNDlkMS04NTc0LTEzZjAzMjE4ZjgwOC5wZGY%3D#page=96)
+- [嘉義縣](https://cic.familyedu.moe.gov.tw/fileRename.aspx?fid=131118&kid=1&site_id=16&uid=3423#page=3)
+- [臺南市](https://bca.tainan.gov.tw/News_Content.aspx?n=32639&s=7865575)
+- [高雄市](https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000578)
+- [屏東縣](https://news.immigration.gov.tw/NewsSection/Detail/0498e57a-2057-4828-8357-912fd5cd1402)
+- [花蓮縣](https://ws.hl.gov.tw/Download.ashx?n=56S%2B5ammMTE1MDE3MTMyMUIucGRm&u=LzAwMS9VcGxvYWQvNTExL3JlbGZpbGUvMjE1NDgvMjMwODc2LzRhMGRiMGM3LWQzODItNGY3Ni1iMWIyLTEyNzhhMjY1Yjc3OS5wZGY%3D#page=1)
+- [臺東縣](https://ttbaby.taitung.gov.tw/articles/29/)
+- [澎湖縣](https://eservice.penghu.gov.tw/Service_Content.aspx?n=A7ECB1F9E8CAF76E&s=616FF2193437C2C1)
+- [金門縣](https://social.kinmen.gov.tw/cp.aspx?Create=1&n=23a3a23b56e70887&s=1D59B8E69C745002)
+- [連江縣](https://law.matsu.gov.tw/LawContent.aspx?id=GL000234)
+- [竹市新制](https://law.hccg.gov.tw/LawContent.aspx?id=GL000025&media=print)
+- [國保](https://dep.mohw.gov.tw/dosi/fp-3544-86293-102.html)
+- [勞保](https://www.bli.gov.tw/0109642.html)
+- [育兒津貼](https://www.gov.tw/News_Content_2_375315)
+- [托育補助](https://www.gov.tw/News_Content_2_745216)
+- [行政院家庭支持](https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02)
+- [院會報告](https://www.ey.gov.tw/Page/448DE008087A1971/4fe3813c-2644-4d84-b926-e09e5b50359e)
+- [勞保局新制](https://www.bli.gov.tw/0110678.html)
+- [企業托育](https://www.mol.gov.tw/1607/1632/1633/102520/post)
+- [臺北生育](https://born.taipei/cp.aspx?n=4BB21D19B8E70CE0)
+- [新北生育](https://www.ca.ntpc.gov.tw/home.jsp?id=3af0fb3ede4a9056)
+- [花蓮分期](https://sa.hl.gov.tw/Detail_sp/933bc57c73ce40f0997247a34148bd85)
+- [臺北托育](https://born.taipei/cp.aspx?n=5B7EB1825F8DDCF3)
+- [新北托育](https://welfare.ntpc.gov.tw/viewService/show/1008042)
+- [教育部申辦](https://www.gov.tw/News_Content_2_524816)
+- [屏東生育](https://www.pthg.gov.tw/planjdp/cp.aspx?n=4E248D85646631E6)
+- [嘉市社會處](https://257085.sfaa.gov.tw/welfare_detail.php?Key=142)

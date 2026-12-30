@@ -27,3 +27,8 @@
 直接開啟 index.html，或在根目錄執行 python -m http.server 8000。無須安裝套件。以 node --check content.js 及 node --check app.js 檢查語法，再測試分齡、收藏、切換遊戲及外部連結。
 
 GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成功與手機版呈現。
+
+
+## 2026-12-30｜家庭福利
+
+[2026 育兒補助與 2027 政策地圖](https://kidlabtw.com/benefits.html)。靜態頁含中央月額試算、22 縣市分區索引及跨年政策。
