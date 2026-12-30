@@ -131,4 +131,4 @@ index.html 使用 app.js v018 和 family.js v3。#care、#outings、#services �
 
 ## 2026-12-30｜共用頁首
 
-site-nav.js v1 共用選單使用 Shadow DOM 隔離各頁樣式。app.js v018 更新目前分類和收藏數。所有公開頁都需帶頁首，詳見 TEMPLATE.md。
+site-nav.js v2 共用選單使用 Shadow DOM 隔離各頁樣式。app.js v018 更新目前分類和收藏數。所有公開頁都需帶頁首，詳見 TEMPLATE.md。

@@ -121,9 +121,9 @@ const kidNav=(()=>{
  details a:after{content:'›';color:#658077;font-size:18px}
  @media(max-width:980px){header{font-size:14px}a,summary{padding:8px 7px}.saved span:not(.count){display:none}}
  @media(max-width:760px){
- header{display:grid;grid-template-columns:1fr auto;gap:0;padding-top:7px;width:100%}.brand{justify-self:start;margin-left:8px}.brand svg{width:34px;height:34px}.saved{justify-self:end;margin-right:8px;padding:9px}
- nav{grid-column:1/-1;display:grid;grid-template-columns:.68fr 1.1fr 1.1fr 1.22fr 1fr;gap:0;margin:6px 0 4px;position:relative}
- details{position:static}nav>a,summary{font-size:clamp(11px,3.55vw,14px);min-height:44px;padding:0;gap:4px}summary:after{width:5px;height:5px}
+ header{display:grid;grid-template-columns:1fr auto;gap:0;padding-top:7px;width:100%}.brand{justify-self:start;margin-left:8px}.brand svg{width:34px;height:34px}.saved{grid-column:2;grid-row:1;justify-self:end;margin-right:8px;padding:9px}
+ nav{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:.68fr 1.13fr 1.13fr 1.3fr .95fr;gap:0;margin:6px 0 4px;position:relative}
+ details{position:static}nav>a,summary{font-size:clamp(11px,3.55vw,14px);min-height:44px;padding:0;gap:3px}summary:after{width:4px;height:4px}
  details div{inset:calc(100% + 4px) 3px auto;width:auto;transform:none;max-height:calc(100dvh - 120px)}
  }
  </style><header><a class="brand" href="${base}#home" aria-label="小日和 首頁"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F5C47"/><circle cx="20" cy="18" r="7" fill="#F2B544"/><path d="M4 31c5-6 11-8 16-8s11 2 16 8v1a8 8 0 0 1-8 8H12a8 8 0 0 1-8-8Z" fill="#FBF8F1"/></svg><span class="brand-name"><b>小日和</b><small>親子研究室</small></span></a><nav aria-label="主要分類"></nav><a class="saved" href="${base}#saved" aria-label="我的收藏"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3 14.7 3 8.6A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 9 2.2c0 6.1-9 11.9-9 11.9Z"/></svg><span>我的收藏</span><span class="count" id="savedCount"></span></a></header>`
