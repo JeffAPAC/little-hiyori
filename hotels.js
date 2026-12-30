@@ -6,6 +6,7 @@ const get=id=>hotels.find(h=>h.id===id)
 const read=(key)=>{try{const val=JSON.parse(localStorage.getItem(key));return Array.isArray(val)?val:[]}catch{return []}}
 const write=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
 const dialog=$('dialog'), detail=$('#detail')
+let useHome=false
 let area='全部', need='all', chosen=read('hiyori-compare').filter(get).slice(0,3),saved=read('hiyori-v1')
 const regions=['全部','宜蘭','台北','新北','桃園','新竹','苗栗','台中']
 const filters={all:'所有需求',baby:'嬰幼兒專區',half:'雨天半日',early:'入房前可用設施',late:'退房後可用設施',saved:'我的收藏'}
@@ -55,7 +56,8 @@ function render(){
  $('#compare').textContent=chosen.length>1?'並排比較 '+chosen.length+' 間':'查看比較清單'
  $('#explain').textContent=hints[need]+'各館均未確認一位大人可同時帶兩寶入場。'
  const q=$('#search').value
- const list=hotels.filter(h=>matches(h,area,need,q))
+ $('#familyArea').textContent=useHome?'依首頁所在地「'+Family.towns[Family.city]+'」篩選。可另選目的地，不會更改家庭設定。':''
+ const list=hotels.filter(h=>(!useHome||Family.match(h))&&matches(h,area,need,q))
  $('#count').textContent=list.length?'符合條件的 '+list.length+' 間飯店':'沒有符合的飯店'
  $('#reset').hidden=area==='全部'&&need==='all'&&!q.trim()
  $('#list').innerHTML=list.map(card).join('')||`<div class="empty"><b>${q.trim()?'找不到「'+esc(q.trim())+'」':'這個組合還沒有飯店'}</b><p>可以換個地區或需求，或清除篩選看全部 ${hotels.length} 間。</p><button class="primary" data-reset="1">清除篩選</button></div>`
@@ -109,14 +111,14 @@ function change(id){
  chosen=chosen.includes(id)?chosen.filter(x=>x!==id):chosen.concat(id)
  write('hiyori-compare',chosen);render()
 }
-function reset(){area='全部';need='all';$('#search').value='';render()}
+function reset(){useHome=false;area='全部';need='all';$('#search').value='';render()}
 document.addEventListener('click',async e=>{
  const btn=e.target.closest('button'), d=btn?.dataset
  if(!d)return
  if(d.close)dialog.close()
  if(d.budget)budget()
  if(d.reset)reset()
- if(d.area){area=d.area;render()}
+ if(d.area){useHome=false;area=d.area;render()}
  if(d.filter){need=d.filter;render()}
  if(d.open)showHotel(get(d.open))
  if(d.add){change(d.add);if(dialog.open&&!dialog.classList.contains('wide'))showHotel(get(d.add))}
@@ -139,6 +141,7 @@ $('#search').oninput=render
 $('#reset').onclick=reset
 window.onscroll=()=>$('.site-head').classList.toggle('scrolled',window.scrollY>4)
 const params=new URLSearchParams(location.search)
+if(typeof Family!=='undefined'&&Family.city>=0&&!params.has('area')&&!params.has('hotel')&&params.get('need')!=='saved'){useHome=true;area=Family.region}
 if(regions.includes(params.get('area')))area=params.get('area')
 if(Object.hasOwn(filters,params.get('need')))need=params.get('need')
 render()

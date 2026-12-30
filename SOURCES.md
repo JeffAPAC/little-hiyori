@@ -223,3 +223,29 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [幼兒學前特別扣除額](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/pblqYlB)
 - [兒童預防保健 9 次](https://www.hpa.gov.tw/5020/19967/n)
 - [塗氟年齡修正](https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html)
+
+
+## 2026-12-30｜家庭工具
+
+以下為場館、活動、健康與分齡參考。餐點與互動為編輯示例。外部動態場次採文化部親子活動政府開放資料，僅按地區與日期篩選，非名額或年齡保證。
+
+- https://www.tad.gov.tw/m1.aspx?id=A12-00382&sNo=0001090
+- https://www.library.ntpc.gov.tw/branch/libraryBranch/detail/8aa9646575074db0a99c641a5f029ddb?branchId=c5ce4004327d4cc6b186029af9f34309
+- https://www.nmns.edu.tw/ch/
+- https://www.tad.gov.tw/m1.aspx?id=A12-00403&sNo=0001119
+- https://www.bocach.gov.tw/News_Content.aspx?n=1241&s=55298
+- https://www.ntpc.gov.tw/ch/home.jsp?dataserno=2be4079b2940e19d80da245724354d83&id=31
+- https://atpass.ntpclib.gov.tw/activities/detail?cntId=2bb69bbb654b467480ca686a54cdc3df&svcId=8e109e8bb57a4b44b21e31c34db87dba
+- https://www.library.taichung.gov.tw/active/details?Parser=9%2C3%2C39%2C27%2C%2C%2C26979
+- https://data.gov.tw/dataset/6014
+- https://cloud.culture.tw/frontsite/trans/SearchShowAction.do?category=4&method=doFindTypeJ
+- https://www.cdc.gov/act-early/milestones/index.html
+- https://mammy.hpa.gov.tw/Articles/30/3628
+- https://www.hpa.gov.tw/1142/ebc
+- https://www.nhs.uk/best-start-in-life/
+- https://www.healthychildren.org/English/Pages/default.aspx
+- https://www.hpa.gov.tw/5020/19967/n
+- https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA
+- https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858
+- https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html
+- https://newpopstrategy.ndc.gov.tw/Content_List.aspx?n=037B62BDF209AD6D

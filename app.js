@@ -13,7 +13,8 @@ const heart=on=>icon('heart',22,on)
 const issues=[
  {no:'001',date:'2026.12.30',href:'weekly-2026-12-30.html',title:'兩個孩子，一本書怎麼玩？',summary:'一起讀一頁的方法、三本繪本的價格和人氣、礁溪住宿券怎麼算，以及托嬰交接的兩個問題。'}
 ]
-const pages={home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
+const daily=typeof Daily!=='undefined'?Daily:null
+const pages={...daily?.pages,home:'首頁',hotel:'親子飯店',play:'一起玩',feel:'懂情緒',grow:'成長提醒',saved:'我的收藏',baby:'9 個月寶寶',kid:'5 歲中班',both:'兩寶一起'}
 const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
 const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
 const glyph={'一起玩':'play','懂情緒':'feel','成長提醒':'grow','親子飯店':'house'}
@@ -59,12 +60,12 @@ function openCard(i){
 // 點對話框外的半透明背景即可關閉。
 dialog.onclick=e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}
 function nextGame(i){
- const ids=entries.map((e,j)=>e[0]==='一起玩'&&(page!=='play'||filter==='全部'||e[1]===filter)?j:-1).filter(j=>j>=0)
+ const ids=entries.map((e,j)=>e[0]==='一起玩'&&(!daily||!['home','play'].includes(page)||Family.accepts(e))&&(page!=='play'||filter==='全部'||e[1]===filter)?j:-1).filter(j=>j>=0)
  openCard(ids[(ids.indexOf(i)+1)%ids.length])
 }
 function selectAge(age){filter=age;render()}
 function shuffle(){offset++;render();const t=$('#today');if(t&&t.scrollIntoView)t.scrollIntoView({block:'start',behavior:'smooth'})}
-window.onpageshow=()=>{load();render()}
+window.onpageshow=e=>{if(e.persisted)location.reload()}
 window.onscroll=()=>$('.site-head').classList.toggle('scrolled',window.scrollY>4)
 const hotelChips=h=>h.flags.filter(f=>flagLabel[f]).slice(0,2).map(f=>`<span class="chip ${f==='outside'?'clay':'green'}">${flagLabel[f]}</span>`).join('')||'<span class="chip clay">先問入場條件</span>'
 function home(){
@@ -117,7 +118,7 @@ function home(){
 }
 function inner(){
  const byAge=Object.hasOwn(ageOf,page)
- const ids=entries.map((_,i)=>i).filter(i=>page==='saved'?liked(i):byAge?entries[i][1]===ageOf[page]&&entries[i][0]!=='親子飯店':entries[i][0]===pages[page])
+ const ids=entries.map((_,i)=>i).filter(i=>page==='saved'?liked(i):byAge?entries[i][1]===ageOf[page]&&entries[i][0]!=='親子飯店':entries[i][0]===pages[page]&&(!daily||Family.accepts(entries[i])))
  const key=byAge?0:1
  const choices=['全部',...new Set(ids.map(i=>entries[i][key]))]
  if(!choices.includes(filter))filter='全部'
@@ -125,7 +126,7 @@ function inner(){
  return `<div class="wrap"><div class="page-head"><p class="crumb"><a href="#home">首頁</a> / ${byAge?'依年齡':'分類'}</p><h1>${pages[page]}</h1><p class="hint">${tips[page]}</p></div>`+
  (['hotel','saved'].includes(page)?`<div class="toolbar"><a class="primary" href="hotels.html${page==='saved'?'?need=saved':''}">${icon('house',18)}${page==='saved'?'在研究室看收藏的飯店':'開啟親子飯店研究室'}</a></div>`:'')+
  (page==='saved'||choices.length<3?'':`<div class="filter scroll" role="group" aria-label="篩選">${choices.map(v=>`<button class="${v===filter?'active':''}" aria-pressed="${v===filter}" onclick="selectAge('${v}')">${v}</button>`).join('')}</div>`)+
- (ids.length?`<div class="grid">${shown.map(card).join('')}</div>`:`<div class="empty"><b>還沒有收藏</b><p>點卡片上的愛心，就能把喜歡的內容留在這裡。</p><a class="primary" href="#home">看看今日靈感</a></div>`)+
+ (ids.length?`<div class="grid">${shown.map(card).join('')}</div>`:page!=='saved'?`<p class="empty">還沒有符合設定的內容。可調整上方年齡或查看<a href="#guide">分齡指南</a>。</p>`:`<div class="empty"><b>還沒有收藏</b><p>點卡片上的愛心，就能把喜歡的內容留在這裡。</p><a class="primary" href="#home">看看今日靈感</a></div>`)+
  (page==='grow'?`<p class="medical">${icon('alert',18)}<span>若發展有疑慮或孩子失去原有能力，請及早與兒科醫師討論。</span></p>`:'')+
  (page==='hotel'?`<details class="notice"><summary>訂房前，打電話確認這 5 件事</summary>${['嬰兒床、澡盆是否已保留？','兩個年齡能一起進遊戲區嗎？需要幾位大人？','下雨時哪些室內設施照常開放？','入住前、退房後能使用設施嗎？有清場時段嗎？','中班孩子的早餐、備品和活動要加多少錢？'].map(q=>'<label><input type="checkbox"> '+q+'</label>').join('')}</details>`:'')+'</div>'
 }
@@ -138,7 +139,14 @@ function render(){
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
  $('.saved').classList.toggle('active',page==='saved')
- $('main').innerHTML=page==='home'?home():inner()
+ const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home():home()):inner()
+ $('main').innerHTML=(daily?Family.controls():'')+body
+ if(daily){
+ Family.bind(()=>{filter='全部';render()})
+ daily.bind(page)
+ }
 }
 window.onhashchange=()=>{dialog.close();filter='全部';render();if(!location.hash.startsWith('#today'))scrollTo(0,0)}
 render()
+
+
