@@ -1,5 +1,9 @@
 # 版本紀錄
 
+## 2026-12-30｜搜尋驗證
+
+新增正式站 Google 驗證標記、首頁麵包屑及統一繁中語系。
+
 ## 2026-12-30｜接上正式網域 kidlabtw.com 與搜尋設定（分支 seo/kidlabtw-domain）
 
 - 四個頁面加 canonical、og:url、og:image（新的 og-cover.jpg，1200×630，約 140 KB）、twitter:card、meta robots（max-image-preview:large）與 RSS 連結，正式網址一律用 https://kidlabtw.com/。

@@ -7,6 +7,8 @@
 - IndexNow 金鑰檔是根目錄的 166a1b896da9e0739d87d55574f37526.txt，只給 kidlabtw.com 用，勿刪、勿換到其他網站。
 - 這個網站和 wakebriefing.com 是兩個不同的網站，Search Console、Bing、IndexNow 設定各自獨立。
 
+- GitHub 帳號驗證、DNS 檢查及強制 HTTPS 已完成。首頁的 Google 驗證標記須保留。
+
 ## 已完成
 
 - 免費首頁 28 則卡片（12 則育兒內容、16 間飯店），六個 hash 頁面。第一筆是首頁固定遊戲，收藏以標題為鍵。改標題前先處理舊收藏。

@@ -46,3 +46,8 @@
 | 宜蘭 礁溪 | 長榮鳳凰酒店 [複合娛樂室](https://jiaosi.evergreen-hotels.com/facilities/3F/recreation-room) | 08:00–22:00，12:00–13:00 保養。須至現場預約。  |
 | 新竹 竹北 | 新竹豐邑喜來登大飯店 [喜波波樂園](https://www.sheraton-hsinchu.com/zh-tw/websev?cat=page&id=34) | 先查兩區當日分場與材料預約時間。  |
 | 新竹 關西 | 關西六福莊 [獅子王遊戲間](https://www.leofooresort.com.tw/zh-TW/facilities/indoor-facilities) | 官網說遊戲間離六福莊約五分鐘路程，別預設能全程避雨。  |
+
+
+## 網站設定 2026-12-30
+
+[GitHub Pages 自訂網域](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) 和本站 Search Console 驗證畫面。
