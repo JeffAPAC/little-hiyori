@@ -1,0 +1,25 @@
+.family,.daily{--leaf:#205945;--sand:#f5edda;color:#203f35}
+.family{margin-block:20px 0;padding:16px 22px;background:#eef3e9;border-radius:22px}
+.family-fields,.shortcuts,.daily .flow{display:flex;flex-wrap:wrap;align-items:end;gap:10px}
+.family label,.daily label{display:grid;gap:5px;font-size:14px;font-weight:650;flex:1;min-width:0}
+.family select,.daily select,.daily input:not([type=checkbox]),.family button,.daily button:not(.open,.fav){width:100%;min-width:0;min-height:44px;padding:8px 10px;border:1px solid #b7cdbd;border-radius:12px;background:white;color:var(--leaf);font:inherit;font-size:16px}
+.family button,.daily button:not(.open,.fav){width:auto;cursor:pointer}
+.family small,.daily small{display:block;margin:9px 0;color:#456254;line-height:1.6}
+.shortcuts{gap:6px}
+.shortcuts a,.daily .pill{padding:9px 13px;background:white;color:var(--leaf);font-size:15px;border-radius:30px;font-weight:700;text-decoration:none}
+.shortcuts a[aria-current],.shortcuts a:hover,.family button:hover,.daily button:not(.open,.fav):hover{color:white;background:var(--leaf)}
+.daily{padding-block:28px 85px;line-height:1.7}
+.daily h1{font-size:clamp(28px,4vw,46px);margin:0 0 16px}
+.daily h2{font-size:24px;margin:26px 0 14px}
+.daily h3{font-size:20px;margin:4px 0 10px}
+.daily p{margin:8px 0 14px}
+.daily .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.daily .tile,.daily .band{padding:22px;background:white;border:1px solid #e0e4d9;border-radius:22px;min-width:0;overflow-wrap:anywhere}
+.daily .band{background:var(--sand);margin:12px 0}
+.daily a:not(.outline){color:var(--leaf);text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.daily .tile>a{display:inline-block;padding:5px 0;margin-right:14px}
+.daily .tick{display:flex;align-items:center;gap:10px;padding-block:10px;font-size:16px}
+.daily input[type=checkbox]{width:20px;height:20px;accent-color:var(--leaf)}
+.daily output{display:block;color:var(--leaf);font-weight:bold;margin-top:12px}
+.daily .flow label{min-width:115px}
+@media(max-width:650px){.family{padding:14px}.family-fields{display:grid;grid-template-columns:1fr 1fr}.shortcuts{display:grid;grid-template-columns:1fr 1fr;text-align:center}.shortcuts a{padding:10px 3px}.daily .tile{padding:17px}}

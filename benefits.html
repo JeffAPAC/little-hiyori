@@ -17,7 +17,7 @@ h1,h2,h3{line-height:1.35;margin:.45em 0}h1{font-size:clamp(32px,5vw,54px);lette
 <nav><a href="./">☀ 小日和｜親子研究室</a><small>查核 2026.12.30</small></nav>
 <header><small>台灣家庭指南　／　115 → 116 年</small><h1>育兒補助與政策地圖</h1>
 <p>選戶籍地和孩子年齡，查看當地福利與全台適用的政策。</p>
-<div id="filters" class="grid chooser"><label>戶籍縣市<select id="city"><option value="-1">全台縣市</option><option value="0">臺北市</option><option value="1">新北市</option><option value="2">基隆市</option><option value="3">桃園市</option><option value="4">新竹市</option><option value="5">新竹縣</option><option value="6">宜蘭縣</option><option value="7">苗栗縣</option><option value="8">臺中市</option><option value="9">彰化縣</option><option value="10">南投縣</option><option value="11">雲林縣</option><option value="12">嘉義市</option><option value="13">嘉義縣</option><option value="14">臺南市</option><option value="15">高雄市</option><option value="16">屏東縣</option><option value="17">花蓮縣</option><option value="18">臺東縣</option><option value="19">澎湖縣</option><option value="20">金門縣</option><option value="21">連江縣</option></select></label>
+<p id="familyNote"></p><div id="filters" class="grid chooser"><label>戶籍縣市<select id="city"><option value="-1">全台縣市</option><option value="0">臺北市</option><option value="1">新北市</option><option value="2">基隆市</option><option value="3">桃園市</option><option value="4">新竹市</option><option value="5">新竹縣</option><option value="6">宜蘭縣</option><option value="7">苗栗縣</option><option value="8">臺中市</option><option value="9">彰化縣</option><option value="10">南投縣</option><option value="11">雲林縣</option><option value="12">嘉義市</option><option value="13">嘉義縣</option><option value="14">臺南市</option><option value="15">高雄市</option><option value="16">屏東縣</option><option value="17">花蓮縣</option><option value="18">臺東縣</option><option value="19">澎湖縣</option><option value="20">金門縣</option><option value="21">連江縣</option></select></label>
 <label>孩子年齡<select id="age"><option value="0">不限年齡</option><option value="1">剛出生</option><option value="2">滿月至未滿 1 歲</option><option value="3">1 歲</option><option value="4">2 歲</option><option value="5">3 至 4 歲</option><option value="6">5 歲</option><option value="7">6 歲・尚未入小學</option><option value="8">6 歲・已入小學</option><option value="9">7 至 8 歲</option><option value="10">9 至 11 歲</option><option value="11">12 至未滿 18 歲</option></select></label><div><span id="summary" aria-live="polite"></span><button id="reset">清除篩選</button></div></div>
 <p id="gap" hidden>這個年齡尚未收錄該縣市的其他專案。以下保留全台政策，地方資格請再向公所確認。</p>
 <a href="#monthly" id="jump">補助試算</a> <a href="#local" id="area">地方福利</a> <a href="#next">2027 政策</a></header>
@@ -81,7 +81,7 @@ h1,h2,h3{line-height:1.35;margin:.45em 0}h1{font-size:clamp(32px,5vw,54px);lette
 <article data-city="4" data-max="0" data-birth><small>新竹市・已修正作業要點</small><h3>元旦起出生，每名 6 萬</h3><p>2027/1/1 前出生仍用舊規定。符合一般出生登記條件者，出生後 6 個月內向區戶政事務所提出。</p><a href="https://law.hccg.gov.tw/LawContent.aspx?id=GL000025&amp;media=print">市府法規 ↗</a></article>
 <article data-max="11"><small>家庭支持方案・個別受理條件待核</small><h3>減工時、租屋與居家安全</h3><p>行政院列出企業同意每日減工時一小時照給薪資<span id="rent">、新生兒家庭租金補貼加碼</span>與居家安全修繕。分別向人資和所在地住宅主管機關查詢適用對象及開辦日期。</p><a href="https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/be12aa24-b1b9-40dc-8432-1f549a23bf02">行政院方案 ↗</a></article>
 </div></section></main><footer>資料截至 2026/12/30。試算供規劃使用，資格及核發金額由主管機關審定。　<a href="./">回小日和</a></footer>
-<script>
+<script src="family.js?v=1"></script><script>
 const form=document.querySelector('form'),[care,order,statusGroup]=form.querySelectorAll('select'),fee=form.querySelector('input')
 function calc(){
  const c=care.selectedIndex,n=order.selectedIndex,s=statusGroup.selectedIndex,t=c===1||c===2,k=c>=5
@@ -153,7 +153,7 @@ function restore(){
  const legacy=location.hash.match(/^#city(\d+)$/)
  if(legacy)params.set('city',legacy[1])
  for(const field of [city,age]){
-  const value=params.get(field.id)
+  const value=params.get(field.id)??String(field===city?Family.city:Family.policy[Family.a])
   field.selectedIndex=Math.max(0,[...field.options].findIndex(o=>o.value===value))
  }
  render()
@@ -165,5 +165,16 @@ form.oninput=calc
 form.onsubmit=e=>e.preventDefault()
 byId('reset').onclick=()=>{city.selectedIndex=age.selectedIndex=0;form.reset();care.selectedIndex=0;filter()}
 window.addEventListener('hashchange',()=>{if(/^#city\d+$/.test(location.hash))restore()})
+if(Family.active){
+ const note=byId('familyNote')
+ note.textContent='請確認戶籍縣市。此處更改不影響首頁設定。'
+ Family.selected.forEach(i=>{
+ const btn=document.createElement('button')
+ btn.textContent='查 '+Family.ages[i]
+ btn.type='button'
+ btn.onclick=()=>{age.value=String(Family.policy[i]);filter()}
+ note.append(' ',btn)
+ })
+}
 restore()
 </script></body></html>

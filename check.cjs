@@ -89,3 +89,5 @@ const meals=research.rates.filter(x=>x.id==='rsl')
 for(const key of ['a','b'])assert.equal(meals[1][key]-meals[0][key],4080)
 console.log('OK',Object.keys(generated.details).length,'pages',research.rates.length,'rates',new Set(research.posts.map(x=>x.url)).size,'parent sources')
 for(const h of hc.list.filter(h=>h.proof))assert(research.rates.some(x=>x.id===h.id),h.name)
+
+require('./check-family.cjs')
