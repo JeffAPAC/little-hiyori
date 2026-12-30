@@ -81,6 +81,15 @@ function shuffle(){offset++;render();const t=$('#today');if(t&&t.scrollIntoView)
 window.onpageshow=e=>{if(e.persisted)location.reload()}
 window.onscroll=()=>$('.site-head').classList.toggle('scrolled',window.scrollY>4)
 const hotelChips=h=>h.flags.filter(f=>flagLabel[f]).slice(0,2).map(f=>`<span class="chip ${f==='outside'?'clay':'green'}">${flagLabel[f]}</span>`).join('')||'<span class="chip clay">先問入場條件</span>'
+function reports(){
+ const issue=issues[0]
+ return ` <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">日報・週報・月報</p><h2 id="weekly-title">育兒報導</h2></div><a class="ghost" href="weekly.html">全部報導${icon('arrow',16)}</a></div>
+ <div style="display:grid;gap:16px">
+ <a class="issue-card" href="daily-2026-12-30.html"><span class="issue-no"><b>日報</b></span><span><time>2026.12.30</time><h3>新北補發兒童補助，存摺上怎麼看？</h3><p>查對補發金額、看懂輪狀病毒疫苗的月齡上限，再看高雄公托換手與桃園親子活動。</p></span><span class="btn outline">${icon('book',18)}閱讀日報</span></a>
+ <a class="issue-card" href="${issue.href}"><span class="issue-no"><b>週報</b></span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀週報</span></a>
+ <a class="issue-card" href="monthly-2026-11.html"><span class="issue-no"><b>月報</b></span><span><time>2026.11</time><h3>托嬰還是找保母？先算進接送和請假的時間</h3><p>11 月育兒回顧，從送托、奶瓶清洗機到兩寶出遊，整理幼兒疫苗與小一入學時程。</p></span><span class="btn outline">${icon('book',18)}閱讀月報</span></a>
+ </div></section>`
+}
 function home(){
  const ids=entries.map((_,i)=>i)
  const of=g=>ids.filter(i=>entries[i][0]===g)
@@ -94,7 +103,6 @@ function home(){
  const stageTile=s=>`<a class="age ${s.idx<=13?'a1':'a2'}" href="#${s.code}"><span class="age-ico">${icon(s.idx<=13?'baby':'child',26)}</span><span><b>${s.title}</b><span>${s.summary} · ${ageCount(s.age)} 則</span></span>${icon('arrow')}</a>`
  const ageCount=a=>ids.filter(i=>entries[i][1]===a&&entries[i][0]!=='親子飯店').length
  const mine=saved.map(n=>entries.findIndex(e=>e[2]===n)).filter(i=>i>=0)
- const issue=issues[0]
  return `<section class="hero wrap" aria-labelledby="hero-title"><div><p class="eyebrow">台灣家長的育兒研究室</p><h1 id="hero-title">陪孩子長大，<br>讓日常<em>輕鬆一點</em></h1><p class="lead">寶寶和中班孩子怎麼一起玩、情緒卡住時可以說什麼、成長該留意什麼，還有查過官方資料的親子飯店。免費閱讀，不用註冊。</p>
  <div class="actions"><a class="primary" href="hotels.html">${icon('house',18)}找親子飯店</a><a class="outline" href="#today">今天玩什麼</a></div>
  <ul class="trust">${list.length?`<li>${icon('check',18)}${list.length} 間飯店附官方來源</li><li>${icon('clock',18)}最近查核 ${latest}</li>`:''}<li>${icon('heart',18)}收藏只存在你的裝置</li></ul></div>
@@ -119,12 +127,7 @@ function home(){
  <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
  <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}
 
- <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">日報・週報・月報</p><h2 id="weekly-title">育兒報導</h2></div><a class="ghost" href="weekly.html">全部報導${icon('arrow',16)}</a></div>
- <div style="display:grid;gap:16px">
- <a class="issue-card" href="daily-2026-12-30.html"><span class="issue-no"><b>日報</b></span><span><time>2026.12.30</time><h3>新北補發兒童補助，存摺上怎麼看？</h3><p>查對補發金額、看懂輪狀病毒疫苗的月齡上限，再看高雄公托換手與桃園親子活動。</p></span><span class="btn outline">${icon('book',18)}閱讀日報</span></a>
- <a class="issue-card" href="${issue.href}"><span class="issue-no"><b>週報</b></span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀週報</span></a>
- <a class="issue-card" href="monthly-2026-11.html"><span class="issue-no"><b>月報</b></span><span><time>2026.11</time><h3>托嬰還是找保母？先算進接送和請假的時間</h3><p>11 月育兒回顧，從送托、奶瓶清洗機到兩寶出遊，整理幼兒疫苗與小一入學時程。</p></span><span class="btn outline">${icon('book',18)}閱讀月報</span></a>
- </div></section>
+ ${reports()}
 
  <section class="section wrap" aria-labelledby="feel-title"><div class="sec-head"><div><p class="eyebrow">孩子情緒與行為</p><h2 id="feel-title">卡住的時候，可以這樣說</h2></div><a class="ghost" href="#feel">全部情境${icon('arrow',16)}</a></div>
  <div class="rows">${of('懂情緒').slice(0,4).map(rowitem).join('')}</div></section>
@@ -158,7 +161,7 @@ function render(){
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  $('#savedCount').textContent=n?String(n):''
  $('.saved').classList.toggle('active',page==='saved')
- const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home():home()):inner()
+ const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
  $('main').innerHTML=(daily?Family.controls():'')+body
  if(daily){
  const schoolsLink=document.createElement('a')
