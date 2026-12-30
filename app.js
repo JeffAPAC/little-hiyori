@@ -103,7 +103,6 @@ function home(){
  <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
  <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}
 
- <section class="section wrap"><p class="eyebrow">家庭福利指南</p><h2>育兒補助與政策地圖</h2><p>查 22 縣市生育福利、試算 2026 每月補助，掌握 2027 育兒假與成長津貼進度。</p><a class="primary" href="benefits.html">查補助與新制 →</a></section>
  <section class="section wrap" aria-labelledby="weekly-title"><div class="sec-head"><div><p class="eyebrow">本週育兒精選</p><h2 id="weekly-title">小日和週報</h2></div><a class="ghost" href="weekly.html">歷期週報${icon('arrow',16)}</a></div>
  <a class="issue-card" href="${issue.href}"><span class="issue-no"><small>NO.</small>${issue.no}</span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀本期</span></a></section>
 

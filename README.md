@@ -37,3 +37,7 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 ## 住宿專題
 
 [平假日價格與 CP 試算](https://kidlabtw.com/hotel-prices.html) · [家長經驗](https://kidlabtw.com/hotel-parents.html)。50 份單館頁以 hotel-{id}.html 分享，保留舊查詢入口。房價與社群資料在 hotel-research.json，修改後重新產生靜態頁。
+
+## 2026-12-30 地方育兒福利
+
+從首頁「育兒政策」查詢各地福利。選縣市、年齡可縮小結果，16 縣市增修 54 張福利卡及托育窗口，逐項來源見 SOURCES.md。
