@@ -13,3 +13,7 @@
 - 每月複查電話、地址、公告、預約規則。只在查核整批資料後更新 checked。不可從公共托育中心名稱推定有親子館。
 - 每週重開 goods 各 url，核對品號、包裝、是否售完。執行 `node record-price.cjs 品號 YYYY-MM-DD 整數元 available`，售完改用 sold。只可新增較新查核日。相同價格也要記。新通路或容量要用新 ID，價格非自動擷取。
 - `node generate-discovery.cjs` 產生三頁，`node check.cjs` 核對，改 JS/CSS 時在生成器及引用頁一併更新版本。手動測試手機、卡片連結、空狀態、跨週日及地圖。發布後查 GitHub Actions。
+
+## 2026-12-30｜雙北親子餐廳嚴選
+
+每季重查 restaurants.html 各館來源、電話、遊戲區與計費。維持分享 ID，確認網站地圖、首頁版本、行動版錨點及電話。

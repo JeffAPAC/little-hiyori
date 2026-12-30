@@ -499,3 +499,11 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-30｜學區結果優先
 
 預測仍採原 22 筆來源及原基準，無新增變因或更動歷史值。保留人口表及 CSV，移除互動試算。
+
+## 2026-12-30｜雙北親子餐廳嚴選
+
+- 享義食　[親子食記](https://helloiammiao.com/%E3%80%90%E6%96%B0%E5%8C%97%E8%A6%AA%E5%AD%90%E9%A4%90%E5%BB%B3%E3%80%91%E4%BA%AB%E7%BE%A9%E9%A3%9F%EF%BD%9C%E8%80%81%E5%AE%85%E6%94%B9%E5%BB%BA%E9%81%8A%E6%88%B2%E5%8D%80%EF%BD%9C%E4%B8%AD%E5%92%8C/)、[餐點參考](https://blog.pinecone.tw/kids-restaurant/8701/)、[場地資訊](https://minitrip.tw/p/xiang-yi-shi/)
+- Pino Pizza　[餐點與低消](https://shotfunlady.com/pino-pizza/)、[親子動線](https://tinyhumanonboard.com/pizzapino/)、[分食參考](https://nash.tw/pino-pizza/)
+- 媽妳講 Money Jump　[設施與低消](https://moneyjump.com.tw/facilities)、[入場規則](https://moneyjump.com.tw/smoothie)、[店家問答](https://moneyjump.com.tw/faq)、[菜單](https://moneyjump.com.tw/menu)
+
+享義食的低消為 2026 年 6 月食記，Pino Pizza 兒童低消未核。媽妳講依官網平假日規則，假日試算為 (500 × 2 + 200) × 1.1。三間均未親訪。

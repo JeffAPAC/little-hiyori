@@ -216,3 +216,16 @@ assert.equal(new Set(guides.map(e=>slugs[e[2]])).size,guides.length)
 const sh=vm.runInNewContext(read('share.js')+'\nPublicShare',{document:{addEventListener(){}}})
 assert(decodeURIComponent(sh.buttons('index.html','card-101','測試')).includes('https://kidlabtw.com/index.html#card-101'))
 console.log('OK shared content, weekend cutoffs, places, price snapshots and public pages')
+
+{
+ const html=read('restaurants.html')
+ for(const f of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(f).includes('restaurants.html'))
+ const items=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0]).itemListElement
+ assert.equal(items.length,3)
+ for(const {item} of items){
+  const id=new URL(item.url).hash.slice(1)
+  assert(html.includes('id="'+id+'"')&&html.includes('href="#'+id+'"'))
+  assert(html.includes('<h2>'+item.name+'</h2>')&&html.includes('tel:'+item.telephone.replaceAll('-','')))
+ }
+ console.log('OK restaurant guide, contact links and navigation')
+}

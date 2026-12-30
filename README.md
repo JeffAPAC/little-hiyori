@@ -49,3 +49,7 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 ## 2026-12-30｜週末、地圖、查價與網站成效
 
 [雙北活動](weekend.html) · [親子館地圖](family-map.html) · [用品價格](baby-prices.html)。編輯 discovery.json 後跑 `node generate-discovery.cjs`、`node check.cjs`。分享功能使用 share.js。Cloudflare Web Analytics 只在 Pages 發佈目錄加入，操作見 [成效與維護](OPERATIONS.md)。
+
+## 2026-12-30｜雙北親子餐廳嚴選
+
+[雙北親子餐廳嚴選](restaurants.html) 收錄三間餐廳，依用餐需求選店。

@@ -114,3 +114,7 @@ app.js 的 reports() 同時用於分齡首頁與一般首頁，出刊時兩種�
 ## 2026-12-30｜學區結果優先
 
 行政區下方直接顯示 19 校預測。移除個別試算與生日輸入。舊 #model、#tools 回到結果，#method 才展開說明。切換地區時出生表保留主要入學年。
+
+## 2026-12-30｜雙北親子餐廳嚴選
+
+首頁工具使用 app.js 及頁尾 index.html。restaurants.html 使用 find.css 和 share.js。保留 #pasta、#pino、#moneyjump 固定網址，更新時同步維護畫面、ItemList 及來源。

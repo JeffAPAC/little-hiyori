@@ -214,7 +214,7 @@ function render(){
  schoolsLink.href='schools.html'
  schoolsLink.textContent='學區與入學預測'
  $('.shortcuts').append(schoolsLink)
- const tools=[['weekend.html','雙北找活動'],['family-map.html','免費親子地圖'],['baby-prices.html','尿布濕巾查價']]
+ const tools=[['weekend.html','雙北找活動'],['restaurants.html','親子餐廳嚴選'],['family-map.html','免費親子地圖'],['baby-prices.html','尿布濕巾查價']]
  for(const [url,label] of tools){
   const a=document.createElement('a')
   a.href=url
