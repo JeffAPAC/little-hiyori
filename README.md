@@ -2,7 +2,7 @@
 
 免費的繁體中文親子指南。為學齡前兒童、嬰兒與多孩家庭設計，提供親子旅宿、共玩活動、情緒情境與發展觀察。
 
-[網站首頁](https://jeffapac.github.io/little-hiyori/) · [週報目錄](https://jeffapac.github.io/little-hiyori/weekly.html) · [最新進度](HANDOFF.md)
+[網站首頁](https://kidlabtw.com/) · [週報目錄](https://kidlabtw.com/weekly.html) · [最新進度](HANDOFF.md)
 
 ## 給接手的人與 AI
 
@@ -10,7 +10,7 @@
 
 網頁與 Markdown 都在根目錄。首頁由 index.html、app.js、content.js、style.css 與 art.js（圖示和插畫）組成，視覺規則見 [DESIGN.md](DESIGN.md)。週報是獨立 HTML，可分享單期網址。weekly.html 保留歷期入口。每期從前一期複製版型，替換所有標題、日期、來源與內文，首頁入口在 app.js。維護文件不會自動變成文章。
 
-## [全台親子飯店研究室](https://jeffapac.github.io/little-hiyori/hotels.html)
+## [全台親子飯店研究室](https://kidlabtw.com/hotels.html)
 
 首批 16 間，宜蘭 5、台北 3、新北 3、桃園 2、新竹縣市 3。查核方式、欄位與擴區流程見 [HOTELS.md](HOTELS.md)。可用 ?hotel=royal 分享單館，?need=baby 篩選嬰幼兒區。新增飯店只編輯 hotels-data.js，既有 content.js 的三筆飯店僅供舊版降級顯示。啟動後 app.js 按名稱整合成 28 則內容。請在根目錄執行 node check.cjs。
 
