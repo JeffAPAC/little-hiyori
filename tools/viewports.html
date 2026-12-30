@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>螢幕寬度預覽｜小日和</title>
+<style>body{margin:0;background:#e9e4d8;font:14px/1.5 system-ui,sans-serif}iframe{display:block;margin:0 auto;border:0;background:#fff}p{margin:0;padding:6px 10px;text-align:center;color:#46574e}</style></head>
+<body><p id="label"></p><iframe id="f" title="預覽"></iframe>
+<script>
+// 設計檢查用：?src=../index.html&w=375&h=812，以固定寬度預覽頁面。只接受站內相對路徑。
+const q=new URLSearchParams(location.search), f=document.getElementById('f')
+const src=q.get('src')||'../index.html', w=Math.min(1920,Math.max(320,+q.get('w')||375)), h=Math.min(4000,Math.max(400,+q.get('h')||812))
+const safe=/^\.\.\/[a-z0-9._-]+\.html([?#][\w=&%-]*)?$/i.test(src)
+f.width=w;f.height=h;if(safe)f.src=src
+document.getElementById('label').textContent=safe?w+' × '+h+'　'+src:'只接受站內頁面'
+</script></body></html>
