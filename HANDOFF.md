@@ -48,3 +48,8 @@
 ## 可直接交給下一位 AI
 
 > 請讀 https://github.com/JeffAPAC/little-hiyori 的 AGENTS.md、HANDOFF.md、EDITORIAL.md 和最新一期，核對 main 與正式網站。按 TEMPLATE.md 準備下一期繁中草稿，附來源、日期、待確認問題、今晚可做的一件事。先回報新發現與差異，未授權不直接發佈。
+
+
+## 2026-12-30｜家庭福利
+
+[2026 育兒補助與 2027 政策地圖](https://kidlabtw.com/benefits.html)。下次先複核嘉義縣、各地跨年新額度及衛福部成長津貼申領公告。每月與法規異動時重查出生適用日、受理條件、預算與撥款；更新 benefits.html、來源日期和 sitemap。測試各縣市、實付上限、第二及第三名、園費減免。
