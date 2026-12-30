@@ -91,3 +91,17 @@ console.log('OK',Object.keys(generated.details).length,'pages',research.rates.le
 for(const h of hc.list.filter(h=>h.proof))assert(research.rates.some(x=>x.id===h.id),h.name)
 
 require('./check-family.cjs')
+
+const policyPage=read('benefits.html')
+const welfareCards=policyPage.match(/<article[^>]*class="benefit"[^>]*>[\s\S]*?<\/article>/g)||[]
+assert(welfareCards.length>=54)
+for(const card of welfareCards){
+ for(const tag of ['<h3>','<dt>資格</dt><dd>','<dt>期限</dt><dd>','href="https://'])assert(card.includes(tag),card)
+}
+for(const id of [2,5,6,7,9,10,11,12,13,14,16,17,18,19,20,21]){
+ assert(policyPage.includes('data-place="'+id+'"'))
+ assert(welfareCards.some(card=>card.includes('id="city'+id+'"')))
+ assert(welfareCards.some(card=>card.includes('data-city="'+id+'"')))
+}
+assert(!read('app.js').includes('家庭福利指南'))
+console.log('OK',welfareCards.length,'local welfare cards')

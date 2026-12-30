@@ -264,3 +264,125 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [美國兒科學會 上學焦慮及就醫](https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx)
 
 10、11 個月為兩個觀察時點之間的編輯選題。遊戲、對話和家庭作息範例為本站撰寫。
+
+## 2026-12-30 地方育兒福利
+
+下列 54 項含增修的生育給付、臨托自付額和服務。地方頁無法讀取時，採政府彙整頁或註明補充依據。嘉義縣市期限另參考非官方整理，仍待戶政確認。未核實每月加碼不代表當地沒有福利。中央托育入口與送件時間 [來源 1](<https://www.gov.tw/News_Content_26_877023>) [來源 2](<https://www.gov.tw/News_Content_2_745216>)。臺東私托費率差異 [來源 1](<https://ttbaby.taitung.gov.tw/articles/28/>) [來源 2](<https://ttbaby.taitung.gov.tw/faq/>)。
+
+### 基隆市
+
+- 托育窗口 [來源 1](<https://www.klcg.gov.tw/tw/klcg1/3168-316342.html>) [來源 2](<https://www.klcg.gov.tw/tw/children/4299-289037.html>)
+- 生育獎勵金｜每胎 3 萬元。父或母一方出生前連續設籍滿 10 個月，可合併基北北桃，申請時仍設籍基隆。出生後 60 日內在基隆辦登記並向戶政所申請。 [來源 1](<https://www.klcg.gov.tw/tw/civil/2210-300799.html>)
+- 神隊友召喚卡｜免費定點臨托 4 小時。2026 年起出生，在基隆戶政所辦出生登記的家庭。孩子滿 6 個月至學齡前可使用，每張 1 小時。辦出生登記時隨寶貝袋領取，免另申請。使用前預約，另看券面效期。 [來源 1](<https://www.klcg.gov.tw/tw/klcg1/3168-311699.html>)
+- 婦嬰營養補助｜產婦及嬰兒各 5,000 元。低收入戶，產婦每年限一次。產後 2 個月內向戶籍地區公所申請。 [來源 1](<https://www.klcg.gov.tw/tw/social/2810-113164.html>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 新竹縣
+
+- 托育窗口 [來源 1](<https://www.gov.tw/News_Content_2_833241>) [來源 2](<https://ws.hsinchu.gov.tw/Download.ashx?n=5pyq5ru%2F5LqM5q2y5YWS56ul5omY6IKy5rqW5YWs5YWx5YyW5omY6IKy6LK755So6KOc5Yqp55Sz6KuL6aCI55%2BlMTEyMTIucGRm&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzEwMDg3LzIzNjQwNS81OWI1ZGZjNS02N2ExLTQ3N2ItODA4YS1kODlkYzQ0ZTBjYzMucGRm#page=2>)
+- 新生兒營養補助｜1 萬、2 萬、5 萬元。父母一方出生前連續設籍並居住滿一年，寶寶在縣內登記。雙胞胎 3 萬，三胞胎以上 10 萬，擇高。出生或初設戶籍登記後一個月內向原戶政所申請。 [來源 1](<https://ws.hsinchu.gov.tw/Download.ashx?n=5paw56u557ij5pS%2F5bqc5paw55Sf5YWS54ef6aSK6KOc5Yqp5a%2Bm5pa96KaB6bueMTE1MDIyNi5wZGY%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjUvMzcxMy8yY2M1NmE5MC0wOWZlLTQ3ZTYtYTY1ZC03YTM2OWQyNzlmNTQucGRm#page=1>)
+- 定點臨托｜自付｜平日 200、假日 250 元／時。滿 6 個月至入小學前，在核准據點使用，原則至少 2 小時。使用前至少 5 個工作天申請登記，通過後最遲前 3 個工作天向居托中心媒合。 [來源 1](<https://ws.hsinchu.gov.tw/Download.ashx?n=5paw56u557ijMTE15bm05YWS56ul6Ieo5pmC5omY6IKy54Wn6aGn5pyN5YuZ5a%2Bm5pa96KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzEwMDg3LzM3NjcvZDA3YTBmNmMtZTE0OS00MmI3LWE2YzQtYjJlYTQzNDdhNTI1LnBkZg%3D%3D#page=4>) [來源 2](<https://www.gov.tw/News_Content_67_872943>)
+
+### 宜蘭縣
+
+- 托育窗口 [來源 1](<https://sntroot.e-land.gov.tw/cp.aspx?n=10384>) [來源 2](<https://sntroot.e-land.gov.tw/News_Content.aspx?n=10117&s=135383>)
+- 生育津貼與產檢交通費｜每名 2 萬元，交通另計。產婦或配偶出生前連續設籍滿一年，孩子在宜蘭登記。2026 年交通費每胎次 3,000 元。出生起 6 個月內申請，向戶政所確認併辦。 [來源 1](<https://sntroot.e-land.gov.tw/News_Content.aspx?n=11276&s=133324>) [來源 2](<https://www.e-land.gov.tw/News_Content.aspx?Create=1&n=2720&s=386609>)
+- 安心生育到宅服務｜免費 90 小時。設籍且居住宜蘭的弱勢家庭，依縣府審查。政府指引建議孕期提出，未列統一截止日。從官方專區選宜蘭線上申請。 [來源 1](<https://parenting.e-land.gov.tw/parent-child-center/young-age-care>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+- 婦嬰營養補助｜產婦或嬰兒 1 萬元。低收入戶，多胞胎依人數計。產後 3 個月內向戶籍地公所申請。 [來源 1](<https://sntroot.e-land.gov.tw/News_Content.aspx?n=11278&s=133571>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 苗栗縣
+
+- 托育窗口 [來源 1](<https://eservice.miaoli.gov.tw/eservice/apply_mode_directions2?itemId=14>)
+- 生育津貼｜每名 2 萬元。2025 年起出生，父母一方設籍苗栗滿 6 個月，孩子在縣內完成出生或初設戶籍登記。出生起 6 個月內向辦理登記的戶政所送件。 [來源 1](<https://www.miaoli.gov.tw/News_Content.aspx?n=5615&s=820519>)
+- 居家臨托｜自付｜一般 300、身障 500 元／時。縣內 0 至 12 歲兒童，由家長或監護人預約到宅或在宅保母，原則至少 2 小時。3 日前聯絡轄區居托中心媒合，當天攜帶身分證及戶口名簿影本簽約。 [來源 1](<https://webws.miaoli.gov.tw/Download.ashx?n=6IuX5qCX57ij5YWS56ul6Ieo5pmC5omY6IKy5pyN5YuZ5a%2Bm5pa96KiI55WrKDExNTAx5L%2Bu5q2jKS5wZGY%3D&u=LzAwMS9VcGxvYWQvNDEwL3JlbGZpbGUvMTUzNTAvOTgxMjY0L2RkNjk4NzY4LTAwNjktNGY4Yi1hOTFmLWNmMmJhNDk5NDlkZC5wZGY%3D#page=3>)
+- 公立及非營利幼兒園試辦臨托｜自付｜每小時 50 元。學齡 2 歲至入小學前，當日須符合健康條件。每週最多 2 個時段，每段原則 3 小時。提前 3 個工作日預約，當日有餘額才可現場報名。 [來源 1](<https://childcarebooking.k12ea.gov.tw/>) [來源 2](<https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=934419>)
+- 婦嬰營養補助｜每人 2,500 或 5,000 元。低收入戶產婦及嬰兒各 5,000 元，中低收入戶各 2,500 元。產後 6 個月內向戶籍地公所申請。 [來源 1](<https://webws.miaoli.gov.tw/Download.ashx?n=6IuX5qCX57ij6L6m55CG5L2O5pS25YWl5oi26IiH5Lit5L2O5pS25YWl5oi255Si5amm5Y%2BK5ayw5YWS54ef6aSK6KOc5Yqp5a%2Bm5pa96KiI55WrKDExMeS%2FrikucGRm&u=LzAwMS9VcGxvYWQvNDEwL3JlbGZpbGUvOTQ2OC8xNDcxNTYvMTZlNzZmOWItY2UwMS00YzRkLWEyMWEtZmVhZTVjZDU4MjdiLnBkZg%3D%3D>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 彰化縣
+
+- 托育窗口 [來源 1](<https://social.chcg.gov.tw/07other/other01_con.aspx?cate_id=3302&data_id=24680&topsn=1755>) [來源 2](<https://www.chcg.gov.tw/DTO/social/06service/service01_con.aspx?data_id=25527&topsn=2434>)
+- 生育補助｜3 萬、5 萬、8 萬元。2026 年起出生且在彰化辦出生或初設戶籍登記。父母一方從出生前一年至申請時連續設籍。國內出生 3 個月內、國外出生 6 個月內向縣內戶政所申請。 [來源 1](<https://www.chcg.gov.tw/DTO/social/getFile.aspx?did=11371&file=2&file_id=344648&type=2#page=1>) [來源 2](<https://ctrl.chcg.gov.tw/files/58_20261008113918601_%E8%82%B2%E6%9C%89%E6%96%B0%E7%94%9F%E5%85%92%E5%8F%8A%E5%B9%BC%E5%85%92%E7%9B%B8%E9%97%9C%E8%A3%9C%E5%8A%A91151006.pdf#page=1>)
+- 2026 童萌卡｜限期｜1 萬點，1 點抵 1 元。2023 至 2025 年出生，孩子及父母一方或監護人申請時各連續設籍滿一年。每名一次，舊卡先查自動續發。2026/12/31 截止，臨櫃至 17 時、線上至當日結束。線上核准後到戶政所領卡。10 至 12 月新申請者，點數自次月起有效 3 個月。 [來源 1](<https://edesk.chcg.gov.tw/eservice/apply_mode_directions2?itemId=178>) [來源 2](<https://www.chcg.gov.tw/DTO/civil/07other/other01_con.aspx?cate_id=7621&data_id=27036&topsn=7620>)
+- 弱勢家庭臨托｜每小時 100 或 120 元。未滿 2 歲送合格保母或托嬰中心。低收、中低收、孕產陷困未成年人或經評估家庭，因職訓、求職或變故需臨托者 100 元。臨時或特殊情形送托發展遲緩或身障幼兒 120 元，年上限 240 小時。臨托發生起 15 日內向戶籍地公所送件，附家庭證明與契約。 [來源 1](<https://social.chcg.gov.tw/files/%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BC%B1%E5%8B%A2%E5%85%92%E7%AB%A5%E5%8F%8A%E5%B0%91%E5%B9%B4%E7%94%9F%E6%B4%BB%E6%89%B6%E5%8A%A9%E8%88%87%E6%89%98%E8%82%B2%E5%8F%8A%E9%86%AB%E7%99%82%E8%B2%BB%E7%94%A8%E8%A3%9C%E5%8A%A9%E4%BD%9C%E6%A5%AD%E8%A6%8F%E5%AE%9A1060503_8_1090610.pdf#page=4>)
+- 婦嬰營養補助｜每月 2,000 元。低收、中低收入戶未滿一歲幼兒。辦理出生或初設戶籍登記後向戶籍地公所申請。補助至滿 1 歲。 [來源 1](<https://social.chcg.gov.tw/07other/other01_con.aspx?data_id=21472&topsn=714>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 南投縣
+
+- 托育窗口 [來源 1](<https://welfare.nantou.gov.tw/1486/ch003_5>) [來源 2](<https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=745797c1-8839-42a2-963b-074fc0be789f&module=File&name=C258147B3506435BB0D79456EB0FCECE#page=2>)
+- 生育獎勵金｜1 萬、1.5 萬、2 萬元。父母一方設籍且連續居住滿 10 個月。第 4 胎 5 萬、第 5 胎起 10 萬，多胞胎另計。出生後 60 日內完成設籍並至戶籍地戶政所申辦。 [來源 1](<https://glrs.nantou.gov.tw/LawContent.aspx?id=GL000080>)
+- 弱勢家庭臨托｜每小時 100 或 120 元。未滿 2 歲送合格保母或托嬰中心。低收、中低收、孕產陷困未成年人或經評估家庭，因職訓、求職或變故需臨托者 100 元。臨時或特殊情形送托發展遲緩或身障幼兒 120 元，年上限 240 小時。臨托發生起 15 日內向送托地社區保母系統或立案托嬰中心送件，附家庭證明與契約。 [來源 1](<https://glrs.nantou.gov.tw/LawContent.aspx?id=FL034925>)
+- 婦嬰營養補助｜每胎 1 萬元。設籍並住在南投的低收入戶產婦，多胞胎不加倍。出生後 3 個月內向戶籍地公所申請。 [來源 1](<https://welfare.nantou.gov.tw/1486/3044>) [來源 2](<https://welfare.nantou.gov.tw/ViewService/FileDownload.ashx?id=0b0091d5-f1a9-4914-8d9c-c4268900d0d9&module=File&name=1D186F4F5B0A427785E3E140ED0C24B8#page=9>)
+
+### 雲林縣
+
+- 托育窗口 [來源 1](<https://social.yunlin.gov.tw/News.aspx?n=712&sms=20949>) [來源 2](<https://welfare.yunlin.gov.tw/People/CaseInfo/64/202006011>)
+- 生育津貼｜3 萬、3 萬、10 萬元。父母一方出生時設籍且居住滿 8 個月，寶寶在雲林登記。2024/6/30 前已設籍居住者另查舊制。出生後 6 個月內向縣內戶政所申請，需國外證明者最遲一年。 [來源 1](<https://law.yunlin.gov.tw/LawContent.aspx?KeyWord=%E7%94%9F%E8%82%B2%E6%B4%A5%E8%B2%BC&id=GL000080>)
+- 弱勢家庭臨托｜每小時 100 或 120 元。未滿 2 歲送合格保母或托嬰中心。低收、中低收、孕產陷困未成年人或經評估家庭，因職訓、求職或變故需臨托者 100 元。臨時或特殊情形送托發展遲緩或身障幼兒 120 元，年上限 240 小時。臨托發生起 15 日內向送托地居托中心或托嬰中心送件，附家庭證明與契約。 [來源 1](<https://law.yunlin.gov.tw/LawContent.aspx?id=GL000138>)
+- 婦嬰營養補助｜每人 2,500 或 5,000 元。低收入戶產婦及嬰兒各 5,000 元，中低收入戶各 2,500 元。產後 6 個月內向戶籍地公所申請。 [來源 1](<https://social.yunlin.gov.tw/News_Content.aspx?n=746&s=267332>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 嘉義市
+
+- 托育窗口 [來源 1](<https://social.chiayi.gov.tw/cl.aspx?n=13256>)
+- 生育津貼｜每名 3 萬元。父母一方在出生前連續設籍嘉義市滿 6 個月，孩子在市內登記。國內出生 3 個月內、國外出生一年內向戶政所申請。期限依公開法規摘錄，送件前請向戶所複核。 [來源 1](<https://social.chiayi.gov.tw/News_Content.aspx?n=403&s=782684>) [來源 2](<https://law.chiayi.gov.tw/LawContent.aspx?id=FL039949>) [來源 3](<https://lingdedao.com/counties/chiayi-city/>) [來源 4](<https://icmp-ws.chiayi.gov.tw/Download.ashx?icon=.pdf&n=5ZiJ576p5biC6K2w5pyD56ysMTHlsYbnrKw15qyh5a6a5pyf5pyD5biC6ZW35pa95pS%2F5aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzk5L3JlbGZpbGUvOTM2OC84NTQ2NzQvYTE1NjhiNTAtNGRmNy00N2JmLWIyNjUtMzQxNjNmNDYwYjU2LnBkZg%3D%3D#page=96>)
+- 到宅坐月子｜免費 40 小時。新生兒父或母設籍且居住嘉義市，洽市內居家托育服務中心。懷孕 4 個月至產後 60 天內提出，先預約媒合。 [來源 1](<https://social.chiayi.gov.tw/News_Content.aspx?n=403&s=603052>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+- 婦嬰營養補助｜產婦及嬰兒各 6,000 元。低收入戶，申領嬰兒補助須完成本市戶籍登記。產後 3 個月內向戶籍地公所申請。 [來源 1](<https://social.chiayi.gov.tw/News_Content.aspx?n=388&s=364630>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 嘉義縣
+
+- 托育窗口 [來源 1](<https://sabcc.cyhg.gov.tw/News.aspx?n=5013&sms=19838>)
+- 婦女生育補助｜1.2 萬、2.4 萬、3.6 萬元。2026 年第 4 名起 10 萬。產婦或配偶出生前設籍滿 6 個月且仍在籍，新生兒於嘉義縣登記。認領另有資格。一般出生登記自出生次日起 3 個月內向戶政所辦理。跨年、初設戶籍或認領請先向縣府確認，勿套用新年度金額。 [來源 1](<https://sabcc.cyhg.gov.tw/cp.aspx?n=7775>) [來源 2](<https://cic.familyedu.moe.gov.tw/fileRename.aspx?fid=131118&kid=1&site_id=16&uid=3423#page=3>) [來源 3](<https://bubugrow.com/articles/chiayi-county-birth-subsidy>)
+- 弱勢家庭坐月子到家｜免費 120 小時。居住嘉義縣的弱勢產婦，洽鄰近社福中心評估。預產期前 4 個月至產前 1 個月申請。 [來源 1](<https://sabcc.cyhg.gov.tw/cp.aspx?n=11097>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+- 婦嬰營養補助｜產婦 6,000 元，每名嬰兒 6,000 元。嘉義縣低收入戶。產後 3 個月內向戶籍地公所申請。 [來源 1](<https://sabcc.cyhg.gov.tw/cp.aspx?n=4930>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 臺南市
+
+- 托育窗口 [來源 1](<https://childcare.tainan.gov.tw/login>) [來源 2](<https://people.tainan.gov.tw/cp.aspx?n=32019>)
+- 生育獎勵金｜2 萬、2 萬、3 萬元。新生兒在臺南登記，父母一方連續設籍滿 6 個月且仍在籍。第 4 名 3 萬，第 5 名起 5 萬。出生後 180 日內向辦理登記的戶政所申請。 [來源 1](<https://bca.tainan.gov.tw/News_Content.aspx?n=32639&s=7865575>)
+- 定點臨托｜自付｜2026 年每小時 196 元。未滿 4 歲，與托育人員簽約。每次原則 2 至 8 小時，逾時另計。使用前依據點開放時段預約，市府未列統一提前天數。 [來源 1](<https://www.babysitter-tainan.com.tw/>) [來源 2](<https://sab.tainan.gov.tw/cp.aspx?Create=1&n=33701>)
+- 婦嬰營養補助｜嬰兒 12,000 元。低收入戶。孕產婦另有每次 2,000 元、每胎最多兩次的方案。事實發生後 3 個月內向戶籍地公所申請。 [來源 1](<https://sab.tainan.gov.tw/News_Content.aspx?n=21235&s=4780915>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 屏東縣
+
+- 托育窗口 [來源 1](<https://www.pthg.gov.tw/planjdp/cp.aspx?n=5C3FC9BA727A3A08>)
+- 嬰幼兒營養補助｜每月 2,000 元，最多 12 個月。2025 年起出生、首次設籍屏東，父或母在孩子出生當日已設籍滿一年。2026 年起出生者滿一歲前申請。2025 年出生者補申請至 2026/12/31。可用 MyData 辦理。 [來源 1](<https://www.gov.tw/News_Content_2_860947>) [來源 2](<https://news.immigration.gov.tw/NewsSection/Detail/0498e57a-2057-4828-8357-912fd5cd1402>) [來源 3](<https://www.cna.com.tw/news/aloc/202512160195.aspx>)
+- 公費到宅月嫂｜免費 80 小時。新生兒父或母設籍並居住屏東，須經媒合。懷孕 4 個月至出生前，從政府專區選屏東線上申請。 [來源 1](<https://www.pthg.gov.tw/planjdp/cp.aspx?n=ECED3926911BAFCF>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+- 婦嬰營養補助｜產婦及嬰兒各 5,000 元。屏東縣低收入戶。產後 2 個月內向戶籍地公所申請。 [來源 1](<https://onestop.pthg.gov.tw/eservice/apply_mode_directions2?itemId=234>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 花蓮縣
+
+- 托育窗口 [來源 1](<https://sa.hl.gov.tw/List_sp/609ce5960e21412fa39bba36a2b8cdad>)
+- 生育補助與續領｜每期 2 萬，5 期共 10 萬。產婦或配偶在出生前連續設籍滿一年，新生兒在花蓮登記。申請人和孩子需持續設籍。2026/10/1 修正生效，舊案先問戶政。原則出生後 60 日內辦首期。滿 1、2、3、4 歲後，各從生日翌日起 60 日內至戶政所再申請。 [來源 1](<https://sa.hl.gov.tw/Detail_sp/933bc57c73ce40f0997247a34148bd85>) [來源 2](<https://ws.hl.gov.tw/Download.ashx?n=56S%2B5ammMTE1MDE3MTMyMUIucGRm&u=LzAwMS9VcGxvYWQvNTExL3JlbGZpbGUvMjE1NDgvMjMwODc2LzRhMGRiMGM3LWQzODItNGY3Ni1iMWIyLTEyNzhhMjY1Yjc3OS5wZGY%3D#page=1>)
+- 攜手共好｜非準公共托育｜每月最高 6,800 元。未滿 3 歲送縣內合格非準公共保母或私托，排除三親等內。按扣除育兒津貼等後的實際自付額核給，餐費等另計。補助至滿 3 歲前一日。2026 年 7 至 9 月追溯已於 12/15 截止，新案送托即向承辦確認期限，異動 15 日內通報。 [來源 1](<https://sa.hl.gov.tw/Detail_sp/0600c37ffa2e4bf6b10345eea8a308f0>)
+- 2026 弱勢家庭臨托｜每年最多 240 小時。低收、中低收、因孕產陷困的未成年人或經評估家庭。每小時最高按當年最低時薪，發展遲緩或身障幼兒上限 250 元，核實支付。排除三親等內及固定托育。簽約並先付費，結束後 15 日內向縣府送件，最晚 2026/12/31，不能跨年。 [來源 1](<https://sa.hl.gov.tw/Upload/202601191742512327271.pdf#page=1>)
+- 婦嬰營養補助｜產婦及嬰兒各 6,000 元。花蓮縣低收入戶，產婦不分胎數。事實發生後 60 天內向戶籍地公所申請。 [來源 1](<https://sa.hl.gov.tw/Detail_sp/890444d3c3824890baea1b38802a20dc>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 臺東縣
+
+- 托育窗口 [來源 1](<https://ttbaby.taitung.gov.tw/childrencare/admission>) [來源 2](<https://ttbaby.taitung.gov.tw/articles/26/>)
+- 生育補助｜4 萬、4.5 萬、5 萬元。孩子在臺東辦出生或初設戶籍登記，產婦或生父連續設籍臺東滿 6 個月，自出生或初設登記日回推。未入籍外籍配偶另查。出生後 60 日內，由產婦或配偶向戶籍地戶政所申辦。 [來源 1](<https://ttbaby.taitung.gov.tw/articles/29/>)
+- 婦嬰營養補助｜產婦或嬰兒 1 萬元。低收、中低收入戶，多胞胎依人數計。產後 3 個月內向戶籍地公所申請。 [來源 1](<https://taisoc.taitung.gov.tw/WebSite/Service/serviceDetail.aspx?id=5UAnA1tRDak%3D&menuid=lW%2BfKiAxClc%3D&page=1>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+- 未婚媽媽新生兒營養補助｜每月按當年度最低生活費，核給 1 至 3 個月。設籍臺東、未滿 20 歲未婚懷孕者的新生兒。家庭人均月收入須同時不超過最低生活費 2.5 倍、臺灣地區人均月消費支出 1.5 倍。分娩起 3 個月內向戶籍地公所申請，附出生、入籍及財稅證明。 [來源 1](<https://taisoc.taitung.gov.tw/WebSite/Service/serviceDetail.aspx?id=cSzHjjUosWE%3D&menuid=lW%2BfKiAxClc%3D&page=1>) [來源 2](<https://ttbaby.taitung.gov.tw/faq/>)
+
+### 澎湖縣
+
+- 托育窗口 [來源 1](<https://www.penghu.gov.tw/society/home.jsp?id=195>) [來源 2](<https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202411051409450.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%BE%A6%E7%90%86%E6%9C%AA%E6%BB%BF%E4%BA%8C%E6%AD%B2%E6%9A%A8%E5%BB%B6%E9%95%B7%E4%B8%89%E6%AD%B2%E5%85%92%E7%AB%A5%E6%89%98%E8%82%B2%E5%85%AC%E5%85%B1%E5%8C%96%E5%8F%8A%E6%BA%96%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8B%99%E8%B2%BB%E7%94%A8%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf&flag=pdf#page=1>)
+- 生育津貼｜4 萬、6 萬、8 萬元。生父或生母一方連續設籍澎湖滿兩年，孩子在澎湖設籍。多胞胎依當胎標準計。出生後 3 個月內於戶政所辦出生登記時併辦，或向轄區衛生所送件、郵寄。 [來源 1](<https://www.penghu.gov.tw/welfare/home.jsp?act=view&dataserno=202502180005&id=9>) [來源 2](<https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202509241512320.pdf&filedisplay=114%E5%B9%B4%E5%A9%9A%E8%82%B2%E8%BC%94%E5%B0%8E%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A-1140924.pdf&flag=doc#page=8>)
+- 定點臨托｜自付｜每小時 200 元。滿 6 個月至未滿 6 歲，每次至少 2 小時。縣婦女福利服務中心提供場地。提前 2 個工作天向縣居家托育服務中心預約。 [來源 1](<https://www.penghu.gov.tw/Society/home.jsp?act=view&dataserno=202504120001&id=181>) [來源 2](<https://www.penghu.gov.tw/uploaddowndoc?file=unit02%2F202504121854110.pdf&filedisplay=%E9%99%84%E4%BB%B62+%E5%A5%91%E7%B4%84%E6%9B%B8.pdf&flag=pdf#page=1>)
+- 婦嬰營養補助｜每次分娩 1 萬元。縣內列冊低收入戶產婦，備分娩及低收證明。分娩後 3 個月內向戶籍地公所申請。 [來源 1](<https://www.penghu.gov.tw/society/home.jsp?act=view&dataserno=201309260003&id=123>) [來源 2](<https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202509241512320.pdf&filedisplay=114%E5%B9%B4%E5%A9%9A%E8%82%B2%E8%BC%94%E5%B0%8E%E8%B3%87%E6%BA%90%E6%89%8B%E5%86%8A-1140924.pdf&flag=doc#page=8>)
+
+### 金門縣
+
+- 托育窗口 [來源 1](<https://social.kinmen.gov.tw/Content_List.aspx?n=5F0D492B751CCDCB>) [來源 2](<https://law.kinmen.gov.tw/LawContent.aspx?id=GL000886>)
+- 婦女生產補助｜單胞胎 2 萬、雙胞胎共 6 萬。父母一方在出生日往前設籍金門滿 6 個月，嬰兒出生即初設戶籍於金門。三胞胎以上每名 4 萬元。生產後 8 個月內到孩子戶籍地鄉鎮公所申請。另有生育加碼，期限分開算。 [來源 1](<https://social.kinmen.gov.tw/cp.aspx?Create=1&n=23a3a23b56e70887&s=1D59B8E69C745002>)
+- 友善托育｜2026/5/1 起｜首名一般戶每月合計 9,000 至 16,000 元。未滿 3 歲、孩子及父母雙方或監護人設籍金門，申請人連續設籍滿一年。送縣內公托或準公共，無公費安置、未領同類津貼。含中央後，公辦民營 9,000、家園 10,000、準公共 16,000 元，以實付為限。準公共保母不得與孩子有三等親關係。送托起 15 日內向居托中心或收托機構交件，逾期從文件齊備日算。 [來源 1](<https://law.kinmen.gov.tw/LawContent.aspx?id=GL000886>) [來源 2](<https://www.kmdn.gov.tw/1117/1271/1272/586850>)
+- 支持生育加碼｜另案申請｜每名一次 3 萬元。2026 年起出生，於金門辦出生或初設登記，父或母一方在出生前已連續設籍滿一年。向孩子戶籍地鄉鎮公所申請。2026/1 至 8 月出生限 60 日內，9/1 起出生限 8 個月內。 [來源 1](<https://law.kinmen.gov.tw/LawContent.aspx?id=GL000869>)
+- 婦嬰營養補助｜每胎 1 萬元。低收、中低收入戶，產婦或嬰兒每胎限一次，多胞胎每增加一名再加 1 萬元。事實發生後 3 個月內向戶籍地鄉鎮公所申請。 [來源 1](<https://social.kinmen.gov.tw/cp.aspx?n=99FF9571F64E278F&s=422153B97551D8C5>) [來源 2](<https://www.gov.tw/News_Content_26_761449>)
+
+### 連江縣
+
+- 托育窗口 [來源 1](<https://www.matsu.gov.tw/Chhtml/Download/371030000A0001/5982/?pagenum=3&qccid=&qdptid=371030000A0001&qmctitle=&webaid=>) [來源 2](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)
+- 婦女生產補助｜3 萬、6 萬、9 萬元。父母一方設籍滿一年且累計滿兩年，孩子有出生證明且設籍連江。依設籍後胎次，第 4 胎起 15 萬。生產後 3 個月內備申請表及戶籍謄本交民政社會處。 [來源 1](<https://law.matsu.gov.tw/LawContent.aspx?id=GL000234>)
+- 南竿鄉限定｜友善托育｜每月 2,000 元。未滿 3 歲設籍南竿並就讀鄉內公托，無公費安置。實際付費者須設籍且住在南竿。送托起 15 日內向鄉公所交契約或繳費證明等，逾期從備齊日算，按季撥付。 [來源 1](<https://www.nankan.gov.tw/upload/f-20260603170621.pdf#page=1>)
+- 奶粉及尿布補助｜每月最多 1,500 元。幼兒設籍連江，父母一方設籍滿一年且累計滿 5 年。按季核銷，最高 4,500 元。向戶籍地鄉公所申請。出生 60 日內完成登記並申請可追溯出生月，至滿 2 歲當月，核銷另看各季公告。 [來源 1](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)
+- 好孕連連｜孕婦營養品｜每月最多 1,500 元。孕婦或配偶一方連續設籍滿一年且累計滿 5 年。核准後自申請次月起，到分娩次月起算 3 個月，核實支付。取得媽媽手冊後向縣府申請，按季於 4/10、7/10、10/10、12/10 前檢據請款。 [來源 1](<https://www.beigan.gov.tw/upload/f-20240703093312.pdf#page=3>)
+- 離島兒童居民機票｜約全票 5 折。設籍連江、2 至 11 歲搭乘馬祖與臺灣間航班。實際票價看航線與航空公司。訂票時選離島兒童居民票，未買到者保留票根向交通旅遊局確認補差額期限。 [來源 1](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)
+- 育兒箱｜依胞胎數發給實物。父母一方設籍連江滿一年，新生兒在連江出生。生產後 3 個月內向連江縣衛生局申請，附出生證明、戶籍謄本及私章。 [來源 1](<https://www.matsu-news.gov.tw/media/general/22276/AD/A21124-01.pdf#page=10>)

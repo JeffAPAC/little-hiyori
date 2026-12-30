@@ -52,3 +52,7 @@ generate-hotels.cjs 維護分區導讀，輸出 hotels-*.html，回填研究室 
 - hotel-research.json 的 rates 以 a、b 記平日及假日單晚新台幣，links 為原文，status 區分公告、條件試算、雙人、持券與歷史。過期改歷史價。更新 checked 前須全批複查。兩寶情境採兩大、5 歲、9 個月。無空房資料，不能宣稱買得到。
 - posts 可一文多館，以網址去重，body 為繁中摘要。地域、房型、年月及爭議須另核。社群原文不得作為官方分數證據。
 - 產出 50 份 hotel-{id}.html 及 hotel-prices.html、hotel-parents.html。改 ID 需維護舊網址及 sitemap.xml、llms.txt。主頁 ?hotel= 保留對話框。改價同步檢查 generate-hotels.cjs 內比較案例與 check.cjs 數值。hotel-cost.js 用含稅房價加兒童餐食、遊樂停車，減折扣，除以全家可玩時數，無外傳。
+
+## 2026-12-30 地方育兒福利
+
+地方托育補助及臨托費率見 benefits.html，與旅館托育服務分開，未納入住宿 CP 值。
