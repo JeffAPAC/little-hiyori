@@ -7,11 +7,6 @@
  const cohort=(i,area)=>(counts[i][area]+2*counts[i+1][area])/3
  let active=0
  const show=i=>!active||active===i+1
- const allText=el('finding').textContent
- const summaries=[allText,
- '東新連續三年需審查。胡適從需審查轉為免審查，115 學年未列入春季名單。南港國小近兩年未列入。',
- '潭美連續三年需審查。115 學年西湖後來追加額滿，麗湖、麗山和內湖陸續解除。請一併看春季名單後的異動。',
- '白雲與青山國中小（國小部）連續三年登記審查。未取得同口徑的最後設籍日，請向學校確認核定名額及候補情形。']
  function update(){
   const yr=Number(el('year').value)
   const ratio=(100+Number(el('demand').value))/(100+Number(el('seats').value))
@@ -22,8 +17,12 @@
  function filter(area){
   active=area
   document.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.area)===area)))
-  el('finding').textContent=summaries[area]
-  for(const row of rows('schools'))row.hidden=!!area&&!row.cells[0].textContent.startsWith(names[area-1])
+  for(const id of ['outlook','schools']){
+   for(const row of rows(id))row.hidden=!!area&&!row.cells[0].textContent.startsWith(names[area-1])
+  }
+  const full=rows('outlook').filter(r=>!r.hidden&&r.querySelector('.yes'))
+  const schools=full.map(r=>r.cells[0].textContent.split('｜')[1].replace(/國中小$|國小$/,''))
+  el('predicted').textContent=schools.join('、')
   el('dates').hidden=area===3
   el('qing').hidden=!show(2)
   rows('cutoffs').forEach((row,i)=>row.hidden=!show(i))
@@ -56,12 +55,19 @@
  for(const id of ['byear','period'])el(id).onchange=entry
  for(const id of ['year','seats','demand'])el(id).onchange=update
  document.querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>filter(Number(b.dataset.area)))
- update()
+ filter(0)
+ function openAnchor(){
+  const target=el(location.hash.slice(1))
+  const panel=target?.closest('details')
+  if(panel&&!panel.open){panel.open=true;target.scrollIntoView()}
+ }
+ window.addEventListener('hashchange',openAnchor)
+ openAnchor()
  el('csv').onclick=()=>{
   const lines=[]
-  const labels=['春季公告','最後設籍','出生登記','設籍指數','出生指數','設籍人數']
+  const labels=['額滿紀錄與預測','春季公告','最後設籍','出生登記','設籍指數','出生指數','設籍人數']
   document.querySelectorAll('.report table').forEach((table,i)=>{
-   for(const row of table.rows)lines.push([labels[i],...Array.from(row.cells,c=>c.textContent.trim().replace(/(\d),(\d)/g,'$1$2'))])
+   for(const row of table.rows)lines.push([labels[i],...Array.from(row.cells,c=>(table.id==='outlook'&&row.rowIndex===0&&c.cellIndex?c.firstChild.textContent.trim()+'學年'+(c.cellIndex===4?'預測':'公告'):c.textContent.trim()).replace(/(\d),(\d)/g,'$1$2'))])
   })
   for(const a of document.querySelectorAll('.links a'))lines.push(['來源',a.textContent,a.href])
   const csv=lines.map(r=>r.concat(Array(8-r.length).fill('')).map(s=>'"'+s.replaceAll('"','""')+'"').join(',')).join('\r\n')
