@@ -97,7 +97,7 @@ function home(){
  <div class="today-side"><h4>也可以試試</h4>${others.map(i=>`<button class="mini" onclick="openCard(${i})">${icon('play',20)}<span><span class="tagline">${entries[i][1]}</span><b>${entries[i][2]}</b><span>${entries[i][3]}</span></span></button>`).join('')}<a class="ghost" href="#play">看全部玩法${icon('arrow',16)}</a></div></div></section>
 
  ${list.length?`<section class="section wrap" aria-labelledby="lab-title"><div class="lab"><div class="lab-top"><div><p class="eyebrow">親子飯店研究室</p><h2 id="lab-title">帶兩寶出門，先查清楚再訂</h2><p class="lead">適合幾歲、下雨能不能玩、退房後能待多久、費用怎麼算。每間都附官方來源和查核日期。</p></div>
- <dl class="stats"><div><dd>${list.length}</dd><dt>間飯店</dt></div><div><dd>${new Set(list.map(h=>h.region)).size}</dd><dt>個地區</dt></div><div><dd>${count('baby')}</dd><dt>間有嬰幼兒專區</dt></div><div><dd>${count('late')}</dd><dt>間退房後能玩</dt></div></dl></div>
+ <dl class="stats"><div><dt>間飯店</dt><dd>${list.length}</dd></div><div><dt>個地區</dt><dd>${new Set(list.map(h=>h.region)).size}</dd></div><div><dt>間有嬰幼兒專區</dt><dd>${count('baby')}</dd></div><div><dt>間退房後能玩</dt><dd>${count('late')}</dd></div></dl></div>
  <div class="quick"><a href="hotels.html?need=baby">${icon('baby',18)}嬰幼兒專區</a><a href="hotels.html?need=half">${icon('rain',18)}雨天半日</a><a href="hotels.html?need=early">${icon('enter',18)}入房前能玩</a><a href="hotels.html?need=late">${icon('exit',18)}退房後能玩</a></div>
  <div class="lab-cards">${featured.map(h=>`<a class="lab-card" href="hotels.html?hotel=${h.id}">${regionArt(h.region)}<div><small>${h.region} · ${h.area}</small><b>${h.name}</b><p>${h.title}</p><span class="chips">${hotelChips(h)}</span></div></a>`).join('')}</div>
  <div class="more"><a href="hotels.html">進入研究室，比較 ${list.length} 間飯店${icon('arrow',18)}</a></div></div></section>`:''}

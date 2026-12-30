@@ -140,7 +140,7 @@ h2{font-size:clamp(23px,2.5vw,30px);margin-top:6px}
 .lab h2{color:#fff}.lab .lead{color:#D8E7DE}
 .lab-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;position:relative;z-index:1}
 .stats{display:flex;gap:clamp(18px,3vw,36px);margin:0;flex-wrap:wrap}
-.stats div{display:flex;flex-direction:column}.stats dt{font-size:13px;color:#C9DDD1;order:2}.stats dd{margin:0;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1}
+.stats div{display:flex;flex-direction:column-reverse}.stats dt{font-size:13px;color:#C9DDD1}.stats dd{margin:0;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1}
 .quick{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 0;position:relative;z-index:1}
 .quick a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:var(--pill);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .quick a:hover{background:rgba(255,255,255,.2)}
@@ -153,8 +153,8 @@ h2{font-size:clamp(23px,2.5vw,30px);margin-top:6px}
 .lab-card .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .lab .more{display:flex;justify-content:flex-end;margin-top:20px;position:relative;z-index:1}
 .lab .more a{color:#fff}
-@media(max-width:860px){.lab-top{grid-template-columns:1fr}.lab-cards{grid-template-columns:1fr;gap:10px}.lab-card{flex-direction:row}.lab-card .scene{width:96px;height:auto;align-self:stretch}.lab-card div{padding:14px}}
-@media(max-width:760px){.lab{border-radius:var(--r-l)}.quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(clamp(26px,4vw,52px)*-1);padding-inline:clamp(26px,4vw,52px)}.quick::-webkit-scrollbar{display:none}.quick a{flex-shrink:0}.lab .more{justify-content:flex-start}}
+@media(max-width:860px){.lab-top{grid-template-columns:1fr}.lab-cards{grid-template-columns:1fr;gap:10px}.lab-card{flex-direction:row}.lab-card .scene{width:76px;height:auto;align-self:stretch;flex-shrink:0}.lab-card div{padding:14px}}
+@media(max-width:760px){.lab{border-radius:var(--r-l)}.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}.quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(clamp(26px,4vw,52px)*-1);padding-inline:clamp(26px,4vw,52px)}.quick::-webkit-scrollbar{display:none}.quick a{flex-shrink:0}.lab .more{justify-content:flex-start}}
 
 /* Weekly feature */
 .issue-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(22px,3vw,36px);border-radius:var(--r-xl);background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,box-shadow .15s}

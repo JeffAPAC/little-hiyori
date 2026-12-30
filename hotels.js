@@ -53,7 +53,7 @@ function render(){
  $('#reset').hidden=area==='全部'&&need==='all'&&!q.trim()
  $('#list').innerHTML=list.map(card).join('')||`<div class="empty"><b>${q.trim()?'找不到「'+esc(q.trim())+'」':'這個組合還沒有飯店'}</b><p>可以換個地區或需求，或清除篩選看全部 ${hotels.length} 間。</p><button class="primary" data-reset="1">清除篩選</button></div>`
  const latest=hotels.map(h=>h.checked).sort().pop()
- $('#facts').innerHTML=`<div><dd>${hotels.length}</dd><dt>間飯店</dt></div><div><dd>${regions.length-1}</dd><dt>個地區</dt></div><div><dd>${latest.slice(5).replace('-','/')}</dd><dt>最近查核</dt></div>`
+ $('#facts').innerHTML=`<div><dt>間飯店</dt><dd>${hotels.length}</dd></div><div><dt>個地區</dt><dd>${regions.length-1}</dd></div><div><dt>最近查核</dt><dd>${latest.slice(5).replace('-','/')}</dd></div>`
 }
 function show(title,body,wide=false,actions=''){
  dialog.classList.toggle('wide',wide)
