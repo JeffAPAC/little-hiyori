@@ -482,3 +482,16 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-30｜松山區小一入學
 
 [臺北市教育局名冊](https://www.doe.gov.taipei/News_Content.aspx?n=598EE3B9B4BAC9CD&s=7472A783D2FDD6F7&sms=DDAA880EFAADF5F3) 核對松山區 8 校。[113 學年](https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf)、[114 學年](https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&fId=80)、[115 學年](https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e)分發表中，敦化三年需審查，民生前兩年列入但免審，其餘六校三年未列。
+
+## 2026-12-30｜青山分部與小一公告核對
+
+以 01～06 逐校對照 113～115 年春季公告，區別額滿校及改分發目的校。115 年內湖區 3 校解除、1 校追加。汐止 115 年改用[區公所統整版](https://www.xizhi.ntpc.gov.tw/uploaddowndoc?file=xizhi02%2F202604021527020.pdf&filedisplay=115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%B1%90%E6%AD%A2%E5%8D%80%E5%90%84%E5%9C%8B%E5%B0%8F%E5%85%A5%E5%AD%B8%E7%8F%BE%E5%A0%B4%E5%A0%B1%E5%88%B0%E6%97%A5%E6%9C%9F%E4%B8%80%E8%A6%BD%E8%A1%A8-%E7%B5%B1%E6%95%B4.pdf&flag=doc#page=1)。青山小一 93 人為 115 年 6 月實收上限，國一 230 人為 114 在校統計。113 國中部屬改分發去處，114、115 未核實，116 不推估。
+
+18. [新北 113｜額滿國中及改分發去處](https://www.hshs.ntpc.edu.tw/uploads/17171469173716pWVpKq8.pdf#page=1)
+19. [青山 114｜各年級在校人數](https://www.csjhs.ntpc.edu.tw/p/426-1000-18.php)
+20. [新北 115｜汐止區國中學區](https://www.sanchong.ris.ca.ntpc.gov.tw/Content/Upload/file/20260709/6391919151117149115392735.pdf#page=13)
+21. [新北 113｜額滿國小審查辦法](https://www.dhes.ntpc.edu.tw/var/file/0/1000/img/509180095.pdf#page=2)
+
+## 2026-12-30｜116 學年逐校試算
+
+[松山區公所圖 3](https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTEz5bm05oCn5Yil5YiG5p6Q5aCx5ZGKLeiHuuWMl%2BW4guadvuWxseWNgOmHjemZveemrumHkeiHtOmAgeS5i%2BaAp%2BWIpeWIhuaekC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzI0L3JlbGZpbGUvMTM4MjkvMTM0MTAzLzJmMTdjM2RjLWFmZWQtNDRjZC05MmYwLTAxMzIxMTgyYjI2ZC5wZGY%3D#page=8) 2019～2021 出生數 1488、1312、1181，116 指數 89.3。其餘行政區來源 07～14。以 1 比 2 加權。三次審查、當年額滿、近年曾列及三年未列的 85、100、110、120 為編輯假設，非政府標準或實證機率。額外遷入、選校與實收名額預設變化均為零，僅供情境模擬。
