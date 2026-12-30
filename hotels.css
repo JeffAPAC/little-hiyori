@@ -103,6 +103,7 @@ dialog.wide{width:min(100% - 32px,1000px)}
 .cmp-name:hover{color:var(--green);text-decoration:underline}
 .comparison thead small{display:block;font-size:12px;color:var(--ink-3);font-weight:700}
 .clear{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:36px;font-size:13px;font-weight:700;color:var(--clay-700)}
+@media(max-width:560px){.comparison thead th:first-child,.comparison tbody th{width:76px;min-width:76px;padding:12px 10px}.comparison td{min-width:184px}}
 
 /* Compare bar */
 .cmpbar{position:fixed;left:0;right:0;bottom:var(--tab-h);z-index:25;background:var(--ink);color:#fff;padding:10px 0;box-shadow:0 -8px 24px rgba(20,40,32,.18)}
