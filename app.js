@@ -19,6 +19,18 @@ const ageOf={baby:'9 個月',kid:'5 歲',both:'兩寶一起'}
 const tone={'一起玩':'sun','懂情緒':'clay','成長提醒':'sky','親子飯店':'green'}
 const glyph={'一起玩':'play','懂情緒':'feel','成長提醒':'grow','親子飯店':'house'}
 const tips={play:'選個孩子現在有精神玩的遊戲。跟著孩子的反應走，不必玩到最後一步。',feel:'每個孩子的氣質不同。從剛才發生的事開始看，試一句今天用得上的話。',grow:'發展指標是觀察線索。若有疑慮、尚未達到指標或原有能力退步，請及早和兒科醫師討論。',hotel:'各地住宿筆記。更多地區、退房後時段和費用試算，請到親子飯店研究室。',saved:'收藏保存在這個瀏覽器，清除網站資料後會移除。',baby:'寶寶的玩法、情緒和成長觀察。每個寶寶步調不同，看今天用得上的就好。',kid:'中班孩子的遊戲、情緒和成長觀察。先挑一件今晚能試的事。',both:'兩個孩子一起時的玩法和情緒情境，大人一次只顧得了一邊也沒關係。'}
+for(const s of stageGuides){
+ pages[s.code]=s.title
+ tips[s.code]=s.intro
+ ageOf[s.code]=s.age
+}
+function ageNav(){
+ const chain=[['baby','m10','m11','m12'],['kid','pre6','school6']].find(a=>a.includes(page))
+ if(!chain)return ''
+ const i=chain.indexOf(page)
+ const jump=(code,label)=>code?'<a href="#'+code+'">'+label+pages[code]+'</a>':''
+ return '<nav class="shortcuts" aria-label="瀏覽成長階段" style="margin-top:16px;--leaf:#205945">'+jump(chain[i-1],'← ')+jump(chain[i+1],'下一階段 · ')+'<a href="#guide">所有階段</a><a href="#health">健康手冊</a></nav>'
+}
 const flagLabel={baby:'嬰幼兒專區',half:'雨天半日',early:'入房前可用設施',late:'退房後可用設施',outside:'設施在另棟'}
 let saved=[],filter='全部',page,offset=0
 const load=()=>{try{saved=JSON.parse(localStorage.getItem('hiyori-v1')||'[]')}catch{saved=[]};if(!Array.isArray(saved))saved=[]}
@@ -50,7 +62,8 @@ function openCard(i){
  const isHotel=group==='親子飯店'
  $('#story').innerHTML=`<div class="dlg-body"><p class="meta">${chips(i)}</p><h2 id="dlg-title">${name}</h2><p class="lead">${desc}</p>`+notes.map(([h,p])=>`<h3>${h}</h3><p>${p}</p>`).join('')+
  (isHotel?'<p class="medical">行程為編輯建議。設施、費用與年齡限制請以入住日飯店公告為準。</p>':'')+
- (url?`<div class="links"><a target="_blank" rel="noopener" href="${url}">${isHotel?'查看飯店官方設施說明':'查看 CDC 發展指標'}${icon('external',16)}</a></div>`:'')+
+ (stageGuides.some(s=>s.age===entries[i][1])?'<p class="medical">編輯查核 2026/12/30 · 玩法和對話為示例。若有發展疑慮或已學會的能力退步，請及早詢問兒科醫師。</p>':'')+
+ (url?`<div class="links"><a target="_blank" rel="noopener" href="${url}">${isHotel?'查看飯店官方設施說明':'查看參考資料'}${icon('external',16)}</a></div>`:'')+
  `</div><div class="dlg-actions"><button class="outline" aria-pressed="${liked(i)}" onclick="toggle(${i})">${heart(liked(i))}${liked(i)?'取消收藏':'加入收藏'}</button>`+
  (group==='一起玩'?`<button class="primary" onclick="nextGame(${i})">${icon('refresh',18)}換個玩法</button>`:'')+
  (isHotel?`<a class="primary" href="hotels.html?hotel=${id}">時段、陪同與費用${icon('arrow',18)}</a>`:'')+'</div>'
@@ -60,7 +73,7 @@ function openCard(i){
 // 點對話框外的半透明背景即可關閉。
 dialog.onclick=e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}
 function nextGame(i){
- const ids=entries.map((e,j)=>e[0]==='一起玩'&&(!daily||!['home','play'].includes(page)||Family.accepts(e))&&(page!=='play'||filter==='全部'||e[1]===filter)?j:-1).filter(j=>j>=0)
+ const ids=entries.map((e,j)=>e[0]==='一起玩'&&(!Object.hasOwn(ageOf,page)||e[1]===ageOf[page])&&(!daily||!['home','play'].includes(page)||Family.accepts(e))&&(page!=='play'||filter==='全部'||e[1]===filter)?j:-1).filter(j=>j>=0)
  openCard(ids[(ids.indexOf(i)+1)%ids.length])
 }
 function selectAge(age){filter=age;render()}
@@ -78,6 +91,7 @@ function home(){
  const latest=list.map(h=>h.checked).sort().pop()||''
  const count=f=>list.filter(h=>h.flags.includes(f)).length
  const featured=list.length?[...new Set([0,1,2].map(k=>list[(day+k*Math.ceil(list.length/3))%list.length]))]:[]
+ const stageTile=s=>`<a class="age ${s.idx<=13?'a1':'a2'}" href="#${s.code}"><span class="age-ico">${icon(s.idx<=13?'baby':'child',26)}</span><span><b>${s.title}</b><span>${s.summary} · ${ageCount(s.age)} 則</span></span>${icon('arrow')}</a>`
  const ageCount=a=>ids.filter(i=>entries[i][1]===a&&entries[i][0]!=='親子飯店').length
  const mine=saved.map(n=>entries.findIndex(e=>e[2]===n)).filter(i=>i>=0)
  const issue=issues[0]
@@ -88,7 +102,9 @@ function home(){
 
  <section class="section wrap" aria-labelledby="ages-title"><div class="sec-head"><div><p class="eyebrow">依年齡看</p><h2 id="ages-title">孩子現在幾歲？</h2></div></div>
  <div class="ages"><a class="age a1" href="#baby"><span class="age-ico">${icon('baby',26)}</span><span><b>9 個月寶寶</b><span>咿呀對話、分離焦慮、托嬰觀察 · ${ageCount('9 個月')} 則</span></span>${icon('arrow')}</a>
+ ${stageGuides.slice(0,3).map(stageTile).join('')}
  <a class="age a2" href="#kid"><span class="age-ico">${icon('child',26)}</span><span><b>5 歲中班</b><span>輸贏情緒、說故事、扮家家酒 · ${ageCount('5 歲')} 則</span></span>${icon('arrow')}</a>
+ ${stageGuides.slice(3).map(stageTile).join('')}
  <a class="age a3" href="#both"><span class="age-ico">${icon('users',26)}</span><span><b>兩寶一起</b><span>一個大人顧兩個孩子的玩法 · ${ageCount('兩寶一起')} 則</span></span>${icon('arrow')}</a></div></section>
 
  <section class="section wrap" id="today" aria-labelledby="today-title"><div class="sec-head"><div><p class="eyebrow">今日親子互動</p><h2 id="today-title">今晚花 10 分鐘，一起玩這個</h2></div><button class="ghost" onclick="shuffle()">${icon('refresh',18)}換一個</button></div>
@@ -107,10 +123,10 @@ function home(){
  <a class="issue-card" href="${issue.href}"><span class="issue-no"><small>NO.</small>${issue.no}</span><span><time>${issue.date}</time><h3>${issue.title}</h3><p>${issue.summary}</p></span><span class="btn outline">${icon('book',18)}閱讀本期</span></a></section>
 
  <section class="section wrap" aria-labelledby="feel-title"><div class="sec-head"><div><p class="eyebrow">孩子情緒與行為</p><h2 id="feel-title">卡住的時候，可以這樣說</h2></div><a class="ghost" href="#feel">全部情境${icon('arrow',16)}</a></div>
- <div class="rows">${of('懂情緒').map(rowitem).join('')}</div></section>
+ <div class="rows">${of('懂情緒').slice(0,4).map(rowitem).join('')}</div></section>
 
- <section class="section wrap" aria-labelledby="grow-title"><div class="sec-head"><div><p class="eyebrow">成長注意事項</p><h2 id="grow-title">這個年紀，可以留意什麼？</h2></div></div>
- <div class="grow">${of('成長提醒').map(growcard).join('')}</div>
+ <section class="section wrap" aria-labelledby="grow-title"><div class="sec-head"><div><p class="eyebrow">成長注意事項</p><h2 id="grow-title">這個年紀，可以留意什麼？</h2></div><a class="ghost" href="#grow">全部提醒${icon("arrow",16)}</a></div>
+ <div class="grow">${of('成長提醒').slice(0,3).map(growcard).join('')}</div>
  <p class="medical">${icon('alert',18)}<span>分齡資訊參考 CDC 發展指標，供日常觀察，不是診斷。若有疑慮或孩子失去原有能力，請及早與兒科醫師討論。</span></p></section>
 
  <section class="section wrap" aria-labelledby="mine-title"><div class="savedbox"><div><b id="mine-title">${mine.length?`我的收藏 · ${mine.length} 則`:'我的收藏'}</b>${mine.length?`<div class="savedlist">${mine.slice(0,4).map(i=>`<button onclick="openCard(${i})">${entries[i][2]}</button>`).join('')}</div>`:'<p>看到想留著的內容，按愛心就能收進這裡。不用註冊，只存在這個瀏覽器。</p>'}</div><a class="${mine.length?'primary':'outline'}" href="#saved">${heart(mine.length>0)}${mine.length?'查看全部收藏':'打開收藏'}</a></div></section>`
@@ -122,7 +138,7 @@ function inner(){
  const choices=['全部',...new Set(ids.map(i=>entries[i][key]))]
  if(!choices.includes(filter))filter='全部'
  const shown=ids.filter(i=>filter==='全部'||entries[i][key]===filter)
- return `<div class="wrap"><div class="page-head"><p class="crumb"><a href="#home">首頁</a> / ${byAge?'依年齡':'分類'}</p><h1>${pages[page]}</h1><p class="hint">${tips[page]}</p></div>`+
+ return `<div class="wrap"><div class="page-head"><p class="crumb"><a href="#home">首頁</a> / ${byAge?'依年齡':'分類'}</p><h1>${pages[page]}</h1><p class="hint">${tips[page]}</p>${byAge?ageNav():""}</div>`+
  (['hotel','saved'].includes(page)?`<div class="toolbar"><a class="primary" href="hotels.html${page==='saved'?'?need=saved':''}">${icon('house',18)}${page==='saved'?'在研究室看收藏的飯店':'開啟親子飯店研究室'}</a></div>`:'')+
  (page==='saved'||choices.length<3?'':`<div class="filter scroll" role="group" aria-label="篩選">${choices.map(v=>`<button class="${v===filter?'active':''}" aria-pressed="${v===filter}" onclick="selectAge('${v}')">${v}</button>`).join('')}</div>`)+
  (ids.length?`<div class="grid">${shown.map(card).join('')}</div>`:page!=='saved'?`<p class="empty">還沒有符合設定的內容。可調整上方年齡或查看<a href="#guide">分齡指南</a>。</p>`:`<div class="empty"><b>還沒有收藏</b><p>點卡片上的愛心，就能把喜歡的內容留在這裡。</p><a class="primary" href="#home">看看今日靈感</a></div>`)+
@@ -141,7 +157,7 @@ function render(){
  const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home():home()):inner()
  $('main').innerHTML=(daily?Family.controls():'')+body
  if(daily){
- Family.bind(()=>{filter='全部';render()})
+ Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
  daily.bind(page)
  }
 }

@@ -25,3 +25,14 @@ for(let city=-1;city<22;city++){
  }
 }
 console.log('OK family, policy links, regional hotels, weekend expiry and health')
+
+for(const [a,code,age] of [[11,'m10','10 個月'],[12,'m11','11 個月'],[13,'m12','12 個月'],[18,'pre6','6 歲（學前）'],[19,'school6','6 歲（小學）']]){
+ const c={localStorage:{getItem:()=>JSON.stringify({a})},card:String}
+ const {items,guide,home,health}=vm.runInNewContext(src+'\n;({items:entries.filter(e=>e[0]!=="親子飯店"&&Family.accepts(e)),guide:Daily.view("guide"),home:Daily.home(),health:Daily.view("health")})',c)
+ assert.equal(items.length,5)
+ assert(items.every(e=>e[1]===age&&e[4].length===3&&new URL(e[5]).protocol==='https:'))
+ for(const html of [home,health,guide.split('<details>')[0]])assert(html.includes('href="#'+code+'"'),code)
+}
+const pair=vm.runInNewContext(src+'\n;entries.filter(e=>e[0]!=="親子飯店"&&Family.accepts(e))',{localStorage:{getItem:()=>JSON.stringify({a:12,b:19})}})
+assert.deepEqual([...new Set(pair.map(e=>e[1]))].sort(),['11 個月','6 歲（小學）','兩寶一起'].sort())
+console.log('OK stage guides, selected ages, pair and health links')

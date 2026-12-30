@@ -250,6 +250,21 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html
 - https://newpopstrategy.ndc.gov.tw/Content_List.aspx?n=037B62BDF209AD6D
 
+## 2026-12-30｜周歲與入學前後
+
+- [CDC 9 個月](https://www.cdc.gov/act-early/milestones/9-months.html)
+- [CDC 1 歲](https://www.cdc.gov/act-early/milestones/1-year.html)
+- [CDC 噎食預防](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)
+- [CDC 未滿周歲飲食限制](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)
+- [NHS 分離焦慮](https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/)
+- [國健署兒童發展篩檢](https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858)
+- [臺北市小一入學準備](https://www.bjps.tp.edu.tw/p/406-1000-3101%2Cr13.php?Lang=zh-tw)
+- [CDC 6～8 歲教養](https://stacks.cdc.gov/view/cdc/155268/cdc_155268_DS1.pdf#page=1)
+- [CDC 睡眠時數與習慣](https://www.cdc.gov/sleep/about/index.html)
+- [美國兒科學會 上學焦慮及就醫](https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/School-Avoidance.aspx)
+
+10、11 個月為兩個觀察時點之間的編輯選題。遊戲、對話和家庭作息範例為本站撰寫。
+
 ## 2026-12-30 地方育兒福利
 
 下列 54 項含增修的生育給付、臨托自付額和服務。地方頁無法讀取時，採政府彙整頁或註明補充依據。嘉義縣市期限另參考非官方整理，仍待戶政確認。未核實每月加碼不代表當地沒有福利。中央托育入口與送件時間 [來源 1](<https://www.gov.tw/News_Content_26_877023>) [來源 2](<https://www.gov.tw/News_Content_2_745216>)。臺東私托費率差異 [來源 1](<https://ttbaby.taitung.gov.tw/articles/28/>) [來源 2](<https://ttbaby.taitung.gov.tw/faq/>)。
