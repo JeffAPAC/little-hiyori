@@ -98,3 +98,7 @@ app.js 的 reports() 同時用於分齡首頁與一般首頁，出刊時兩種�
 ## 2026-12-30｜週末、地圖、查價與網站成效
 
 首批 37 筆活動（含一檔跨週展覽）、26 個親子館、3 個閱讀空間、9 款商品。先看 OPERATIONS.md，持續查核日期與庫存。app.js 的 cardSlugs 保留固定連結，37 則育兒卡、50 間飯店及新工具均可分享。Google Search Console 的 https://kidlabtw.com/ 資源 sitemap.xml 提交成功，首次檢視搜尋成效仍在處理。Cloudflare 採手動安裝，勿開雙重注入。
+
+## 2026-12-30｜松山區小一入學
+
+松山篩選為 data-area="4"，直達 schools.html#songshan。主表、春季明細、最後設籍日及 CSV 已更新。人口與出生資料仍限原三區，不套用至松山。

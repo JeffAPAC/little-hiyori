@@ -1,7 +1,7 @@
 // 各表保留完整原始值，篩選只影響畫面。兒童資料不寫入網址或儲存空間。
 ;(() => {
  const el=id=>document.getElementById(id)
- const names=['南港','內湖','汐止']
+ const names=['南港','內湖','汐止','松山']
  const rows=id=>Array.from(el(id).rows).slice(1)
  const counts=rows('residents').map(row=>Array.from(row.cells).slice(3).map(c=>Number(c.textContent.replaceAll(',',''))))
  const cohort=(i,area)=>(counts[i][area]+2*counts[i+1][area])/3
@@ -10,12 +10,16 @@
  function update(){
   const yr=Number(el('year').value)
   const ratio=(100+Number(el('demand').value))/(100+Number(el('seats').value))
-  const results=names.flatMap((name,i)=>show(i)?[name+' '+(100*cohort(yr-2026,i)/cohort(0,i)*ratio).toFixed(1)]:[])
+  const results=names.slice(0,3).flatMap((name,i)=>show(i)?[name+' '+(100*cohort(yr-2026,i)/cohort(0,i)*ratio).toFixed(1)]:[])
   el('result').textContent=yr+' 年相對入學壓力　'+results.join('　')
   rows('population').forEach((row,i)=>row.classList.toggle('chosen',i+2026===yr))
  }
  function filter(area){
   active=area
+  el('songshanNote').hidden=!show(3)
+  el('lakeNote').hidden=!show(1)
+  for(const id of ['births','forecast'])el(id).hidden=area===4
+  el('scopeNote').hidden=area!==0&&area!==4
   document.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.area)===area)))
   for(const id of ['outlook','schools']){
    for(const row of rows(id))row.hidden=!!area&&!row.cells[0].textContent.startsWith(names[area-1])
@@ -25,7 +29,7 @@
   el('predicted').textContent=schools.join('、')
   el('dates').hidden=area===3
   el('qing').hidden=!show(2)
-  rows('cutoffs').forEach((row,i)=>row.hidden=!show(i))
+  rows('cutoffs').forEach((row,i)=>row.hidden=!show([0,1,3][i]))
   rows('birthIndex').forEach((row,i)=>row.hidden=!show(i))
   for(const id of ['birthTable','population','residents']){
    for(const row of el(id).rows)Array.from(row.cells).slice(-3).forEach((cell,i)=>cell.hidden=!show(i))
@@ -33,6 +37,7 @@
   document.querySelectorAll('#births svg g').forEach((g,i)=>g.style.display=show(i)?'':'none')
   document.querySelectorAll('#births > b').forEach((b,i)=>b.hidden=!show(i))
   update()
+  if(el('byear').value&&el('period').value)entry()
  }
  function entry(){
   const y=el('byear').value,p=el('period').value
@@ -41,7 +46,10 @@
   const yr=Number(y)+6+Number(p)
   target.textContent='預計 '+yr+' 年 9 月入學（'+(yr-1911)+' 學年度）。'
   const link=document.createElement('a')
-  if(yr>=2027&&yr<=2031){
+  if(active===4&&yr>=2027){
+   if(yr!==2027){target.append('松山區目前只提供 116 學年預測。');return}
+   link.href='#history';link.textContent='看松山區預測 ↑'
+  }else if(yr>=2027&&yr<=2031){
    el('year').value=String(yr)
    update()
    link.href='#forecast';link.textContent='看這一年的推估 ↓'
@@ -55,7 +63,7 @@
  for(const id of ['byear','period'])el(id).onchange=entry
  for(const id of ['year','seats','demand'])el(id).onchange=update
  document.querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>filter(Number(b.dataset.area)))
- filter(0)
+ filter(location.hash==='#songshan'?4:0)
  function openAnchor(){
   const target=el(location.hash.slice(1))
   const panel=target?.closest('details')

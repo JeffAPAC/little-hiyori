@@ -478,3 +478,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - https://shop.cosmed.com.tw/SalePage/Index/11079122
 - https://developers.line.biz/en/docs/line-login/using-line-url-scheme/
 - https://developers.cloudflare.com/web-analytics/
+
+## 2026-12-30｜松山區小一入學
+
+[臺北市教育局名冊](https://www.doe.gov.taipei/News_Content.aspx?n=598EE3B9B4BAC9CD&s=7472A783D2FDD6F7&sms=DDAA880EFAADF5F3) 核對松山區 8 校。[113 學年](https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf)、[114 學年](https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&fId=80)、[115 學年](https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e)分發表中，敦化三年需審查，民生前兩年列入但免審，其餘六校三年未列。

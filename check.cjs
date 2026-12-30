@@ -112,11 +112,12 @@ console.log('OK',welfareCards.length,'local welfare cards')
  new vm.Script(read('schools.js'))
  for(const file of ['index.html','app.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
- assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,16)
+ assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,17)
  const table=id=>page.split('<table id="'+id+'"')[1].split('</table>')[0].split('<tr>').slice(2)
- assert.equal(table('schools').length,11)
+ assert.equal(table('schools').length,19)
  const outlook=table('outlook')
- assert.equal(outlook.length,11)
+ assert.equal(outlook.length,19)
+ assert.deepEqual(outlook.filter(r=>r.includes('松山｜')).map(r=>r.split('</small>')[1].split('</th>')[0]),['敦化國小','民生國小','松山國小','西松國小','民權國小','民族國小','三民國小','健康國小'])
  assert(page.includes('116 <span>預測</span>'))
  table('schools').forEach((row,i)=>{
   const original=row.split('</td>')[0].split('｜</small>')[1].replace('（國小部）','')
@@ -137,7 +138,7 @@ console.log('OK',welfareCards.length,'local welfare cards')
   const weighted=i=>residents[i][j]+2*residents[i+1][j]
   index.forEach((r,i)=>assert.equal(r[j],Number((100*weighted(i)/weighted(0)).toFixed(1))))
  }
- console.log('OK schools: 11 schools, 16 sources, 18 cohort indices')
+ console.log('OK schools: 19 schools, 17 sources, 18 cohort indices')
 }
 
 const discovery=require('./discovery.json')
