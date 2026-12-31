@@ -117,25 +117,26 @@ console.log('OK',welfareCards.length,'local welfare cards')
  new vm.Script(read('schools.js'))
  for(const file of ['index.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
- assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,32)
+ assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,36)
  const table=id=>page.split('<table id="'+id+'"')[1].split('</table>')[0].split('<tr>').slice(2)
- assert.equal(table('schools').length,52)
+ assert.equal(table('schools').length,90)
  const outlook=table('outlook')
- assert.equal(outlook.length,52)
+ assert.equal(outlook.length,90)
  assert.deepEqual(outlook.filter(r=>r.includes('松山｜')).map(r=>r.split('</small>')[1].split('</th>')[0]),['敦化國小','民生國小','松山國小','西松國小','民權國小','民族國小','三民國小','健康國小'])
  assert(page.includes('116 <span>預測</span>'))
  // Independent transcript of school columns in sources 01–06 and 27–29. Never use transfer destinations.
  const spring=[
-  ['東新 潭美 敦化 白雲 青山 胡適 博嘉 積穗','南港 內湖 明湖 民生 興德 志清'],
-  ['東新 潭美 敦化 白雲 青山 博嘉 積穗','胡適 麗山 民生 景美'],
-  ['東新 潭美 敦化 白雲 青山 博嘉','內湖 麗湖 麗山 明湖 景美']
+  ['東新 潭美 敦化 白雲 青山 胡適 博嘉 積穗 碧華 集美 溪山 文昌','南港 內湖 明湖 民生 興德 志清 士東 雨農 天母'],
+  ['東新 潭美 敦化 白雲 青山 博嘉 積穗 溪山 文昌','胡適 麗山 民生 景美 雨農 天母'],
+  ['東新 潭美 敦化 白雲 青山 博嘉','內湖 麗湖 麗山 明湖 景美 溪山 文昌 天母']
  ]
- const audited=['東新 胡適 南港','潭美 明湖 西湖 麗山 麗湖 內湖','白雲 青山','敦化 民生 松山 西松 民權 民族 三民 健康','博嘉 景美 興德 志清 武功 溪口 興隆 景興 木柵 永建 實踐 指南 明道 萬芳 力行 萬興 萬福 興華 辛亥','積穗 中和 光復 復興 景新 錦和 秀山 興南 自強','永和 永平 秀朗 網溪 頂溪']
- const names=audited.flatMap((group,i)=>group.split(' ').map(n=>['南港','內湖','汐止','松山','文山','中和','永和'][i]+'｜'+n+(n==='青山'?'國中小（國小部）':['博嘉','指南'].includes(n)?'實小':'國小')))
+ const audited=['東新 胡適 南港','潭美 明湖 西湖 麗山 麗湖 內湖','白雲 青山','敦化 民生 松山 西松 民權 民族 三民 健康','博嘉 景美 興德 志清 武功 溪口 興隆 景興 木柵 永建 實踐 指南 明道 萬芳 力行 萬興 萬福 興華 辛亥','積穗 中和 光復 復興 景新 錦和 秀山 興南 自強','永和 永平 秀朗 網溪 頂溪','碧華 集美 三重 二重 三光 五華 光興 光榮 厚德 修德 正義 永福 重陽 興穀','蘆洲 鷺江 仁愛 忠義 成功','溪山 文昌 天母 雨農 士東 士林 福林 陽明山 社子 雨聲 富安 劍潭 平等 百齡 雙溪 葫蘆 芝山 蘭雅 三玉']
+ const names=audited.flatMap((group,i)=>group.split(' ').map(n=>['南港','內湖','汐止','松山','文山','中和','永和','三重','蘆洲','士林'][i]+'｜'+n+(n==='青山'?'國中小（國小部）':['博嘉','指南','溪山'].includes(n)?'實小':'國小')))
  const plain=r=>r.split('</td>')[0].replace(/<[^>]*>/g,'')
  assert.deepEqual(table('schools').map(plain),names)
  assert.deepEqual(table('cutoffs').map(r=>r.split('</td>').slice(0,4).map(plain)),[
-  ['東新','2021/10/04','2019/04/02','2026/01/09'],['潭美','2021/08/24＊','2018/10/25','2020/01/20'],['敦化','2018/10/18','2020/11/11','2023/05/22'],['博嘉實小','2022/01/26','2024/05/07','2026/03/19']
+  ['東新','2021/10/04','2019/04/02','2026/01/09'],['潭美','2021/08/24＊','2018/10/25','2020/01/20'],['敦化','2018/10/18','2020/11/11','2023/05/22'],['博嘉實小','2022/01/26','2024/05/07','2026/03/19'],
+  ['溪山實小','2023/12/18','2024/09/24','免審查'],['文昌','2018/04/26','2025/02/17','免審查']
  ])
  assert(page.includes('114、115 學年國一額滿狀態待查')&&page.includes('可收 93 人'))
  table('schools').forEach((row,i)=>{
@@ -173,12 +174,20 @@ console.log('OK',welfareCards.length,'local welfare cards')
  assert(code.includes('[2136,1848,1692]')&&page.includes('data-area="5"'))
  assert(code.includes('[2755,2457,2218]')&&code.includes('[1260,1081,994]'))
  assert(page.includes('data-area="6"')&&page.includes('data-area="7"'))
- const region=['南港','內湖','汐止','松山','文山','中和','永和']
+ const extraBirths=[[1488,1312,1181],[2136,1848,1692],[2755,2457,2218],[1260,1081,994],[2645,2467,2251],[1529,1433,1308],[2287,2009,1813]]
+ const birthIndices=extraBirths.map(([a,b,c])=>100*(b+2*c)/(a+2*b))
+ assert.deepEqual(birthIndices.slice(-3).map(n=>n.toFixed(1)),['92.0','92.1','89.4'])
+ for(const [i,id] of ['sanchong','luzhou','shilin'].entries()){
+  assert(code.includes(JSON.stringify(extraBirths[i+4])))
+  assert(page.includes('data-area="'+(i+8)+'"')&&code.includes("'"+id+"'"))
+  for(const suffix of ['','Birth','Note'])assert(page.includes('id="'+id+suffix+'"'))
+ }
+ const region=['南港','內湖','汐止','松山','文山','中和','永和','三重','蘆洲','士林']
  table('schools').forEach((row,i)=>{
   const j=region.indexOf(names[i].split('｜')[0])
   const hist=Array.from(row.matchAll(/<span[^>]*>([^<]+)<\/span>/g),m=>m[1])
   const status=outlook[i].split('<td>')[3].split('</td>')[0]
-  const birth=j===6?100*(1081+2*994)/(1260+2*1081):j===5?100*(2457+2*2218)/(2755+2*2457):j===4?100*(1848+2*1692)/(2136+2*1848):j===3?100*(1312+2*1181)/(1488+2*1312):byArea[j][1]
+  const birth=j>=3?birthIndices[j-3]:byArea[j][1]
   const result=predict(hist,status,birth,index[1][j])
   assert(outlook[i].includes('>'+result.answer+'</b>'),names[i])
   assert.equal(result.answer,['東新','潭美','青山','白雲','敦化','博嘉'].includes(names[i].split('｜')[1].slice(0,2))?'會滿':'不會滿')
@@ -190,7 +199,7 @@ console.log('OK',welfareCards.length,'local welfare cards')
  assert.equal(predict(['未列','未列','未列'],'解除',89.5,94.4,0,20).answer,'會滿')
  assert.equal(predict(['待查','未列','額滿'],'額滿',90,91),null)
  assert.equal(predict(sample,'額滿',NaN,91),null)
- console.log('OK schools: 52 schools, 32 sources, 18 cohort indices')
+ console.log('OK schools: 90 schools, 36 sources, 18 cohort indices')
 }
 
 const discovery=require('./discovery.json')

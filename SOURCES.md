@@ -719,3 +719,16 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [台中市回收結果](https://www.taichung.gov.tw/8868/8872/9962/3190454)
 - [食藥署年報 8 月 21 日](https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=49817&id=f638983834843009961&type=2#page=185)
 - [食藥署年報 6 月 15 日](https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=43289&id=f638193369141264370&type=2#page=57)
+
+## 2026-12-31｜三重、蘆洲、士林小一額滿預測
+
+2026/12/31 查核。沿用 schools.html 來源 01～03、17、27～29，增補 33～36。按學校所在地統計市立國小，排除私校、改分發去處。未列不代表仍有名額。
+
+- 三重 14 校。113 學年碧華、集美預核額滿，114、115 未列。蘆洲 5 校均未列。新北 113、114 使用預核名單，115 使用新生額滿名單。
+- 士林 19 校。溪山實小與文昌前兩屆需審查，113、114 最後設籍日分別為溪山 2023/12/18、2024/09/24，文昌 2018/04/26、2025/02/17。115 兩校均轉為免審查。天母三屆、雨農前兩屆、士東 113 學年額滿免審查。北市 115 名單含 10/15 異動。
+- 108～110 年出生登記依序為三重 2,645、2,467、2,251 人，蘆洲 1,529、1,433、1,308 人，士林 2,287、2,009、1,813 人。116 相對 115 出生指數依序為 92.0、92.1、89.4。採既有跨年加權，套用門檻時使用未四捨五入數值。未納入遷入、班額及跨區選校，38 校均未達額滿預測門檻。
+
+- 33 [新北市三重分區｜三重、蘆洲市立國小名冊](<https://sec.ntpc.edu.tw/p/412-1004-983.php>)
+- 34 [三重區公所｜113 年人口結構分析](<https://www.sanchong.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202507031138130.pdf&filedisplay=113%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf&flag=doc>)
+- 35 [蘆洲區公所｜111 年人口結構分析表六](<https://www.luzhou.ntpc.gov.tw/userfiles/3081300/files/%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80111%E5%B9%B4%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf#page=16>)
+- 36 [士林區｜歷年人口與出生統計表](<https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=6Ieq54S25aKe5Yqg546H57WQ6Zui5ama546HLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI3L3JlbGZpbGUvMjExNDEvMzQwMjIwNy9jZjcyMzViZi04NDEyLTQ0ZTMtOTU0Yi0yYTA2YzIxMmNlNmEucGRm#page=1>)
