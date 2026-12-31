@@ -542,3 +542,9 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 [113](https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf#page=1)、[114](https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&fId=80#page=1)、[115](https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e#page=1) 額滿校欄逐年比對。博嘉實小三年皆需審查，最後設籍日為 2022/01/26、2024/05/07、2026/03/19。113 興德、志清免審，114、115 景美免審。未列不等於有名額。
 
 [文山戶政出生統計](https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=5paH5bGx5Y2AODctMTE05bm06ZmE5ZyW6KGo57Wx6KiILnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI0L3JlbGZpbGUvMC8yNjc1OC8yMDljMzNlMy1jZWYwLTQ5YjYtOWQyZi05ODExNGE3MjBjZmUucGRm#page=3) 第 3 頁，108～110 年依序為 2,136、1,848、1,692 人。116 學年出生指數為 (1848 + 2 × 1692) ÷ (2136 + 2 × 1848) × 100，約 89.7。缺同口徑設籍序列，沿用出生數模型，僅博嘉實小達 85 門檻。
+
+## 2026-12-31｜雙北親子餐廳編輯推薦
+
+沿用本日逐店查核連結。另核對[媽妳講設施與時段](https://moneyjump.com.tw/facilities)及[停車及入場規定](https://moneyjump.com.tw/faq)。以兩名成人、一名 5 歲及一名未滿 1 歲孩子估算，平日 (300 × 2 + 200) × 1.1 = 880 元、假日 (500 × 2 + 200) × 1.1 = 1,320 元，不含停車和超出低消的點餐。
+
+遊具與照顧動線依前節分店資料。淘憩時光低消、文瀾小學堂入場費仍須問店家。星等由編輯依公開資料判斷兩種年齡同遊的便利性，並未採用網路星等或自行訪店。
