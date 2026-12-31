@@ -665,3 +665,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-31｜搜尋與社群分享
 
 首頁、活動、補助、入學、餐廳、出遊與查價摘要取自本站對應頁面及 discovery.json。主題圖沿用本站 picnic-1200.jpg 插畫，品牌圖依 favicon.svg 輸出。未增加新的政策、價格、場次或親訪宣稱。
+
+## 2026-12-31｜小日和品牌社群
+
+已核對品牌公開檔案與顯示名稱。[Instagram](https://www.instagram.com/kidlabtw/)、[Threads](https://www.threads.com/@kidlabtw)、[Facebook](https://www.facebook.com/kidlabtw/)。

@@ -334,3 +334,11 @@ console.log('OK policy watch',tracked.length)
  }
  console.log('OK sitemap, unique titles, public share targets and JSON-LD',urls.length)
 }
+
+{
+ const home=read('index.html')
+ const org=JSON.parse(home.split('application/ld+json">')[1].split('</script>')[0])['@graph'].find(entry=>entry['@type']==='Organization')
+ assert.deepEqual(org.sameAs,["https://www.instagram.com/kidlabtw/","https://www.threads.com/@kidlabtw","https://www.facebook.com/kidlabtw/"])
+ for(const url of org.sameAs)assert(home.includes('href="'+url+'"'),url)
+ console.log('OK official profile links')
+}
