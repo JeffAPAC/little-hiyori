@@ -140,3 +140,7 @@ restaurants.html 目前收錄 8 間。保留原有 7 間的分享網址，新增
 ## 2026-12-31｜文山區小一額滿預測
 
 [文山區](schools.html#wenshan) 使用 data-area="5"。兩表順序一致，博嘉、指南保留實小校名。文山採出生指數 89.7，未套用其他區設籍資料。更新年度時同步檢查設籍日、CSV 與 check.cjs。
+
+## 2026-12-31｜雙北親子餐廳編輯推薦
+
+restaurants.html 的選店清單、餐廳卡片和 ItemList 依編輯推薦順序排列。調整星等要一起核對 check.cjs 內的 approved 與 scores、可讀文字、星星填色和推薦理由，維持既有 8 個分享 ID。
