@@ -278,3 +278,11 @@ for(const path of fs.readdirSync('.').filter(x=>x.endsWith('.html'))){
  assert.equal((s.match(/src="site-nav\.js\?v=2"/g)||[]).length,1,path)
  assert(!s.includes('<nav class="tabbar"'),path)
 }
+
+const policyWatch=policyPage.split('<section id="watch">')[1].split('</section>')[0]
+assert(policyPage.includes('href="#watch"'))
+const tracked=policyWatch.match(/<article[^>]*>[\s\S]*?<\/article>/g)
+assert(tracked.length>=9)
+for(const item of tracked)assert(/href="https:\/\/[^/]+\.gov\.tw\//.test(item),item)
+assert.deepEqual([...policyWatch.matchAll(/<time datetime="([\d-]+)"/g)].map(m=>m[1]),['2027-02-02','2027-02-02','2027-02-09'])
+console.log('OK policy watch',tracked.length)
