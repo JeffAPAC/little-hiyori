@@ -669,3 +669,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-31｜小日和品牌社群
 
 已核對品牌公開檔案與顯示名稱。[Instagram](https://www.instagram.com/kidlabtw/)、[Threads](https://www.threads.com/@kidlabtw)、[Facebook](https://www.facebook.com/kidlabtw/)。
+
+## 2026-12-31｜首頁版面穩定度
+
+依 index.html、app.js 與本機 Chromium 測試調整初始排版。測試延後 app.js 載入，檢查 360、390 及 1366 像素寬度。無新增外部資料。
