@@ -661,3 +661,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - [ny27-068](events.html#ny27-068) 金門縣金城鎮 金城元旦升旗暨全民健走 [金門縣政府](<https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=5D9C79E42DE9A811&sms=BF7D6D478B935644>)
 - [ny27-069](events.html#ny27-069) 連江縣南竿鄉 馬祖跨年晚會 [南竿鄉公所、馬祖日報](<https://www.nankan.gov.tw/Chhtml/Detail/2221?mcid=114690>) [補充](<https://www.matsu-news.gov.tw/news/article/247290>)
 - [ny27-070](events.html#ny27-070) 連江縣南竿鄉 南竿元旦升旗暨健行 [媒體・馬祖日報](<https://www.matsu-news.gov.tw/news/article/247292>)
+
+## 2026-12-31｜搜尋與社群分享
+
+首頁、活動、補助、入學、餐廳、出遊與查價摘要取自本站對應頁面及 discovery.json。主題圖沿用本站 picnic-1200.jpg 插畫，品牌圖依 favicon.svg 輸出。未增加新的政策、價格、場次或親訪宣稱。

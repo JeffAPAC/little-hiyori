@@ -312,3 +312,25 @@ console.log('OK policy watch',tracked.length)
  new vm.Script(page.split('<script>')[1].split('</script>')[0])
  console.log('OK national events',cities.length,'cities',districts.size,'districts',ids.size,'records')
 }
+
+{
+ const urls=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1])
+ const titles=new Set()
+ for(const url of urls){
+  const path=new URL(url).pathname.slice(1)||'index.html'
+  const html=read(path)
+  assert(html.includes('rel="canonical" href="'+url+'"'),path)
+  assert(html.includes('property="og:url" content="'+url+'"'),path)
+  const title=html.match(/<title>([^<]+)<\/title>/)[1]
+  assert(!titles.has(title),title)
+  titles.add(title)
+  for(const entry of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(entry[1])
+  if(!html.includes('class="kidlab-related"'))continue
+  const image=html.match(/property="og:image" content="https:\/\/kidlabtw.com\/([^"]+)"/)[1]
+  assert(fs.existsSync(image),image)
+  const link=html.match(/class="kidlab-line"[^>]+href="([^"]+)"/)[1]
+  assert.equal(new URL(link).searchParams.get('text').split('\n').pop(),url,path)
+  assert(html.includes('data-copy="'+url+'"') && html.includes('src="share.js?v=1"'),path)
+ }
+ console.log('OK sitemap, unique titles, public share targets and JSON-LD',urls.length)
+}

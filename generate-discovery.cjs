@@ -1,9 +1,67 @@
+const previews={
+  "weekend": {
+    "name": "雙北週末親子活動",
+    "title": "台北、新北週末親子活動｜免費場次、展覽與故事時間｜小日和",
+    "desc": "選擇本週末或下週末，依台北市、新北市和活動類型查場次。可篩選確認免費的活動，並查看日期、地點及主辦單位公告。",
+    "alt": "雙北週末親子活動｜本週末去哪玩？ 雙北場次・免費活動篩選",
+    "links": [
+      [
+        "family-map",
+        "雙北親子館地圖"
+      ],
+      [
+        "events",
+        "全台大型活動"
+      ]
+    ]
+  },
+  "family-map": {
+    "name": "雙北親子館地圖",
+    "title": "雙北免費親子館與室內景點地圖｜雨天去哪玩｜小日和",
+    "desc": "依台北、新北行政區找親子館和室內景點，查場館地址、入館規則、預約入口和交通路線。出發前請向場館確認適用年齡與名額。",
+    "alt": "雙北親子館地圖｜下雨天也能玩 雙北室內景點・預約與路線",
+    "links": [
+      [
+        "weekend",
+        "雙北週末親子活動"
+      ],
+      [
+        "restaurants",
+        "雙北親子餐廳"
+      ]
+    ]
+  },
+  "baby-prices": {
+    "name": "尿布與濕巾比價",
+    "title": "尿布與濕巾比價｜每片單價、尺寸與每月花費試算｜小日和",
+    "desc": "依品牌、種類與尺寸比較尿布每片、濕巾每抽單價，用每天用量試算 30 天花費。查價紀錄附通路連結與日期，實際售價以賣場為準。",
+    "alt": "尿布與濕巾比價｜一片多少錢？ 比較單價・試算每月用量",
+    "links": [
+      [
+        "benefits",
+        "育兒補助試算"
+      ],
+      [
+        "weekly",
+        "育兒報導"
+      ]
+    ]
+  }
+}
+function pageExtras(slug,canonical){
+ const {name,title,desc,alt,links}=previews[slug]
+ const og={type:'website',locale:'zh_TW',site_name:'小日和｜親子研究室',title,description:desc,url:canonical,image:'https://kidlabtw.com/og-'+slug+'.jpg','image:width':1200,'image:height':630,'image:alt':alt}
+ const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'小日和',item:'https://kidlabtw.com/'},{'@type':'ListItem',position:2,name,item:canonical}]}
+ const tags='<title>'+title+'</title><meta name="description" content="'+desc+'">'+Object.entries(og).map(([k,v])=>'<meta property="og:'+k+'" content="'+v+'">').join('')+'<meta name="twitter:card" content="summary_large_image"><meta name="robots" content="index,follow,max-image-preview:large"><script type="application/ld+json">'+JSON.stringify(crumbs)+'</script><link rel="stylesheet" href="related.css?v=1">'
+ const share='<aside class="kidlab-related" aria-label="分享與延伸閱讀"><a class="kidlab-line" target="_blank" rel="noopener noreferrer" href="https://line.me/R/share?text='+encodeURIComponent(title+'\n'+canonical)+'">LINE 分享本頁</a><button type="button" data-copy="'+canonical+'">複製連結</button>'+links.map(([path,label])=>'<a href="'+path+'.html">'+label+' ↗</a>').join('')+'</aside>'
+ return {tags,share}
+}
 function generate(db){
  const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')
  const configs={
- events:['weekend','雙北週末親子活動','想看電影、聽故事，還是一起看展？選一個週末，找家附近的場次。','日期採台灣時間，已結束的場次自動收起。展覽只列週末可能參觀的日期，開館、名額與報名限制請先核對公告。'],
- places:['family-map','免費親子館與室內景點地圖','從住家附近找一個雨天去處。選擇場館後，可直接查看位置或規劃路線。','親子館以 0～6 歲親子自由探索為主，課程、材料或臨托可能另收費。新北原則上一名家長陪 1～2 名幼兒，實際場次及混齡限制請先問館方。'],
- goods:['baby-prices','尿布與濕巾價格簿','包裝不同，換算成每片、每抽就好比。輸入一天用量，看看一個月要花多少。','通路公開標價快照，未計運費、會員券或回饋。每款依相同通路與規格逐次記錄。售完保留歷史，不列入預設比較。請到原頁確認現價。']
+ events:['weekend','雙北週末親子活動',previews['weekend'].desc,'日期採台灣時間，已結束的場次自動收起。展覽只列週末可能參觀的日期，開館、名額與報名限制請先核對公告。'],
+ places:['family-map','免費親子館與室內景點地圖',previews['family-map'].desc,'親子館以 0～6 歲親子自由探索為主，課程、材料或臨托可能另收費。新北原則上一名家長陪 1～2 名幼兒，實際場次及混齡限制請先問館方。'],
+ goods:['baby-prices','尿布與濕巾價格簿',previews['baby-prices'].desc,'通路公開標價快照，未計運費、會員券或回饋。每款依相同通路與規格逐次記錄。售完保留歷史，不列入預設比較。請到原頁確認現價。']
  }
  const select=(name,label,values)=>'<label>'+label+'<select id="'+name+'">'+values.map(x=>'<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>').join('')+'</select></label>'
  const ext=(url,title)=>'<a target="_blank" rel="noreferrer" href="'+esc(url)+'">'+title+' ↗</a>'
@@ -30,8 +88,9 @@ function generate(db){
     '<div class="source">'+ext(x.url,goods?'查看商品':places?'官方資料':'活動公告')+'<span>'+(goods?date+(out?' · 已售完':''):events?x.free?'免費':'費用待確認':x.tel?'免費共玩':'室內共讀')+'</span></div><div class="share"></div></article>'
   }).join('\n')
   const canonical='https://kidlabtw.com/'+slug+'.html'
+  const {tags,share}=pageExtras(slug,canonical)
   files[slug+'.html']=`<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title}｜小日和・親子研究室</title><meta name="description" content="${desc}"><meta property="og:title" content="${title}｜小日和"><meta property="og:description" content="${desc}"><meta property="og:url" content="${canonical}"><link rel="canonical" href="${canonical}"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="find.css?v=1"></head>
+${tags}<link rel="canonical" href="${canonical}"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="find.css?v=1"></head>
 <body data-page="${kind}"><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=3"></script>
 <main><div class="hero"><small>親子研究室　／　${goods?'日常採買':'週末出門'}</small><h1>${title}</h1><p>${desc}</p></div>
 ${events?'<p><a href="events.html">全台大型活動｜依縣市、行政區和日期查詢 →</a></p>':''}<form id="filters">${inputs}<button type="reset">重設</button></form>
@@ -40,7 +99,7 @@ ${places?'<details><summary>查看入館規則與預約</summary>'+[...db.rules,
 ${goods?'<p><a href="index.html#compare">有折扣或運費？自己比較兩筆實付價 →</a></p>':''}
 <p id="total" role="status"></p><p id="empty" hidden>沒有符合的項目。試試重設條件。${events?'<a href="family-map.html">或找常設室內景點 →</a>':''}</p>
 <div class="list">${cards}</div>
-<footer>編輯查核 ${db.checked} · 精選收錄，出發或購買前請確認原頁。<br><a href="index.html">回首頁</a>　<a href="weekly.html">育兒報導</a></footer></main>
+${share}<footer>編輯查核 ${db.checked} · 精選收錄，出發或購買前請確認原頁。<br><a href="index.html">回首頁</a>　<a href="weekly.html">育兒報導</a></footer></main>
 <script src="share.js?v=1"></script><script src="find.js?v=1"></script></body></html>`
  }
  return files
