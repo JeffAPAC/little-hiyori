@@ -136,3 +136,7 @@ site-nav.js v2 共用選單使用 Shadow DOM 隔離各頁樣式。app.js v018 �
 ## 2026-12-31｜親子餐廳遊戲空間複查
 
 restaurants.html 目前收錄 8 間。保留原有 7 間的分享網址，新增 #cozy。已移除的 #ricebar、#second、#bellini 不分配給其他分店。更新時同步選店清單、設施標籤、卡片、ItemList、摘要與來源。
+
+## 2026-12-31｜文山區小一額滿預測
+
+[文山區](schools.html#wenshan) 使用 data-area="5"。兩表順序一致，博嘉、指南保留實小校名。文山採出生指數 89.7，未套用其他區設籍資料。更新年度時同步檢查設籍日、CSV 與 check.cjs。

@@ -34,7 +34,7 @@
 @media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .matrix td small{display:block}}
 @media(max-width:650px){
  .report{padding-top:18px;--gutter:12px}.report section{padding:18px 12px}.report h3{font-size:17px}
- #areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+ #areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
  #areas button{padding-inline:2px;font-size:14px}
  .links{grid-template-columns:1fr}.links a{padding:10px 0}
  .report table{font-size:13px}.report th,.report td{padding:7px 4px}

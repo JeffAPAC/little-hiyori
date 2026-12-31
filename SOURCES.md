@@ -534,3 +534,11 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - Pino Pizza（#pino）天母 · B1 兒童遊戲室。[餐點與低消](https://shotfunlady.com/pino-pizza/)、[親子動線](https://tinyhumanonboard.com/pizzapino/)
 
 先前列出的[時時香汐止遠雄店](https://www.myfunnow.com/zh-tw/branches/3391018607246)、[貳樓南港車站店](https://romyfunmap.com/taipei/family-restaurants/second-floor-nangang/)與 [BELLINI 南港潤泰店](https://yenbaby.com/bellini/) 僅能確認親子用餐服務，缺少專屬遊戲空間佐證，已移出清單。
+
+## 2026-12-31｜文山區小一額滿預測
+
+[教育局名冊](https://www.doe.gov.taipei/News_Content.aspx?n=598EE3B9B4BAC9CD&s=7472A783D2FDD6F7&sms=DDAA880EFAADF5F3) 核對文山區 19 所市立國小。[國立政大實小](https://www.es.nccu.edu.tw/archives/26919) 另依校方招生程序，與私校均不納入市立分發模型。
+
+[113](https://www.cups.tp.edu.tw/uploads/1740384204906ldnyXh9c.pdf#page=1)、[114](https://tpenroll.tp.edu.tw/Home/DownloadFileInHome?Type=1&fId=80#page=1)、[115](https://newstd.tp.edu.tw/GetAttachment.action?attach=c9424f58-3f60-432f-a1fd-c409a03cc23e#page=1) 額滿校欄逐年比對。博嘉實小三年皆需審查，最後設籍日為 2022/01/26、2024/05/07、2026/03/19。113 興德、志清免審，114、115 景美免審。未列不等於有名額。
+
+[文山戶政出生統計](https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=5paH5bGx5Y2AODctMTE05bm06ZmE5ZyW6KGo57Wx6KiILnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI0L3JlbGZpbGUvMC8yNjc1OC8yMDljMzNlMy1jZWYwLTQ5YjYtOWQyZi05ODExNGE3MjBjZmUucGRm#page=3) 第 3 頁，108～110 年依序為 2,136、1,848、1,692 人。116 學年出生指數為 (1848 + 2 × 1692) ÷ (2136 + 2 × 1848) × 100，約 89.7。缺同口徑設籍序列，沿用出生數模型，僅博嘉實小達 85 門檻。
