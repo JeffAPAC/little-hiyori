@@ -732,3 +732,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - 34 [三重區公所｜113 年人口結構分析](<https://www.sanchong.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202507031138130.pdf&filedisplay=113%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E9%87%8D%E5%8D%80%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf&flag=doc>)
 - 35 [蘆洲區公所｜111 年人口結構分析表六](<https://www.luzhou.ntpc.gov.tw/userfiles/3081300/files/%E6%96%B0%E5%8C%97%E5%B8%82%E8%98%86%E6%B4%B2%E5%8D%80111%E5%B9%B4%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf#page=16>)
 - 36 [士林區｜歷年人口與出生統計表](<https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=6Ieq54S25aKe5Yqg546H57WQ6Zui5ama546HLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDI3L3JlbGZpbGUvMjExNDEvMzQwMjIwNy9jZjcyMzViZi04NDEyLTQ0ZTMtOTU0Yi0yYTA2YzIxMmNlNmEucGRm#page=1>)
+
+## 2026-12-31｜家長許願池
+
+操作例句由編輯撰寫，點選後帶入輸入框，不預先建立家長投稿或支持數。已公開留言為讀者意見，不能視為政策或商家資訊來源。技術參考 [Cloudflare D1](https://developers.cloudflare.com/d1/get-started/) 及 [D1 配額](https://developers.cloudflare.com/d1/platform/pricing/)。
