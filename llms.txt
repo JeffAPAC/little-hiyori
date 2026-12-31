@@ -4,7 +4,7 @@
 
 ## 主要頁面
 
-- [學區與入學預測](https://kidlabtw.com/schools.html)：南港、內湖、汐止、松山、文山共 38 校的 113–115 學年度國小額滿紀錄與 116 學年度預測。文山區 19 所市立國小可由 https://kidlabtw.com/schools.html#wenshan 查詢。長期人口推估涵蓋南港、內湖、汐止。非即時缺額或錄取率。
+- [學區與入學預測](https://kidlabtw.com/schools.html)：南港、內湖、汐止、松山、文山、中和、永和共 52 校的 113–115 學年度國小額滿紀錄與 116 學年度預測。文山區 19 所市立國小可由 https://kidlabtw.com/schools.html#wenshan 查詢。[中和 9 校](https://kidlabtw.com/schools.html#zhonghe)、[永和 5 校](https://kidlabtw.com/schools.html#yonghe) 按市立國小列出。長期人口推估涵蓋南港、內湖、汐止。非即時缺額或錄取率。
 
 - [首頁](https://kidlabtw.com/)：依年齡看的陪玩、情緒與成長提醒卡片
 - [親子飯店研究室](https://kidlabtw.com/hotels.html)：宜蘭、台北、新北、桃園、新竹、苗栗、台中共 50 間親子飯店篩選、三館比較與費用試算
