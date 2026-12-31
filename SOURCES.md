@@ -702,3 +702,20 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - 2023-11-09 海外回收｜美國｜肉桂蘋果果泥吸吸袋含鉛 [美國 FDA 回收資訊](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce)、[台灣食藥署](https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=00032591&mid=272)
 - 2021-06-08 海外回收｜美國｜第一階段米精的無機砷 [美國 FDA 回收資訊](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and)、[美國 FDA 穀物建議](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic)
 - 餵食與穀物指南 [美國 CDC 噎食指引](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)、[美國 CDC 飲食指引](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)、[美國 FDA 穀物建議](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic)
+
+### 2026-12-31｜品牌注意清單與後續處理
+
+原有 14 組再經 GPT-6.3 Astra 複核。依「品名＋複抽／回收改善計畫／停售」回查食藥署第 107–110 項及抽驗平台、桃園第 5、6、8 項、台中市與代理商公告。台北原抽樣與桃園另抽樣分列，不推定批次相同。消基會 40 件調查依監察院簡報第 6 頁補充官方查驗的範圍。
+
+以 Tractor Wheels 交叉查找美國 FDA 回收警示與台灣食藥署輸入查驗紀錄。另用 Gerber Oat Banana、Beech-Nut Single Grain 查食藥署年報。查無申請僅指當次回收產品，不排除個人攜入。
+
+- [美國 FDA 回收警示](https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-buy-or-serve-once-upon-farm-tractor-wheels-organic-toddler-soft-baked-bars)
+- [食藥署 12 月公告](https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=60629935&mid=272)
+- [食藥署第 107–110 項](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639172886374700592&type=4#page=4)
+- [食藥署複抽紀錄](https://www.fda.gov.tw/Testing/index.aspx?idx=15&keyword=%E5%AC%B0%E5%B9%BC%E5%85%92%E9%A3%9F%E5%93%81)
+- [監察院調查第 6 頁](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/72758#page=6)
+- [桃園 1 月抽驗第 5、6、8 項](https://food-safetyws.tycg.gov.tw/Download.ashx?n=5qGD5ZyS5biC5pS%2F5bqc6KGb55Sf5bGAMTE15bm0MeaciOS7vemjn%2BWTgeaKvemply3kuI3lkIjmoLzlkI3llq4ucGRm&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzEwMTQ1LzYxNDMvMzIzYjY1ZjQtMWZiZC00NWNmLWFjY2YtOTkwMDU0OWZmNDhlLnBkZg%3D%3D#page=1)
+- [ibobomi 代理商停售聲明](https://shingher.com.tw/index.php/en/news/36)
+- [台中市回收結果](https://www.taichung.gov.tw/8868/8872/9962/3190454)
+- [食藥署年報 8 月 21 日](https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=49817&id=f638983834843009961&type=2#page=185)
+- [食藥署年報 6 月 15 日](https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=43289&id=f638193369141264370&type=2#page=57)

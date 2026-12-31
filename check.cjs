@@ -347,7 +347,14 @@ console.log('OK policy watch',tracked.length)
  const page=read('baby-food.html')
  assert(page.includes('id="sources"') && page.includes('資料怎麼查'))
  const cases=[...page.matchAll(/<article id="([a-z-]+)" data-group="([^"]+)" data-food="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
- assert(cases.length>=14 && new Set(cases.map(x=>x[1])).size===cases.length)
+ assert(cases.length>=15 && new Set(cases.map(x=>x[1])).size===cases.length)
+ const watch=page.split('<section class="watch"')[1].split('</section>')[0]
+ const records=new Map(cases.map(x=>[x[1],x[4]]))
+ assert(watch.includes('品牌注意清單') && watch.includes('href="#wheels"'))
+ for(const [,id] of watch.matchAll(/href="#([^"]+)"/g))assert(id==='query'||records.has(id),id)
+ assert(records.get('taipei').includes('複抽合格') && records.get('taipei').includes('回收改善計畫'))
+ assert(records.get('debate').includes('未測成品的砷'))
+ for(const html of [watch,records.get('wheels')])assert(html.includes('2027-08-26') && html.includes('請勿購買或餵食'))
  const log=read('SOURCES.md')
  for(const [,id,group,food,html] of cases){
   assert(html.includes('查核來源') && html.includes('datetime="'),id)
