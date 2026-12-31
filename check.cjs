@@ -277,7 +277,7 @@ for(const path of fs.readdirSync('.').filter(x=>x.endsWith('.html'))){
  const s=read(path)
  if(!/<body\b/i.test(s))continue // 排除純文字的網站驗證檔
  assert.equal((s.match(/id="kidlab-header"/g)||[]).length,1,path)
- assert.equal((s.match(/src="site-nav\.js\?v=2"/g)||[]).length,1,path)
+ assert.equal((s.match(/src="site-nav\.js\?v=3"/g)||[]).length,1,path)
  assert(!s.includes('<nav class="tabbar"'),path)
 }
 
@@ -288,3 +288,27 @@ assert(tracked.length>=9)
 for(const item of tracked)assert(/href="https:\/\/[^/]+\.gov\.tw\//.test(item),item)
 assert.deepEqual([...policyWatch.matchAll(/<time datetime="([\d-]+)"/g)].map(m=>m[1]),['2027-02-02','2027-02-02','2027-02-09'])
 console.log('OK policy watch',tracked.length)
+
+{
+ const page=read('events.html')
+ for(const p of ['index.html','weekend.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(p).includes('events.html'),p)
+ const cities=[...page.matchAll(/<section data-city="([^"]+)">([\s\S]*?)<\/section>/g)]
+ assert.equal(new Set(cities.map(m=>m[1])).size,22)
+ const ids=new Set(), districts=new Set()
+ for(const [,city,contents] of cities){
+  const cards=[...contents.matchAll(/<article id="([^"]+)" data-start="([^"]+)" data-end="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
+  assert(cards.length,city)
+  for(const [,id,start,end,card] of cards){
+   assert(!ids.has(id) && card.includes('href="#'+id+'"') && card.includes('href="https://'),id)
+   ids.add(id)
+   for(const date of [start,end])assert.equal(new Date(date).toISOString().slice(0,10),date)
+   assert(start<=end && start<='2027-01-03' && end>='2026-12-31',id)
+   for(const part of card.match(/<b>([^<]+)<\/b>/)[1].split('、'))districts.add(city+part)
+  }
+ }
+ assert.equal(ids.size,70)
+ assert.equal(districts.size,57)
+ assert.equal((page.match(/<em class="family">/g)||[]).length,32)
+ new vm.Script(page.split('<script>')[1].split('</script>')[0])
+ console.log('OK national events',cities.length,'cities',districts.size,'districts',ids.size,'records')
+}
