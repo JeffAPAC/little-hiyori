@@ -150,7 +150,7 @@ function home(){
  const ageCount=a=>ids.filter(i=>entries[i][1]===a&&entries[i][0]!=='親子飯店').length
  const mine=saved.map(n=>entries.findIndex(e=>e[2]===n)).filter(i=>i>=0)
  return `<section class="hero wrap" aria-labelledby="hero-title"><div><p class="eyebrow">台灣家長的育兒研究室</p><h1 id="hero-title">陪孩子長大，<br>讓日常<em>輕鬆一點</em></h1><p class="lead">寶寶和中班孩子怎麼一起玩、情緒卡住時可以說什麼、成長該留意什麼，還有查過官方資料的親子飯店。免費閱讀，不用註冊。</p>
- <div class="actions"><a class="primary" style="flex:1 0 100%" href="benefits.html#watch">2027 政策追蹤 ${icon('arrow',18)}</a><a class="outline" href="hotels.html">${icon('house',18)}找親子飯店</a><a class="outline" href="#today">今天玩什麼</a></div>
+ <div class="actions"><a class="primary" href="hotels.html">${icon('house',18)}找親子飯店</a><a class="outline" href="#today">今天玩什麼</a></div>
  <ul class="trust">${list.length?`<li>${icon('check',18)}${list.length} 間飯店附官方來源</li><li>${icon('clock',18)}最近查核 ${latest}</li>`:''}<li>${icon('heart',18)}收藏只存在你的裝置</li></ul></div>
  <figure class="hero-art"><picture><source type="image/webp" srcset="picnic-760.webp 760w, picnic-1200.webp 1200w" sizes="(max-width:860px) 100vw, 50vw"><img src="picnic-1200.jpg" width="1200" height="800" alt="爸爸陪兩個孩子在草地上玩躲貓貓的插畫" fetchpriority="high"></picture><figcaption><button onclick="openCard(0)">${icon('sun',18)}兩寶一起玩躲貓貓</button></figcaption></figure></section>
 
@@ -205,7 +205,8 @@ function render(){
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  kidNav('#'+page,initial,n)
  const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
- $('main').innerHTML=(daily?Family.controls():'')+body
+ const policyLink=page==='home'?`<div class="wrap" style="padding-top:14px"><a class="primary" style="width:100%" href="benefits.html#watch">2027 政策追蹤 ${icon('arrow',18)}</a></div>`:''
+ $('main').innerHTML=policyLink+(daily?Family.controls():'')+body
  if(daily){
  Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})
  daily.bind(page)
