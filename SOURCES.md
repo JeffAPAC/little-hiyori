@@ -519,3 +519,18 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - 食時樂（#study） [家長回饋](https://minitrip.tw/p/shi-shi-le/)、[小學堂與餐點](https://www.findglocal.com/TW/Neihu-District/880307148508866/%E6%96%87%E7%80%BE%E5%B0%8F%E5%AD%B8%E5%A0%82%2B%E9%A3%9F%E6%99%82%E6%A8%82%E9%A4%90%E5%BB%B3)、[地圖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%BA%B7%E5%AF%A7%E8%B7%AF%E4%B8%89%E6%AE%B5168%E8%99%9F%20%E9%A3%9F%E6%99%82%E6%A8%82&query_place_id=ChIJk1zYdgCtQjQRxm0I58yBV_c)。廁所有尿布台。小學堂在餐廳旁，兩位大人可以輪流陪玩。一打二先問座位視線及寶寶餐椅。
 - 象園咖啡 內湖店（#elephant） [設備與評價](https://minitrip.tw/p/xiang-yuan-ka-fei-nei-hu-dian/)、[親子食記](https://ifoodie.tw/post/66618c82eb74c495806d2d24)、[鬆餅分享](https://ifoodie.tw/post/654d8ef4eb74c431445fd7d6)、[地圖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5192%E8%99%9F%20%E8%B1%A1%E5%9C%92%E5%92%96%E5%95%A1%20%E5%85%A7%E6%B9%96%E5%BA%97)。家長提到有兒童椅、尿布台與寶寶粥。小溜滑梯在戶外，遇雨就只安排室內點心，訂位時指明室內座。
 - 子木咖啡（#zimu） [遊戲室](https://romyfunmap.com/taipei/family-restaurants/zumu-cafe/)、[嬰兒設備](https://helloiammiao.com/coffee_in/)、[早午餐食記](https://bunnyann.tw/zimu/)、[地圖](https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%9D%BE%E5%B1%B1%E5%8D%80%E5%BB%B6%E5%A3%BD%E8%A1%97412%E8%99%9F%20%E5%AD%90%E6%9C%A8%E5%92%96%E5%95%A1)。有家長用過嬰兒椅及兒童餐具。進遊戲室要脫鞋，先分工誰陪大寶、誰顧寶寶，別只隔著玻璃看。
+
+## 2026-12-31｜親子餐廳遊戲空間複查
+
+依分店查核，未親訪。下列清單取代 12/30 的餐廳推薦。食時樂與文瀾小學堂為同址相鄰空間，收費另詢。象園遊具位於戶外，附停車場，不保證空位。淘憩時光的幼兒低消資料不一致，請依店家回覆。
+
+- 義麵入魂 Pasta（#soul）汐止 · 室內玩具區。[親子設施](https://minitrip.tw/p/yi-mian-ru-hun-pasta/)、[餐點口碑](https://www.woowa.tw/restaurant/5497)
+- 媽妳講 Money Jump（#moneyjump）內湖 · 球池、旋轉木馬。[設施與低消](https://moneyjump.com.tw/facilities)、[入場規則](https://moneyjump.com.tw/smoothie)
+- 象園咖啡 內湖店（#elephant）內湖 · 戶外溜滑梯。[遊戲區與停車](https://exclusive.parenting.com.tw/explore/spot/896)、[設備與評價](https://minitrip.tw/p/xiang-yuan-ka-fei-nei-hu-dian/)
+- 食時樂（#study）內湖 · 隔壁遊戲室・另詢費用。[家長回饋](https://minitrip.tw/p/shi-shi-le/)、[小學堂與餐點](https://www.findglocal.com/TW/Neihu-District/880307148508866/%E6%96%87%E7%80%BE%E5%B0%8F%E5%AD%B8%E5%A0%82%2B%E9%A3%9F%E6%99%82%E6%A8%82%E9%A4%90%E5%BB%B3)
+- 子木咖啡（#zimu）松山 · 玻璃遊戲室。[遊戲室](https://romyfunmap.com/taipei/family-restaurants/zumu-cafe/)、[嬰兒設備](https://helloiammiao.com/coffee_in/)
+- 淘憩時光親子餐廳（#cozy）中山 · 小球池、火車軌道。[遊戲區實拍](https://helloiammiao.com/cozytaipei/)、[親子設施](https://exclusive.parenting.com.tw/explore/spot/899)
+- 享義食（#pasta）中和 · B1 圍欄遊戲區。[親子食記](https://helloiammiao.com/%E3%80%90%E6%96%B0%E5%8C%97%E8%A6%AA%E5%AD%90%E9%A4%90%E5%BB%B3%E3%80%91%E4%BA%AB%E7%BE%A9%E9%A3%9F%EF%BD%9C%E8%80%81%E5%AE%85%E6%94%B9%E5%BB%BA%E9%81%8A%E6%88%B2%E5%8D%80%EF%BD%9C%E4%B8%AD%E5%92%8C/)、[餐點參考](https://blog.pinecone.tw/kids-restaurant/8701/)
+- Pino Pizza（#pino）天母 · B1 兒童遊戲室。[餐點與低消](https://shotfunlady.com/pino-pizza/)、[親子動線](https://tinyhumanonboard.com/pizzapino/)
+
+先前列出的[時時香汐止遠雄店](https://www.myfunnow.com/zh-tw/branches/3391018607246)、[貳樓南港車站店](https://romyfunmap.com/taipei/family-restaurants/second-floor-nangang/)與 [BELLINI 南港潤泰店](https://yenbaby.com/bellini/) 僅能確認親子用餐服務，缺少專屬遊戲空間佐證，已移出清單。

@@ -52,7 +52,7 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 
 ## 2026-12-30｜雙北親子餐廳嚴選
 
-[雙北親子餐廳嚴選](restaurants.html) 收錄 10 間餐廳，依用餐需求選店。
+[雙北親子餐廳嚴選](restaurants.html) 收錄 8 間附兒童遊戲空間的餐廳，可依地區與遊具選店。
 
 ## 2026-12-30｜出遊與育兒分類
 
