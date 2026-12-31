@@ -132,3 +132,7 @@ index.html 使用 app.js v018 和 family.js v3。#care、#outings、#services �
 ## 2026-12-30｜共用頁首
 
 site-nav.js v2 共用選單使用 Shadow DOM 隔離各頁樣式。app.js v018 更新目前分類和收藏數。所有公開頁都需帶頁首，詳見 TEMPLATE.md。
+
+## 2026-12-31｜親子餐廳遊戲空間複查
+
+restaurants.html 目前收錄 8 間。保留原有 7 間的分享網址，新增 #cozy。已移除的 #ricebar、#second、#bellini 不分配給其他分店。更新時同步選店清單、設施標籤、卡片、ItemList、摘要與來源。

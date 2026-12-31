@@ -221,7 +221,11 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
  const html=read('restaurants.html')
  for(const f of ['index.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(f).includes('restaurants.html'))
  const items=JSON.parse(html.split('application/ld+json">')[1].split('</script>')[0]).itemListElement
- assert.equal(items.length,10)
+ const approved=['soul','moneyjump','elephant','study','zimu','cozy','pasta','pino']
+ assert.deepEqual(items.map(x=>new URL(x.item.url).hash.slice(1)),approved)
+ assert.deepEqual([...html.matchAll(/<a href="#(\w+)">[^<]+<b>/g)].map(m=>m[1]),approved)
+ assert(html.includes(items.length+' 間附兒童遊戲區'))
+ assert(!/時時香|貳樓 南港車站店|BELLINI/.test(html))
  assert.equal(new Set(items.map(x=>x.item.url)).size,items.length)
  assert.equal((html.match(/<article id=/g)||[]).length,items.length)
  const menus=vm.runInNewContext('groups',ctx)
@@ -231,6 +235,10 @@ console.log('OK shared content, weekend cutoffs, places, price snapshots and pub
  assert(!read('family.js').includes('class="shortcuts"'))
  for(const {item} of items){
   const id=new URL(item.url).hash.slice(1)
+  const card=html.split('<article id="'+id+'">')[1].split('</article>')[0]
+  const play=card.match(/<small class="play">([^<]+)<\/small>/)?.[1]
+  assert(play && /遊戲|玩具|球池|溜滑梯/.test(play),id+' missing play space')
+  assert(card.includes('<h2>'+item.name+'</h2>') && card.includes('查看資料來源'))
   assert(html.includes('id="'+id+'"')&&html.includes('href="#'+id+'"'))
   assert(html.includes('<h2>'+item.name+'</h2>')&&html.includes('tel:'+item.telephone.replaceAll('-','')))
  }
