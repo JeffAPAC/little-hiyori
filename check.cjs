@@ -342,3 +342,21 @@ console.log('OK policy watch',tracked.length)
  for(const url of org.sameAs)assert(home.includes('href="'+url+'"'),url)
  console.log('OK official profile links')
 }
+
+{
+ const page=read('baby-food.html')
+ assert(page.includes('id="sources"') && page.includes('資料怎麼查'))
+ const cases=[...page.matchAll(/<article id="([a-z-]+)" data-group="([^"]+)" data-food="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
+ assert(cases.length>=14 && new Set(cases.map(x=>x[1])).size===cases.length)
+ const log=read('SOURCES.md')
+ for(const [,id,group,food,html] of cases){
+  assert(html.includes('查核來源') && html.includes('datetime="'),id)
+  const links=[...html.matchAll(/href="(https:\/\/[^"]+)"/g)].map(x=>x[1].replaceAll('&amp;','&'))
+  assert(links.length && links.every(url=>log.includes(url)),id)
+  if(group==='台灣抽驗'||group==='邊境攔截')assert(links.some(url=>new URL(url).hostname.endsWith('.gov.tw')),id)
+  for(const tag of food.split(' '))assert(page.includes('data-tag="'+tag+'"'),tag)
+ }
+ for(const file of ['daily.js','sitemap.xml','llms.txt'])assert(read(file).includes('baby-food.html'))
+ new vm.Script(page.split('<script>')[1].split('</script>')[0])
+ console.log('OK baby food cases, sources and filters',cases.length)
+}

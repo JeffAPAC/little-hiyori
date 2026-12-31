@@ -98,7 +98,7 @@ const Daily=(function(){
  const windows=[[1,2,'出生滿 2 週～2 個月'],[3,4,'2～4 個月'],[5,6,'4～6 個月'],[7,12,'6～12 個月'],[13,13,'1～1 歲半、1 歲半～2 歲（兩個時段）'],[14,14,'2～3 歲'],[15,16,'3～5 歲'],[17,19,'5～未滿 7 歲']]
  function health(){
  const list=windows.filter(([a,b])=>fits(a,b))
- return `<h2>兒童預防保健</h2><div class="band">${list.length?list.map(x=>x[2]).join(' · '):'所選年齡已超出未滿 7 歲的服務範圍。'}
+ return `<div class="band"><strong>家裡這包在回收名單嗎？</strong><p>查寶寶粥、米餅、果泥與海苔的品牌、品名和效期，對照抽驗結果和後續處理。</p><a href="baby-food.html">查副食品食安紀錄 →</a></div>\n <h2>兒童預防保健</h2><div class="band">${list.length?list.map(x=>x[2]).join(' · '):'所選年齡已超出未滿 7 歲的服務範圍。'}
  <p>依年齡提示可能的時段，無法判斷已使用次數。帶兒童健康手冊與健保卡，向院所確認實際日期與資格。</p>${link('https://www.hpa.gov.tw/5020/19967/n','國健署時程')}</div>
  ${grid([tile('接種紀錄','核對疫苗','<p>把手冊上的接種紀錄與時程表核對，漏接種時詢問院所如何安排。</p>'+link('https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA','疾管署時程表')),
  ...(list.length?[tile('未滿 7 歲','發展篩檢','<p>記下孩子最近會做的一件事與一個疑問，預約時詢問可否同時做篩檢。</p>'+link('https://www.hpa.gov.tw/Pages/List.aspx?nodeid=4858','國健署')),
