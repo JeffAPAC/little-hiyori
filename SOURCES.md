@@ -570,3 +570,18 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-31｜政策追蹤置頂
 
 本次僅調整首頁入口及政策區塊順序，沿用同日政策查核紀錄，未變更政策資料。
+
+## 2026-12-31｜雙和小一入學
+
+以 115 學區及雙和分區核對校名，只取市立國小普通班學區。113、114 年預核名單雙和僅列積穗，115 年新生名單兩區均未列。核對額滿校欄，不採改分發去處。未列不保證有名額。
+
+108～110 年出生總數，中和 2,755、2,457、2,218 人，永和 1,260、1,081、994 人。依既有跨年加權公式，116 年對 115 年指數分別為 89.9、89.7。未納入個別學校班額、移入及自由學區流動，14 校均未達預測額滿門檻。
+
+- 25 [新北市｜115 學年公立國小學區](<https://www.ntpc.gov.tw/uploaddowndoc?dis=anounce&file=anounce%2F202604140934110.pdf&filedisplay=%28%E5%85%AC%E5%91%8A%29%E6%96%B0%E5%8C%97%E5%B8%82115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%90%84%E5%85%AC%E7%AB%8B%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8%E5%AD%B8%E5%8D%80%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&flag=doc>)
+- 26 [雙和分區｜市立校名核對](<https://sec.ntpc.edu.tw/p/412-1004-989.php>)
+- 27 [新北市｜113 學年預核額滿名單](<https://www.ntpc.edu.tw/uploaddowndoc?file=anounce%2F202403271704100.pdf&filedisplay=113%E5%AD%B8%E5%B9%B4%E5%BA%A6%E6%96%B0%E7%94%9F%E9%A1%8D%E6%BB%BF%E5%AD%B8%E6%A0%A1%E5%90%8D%E5%96%AE%28%E9%A0%90%E6%A0%B8%29.pdf&flag=doc#page=1>)
+- 28 [新北市｜114 學年預核額滿名單](<https://www.banqiao.ntpc.gov.tw/uploaddowndoc?dis=news&file=news%2F202503131348442.pdf&filedisplay=20250313-003.pdf&flag=doc#page=1>)
+- 29 [新北市｜115 學年新生額滿名單](<https://www.banqiao.ntpc.gov.tw/userfiles/3010500/files/20260331-02.pdf>)
+- 30 [中和區公所｜人口結構分析表六](<https://www.zhonghe.ntpc.gov.tw/uploaddowndoc?file=zhonghe05%2F202412181134350.pdf&filedisplay=112%E5%B9%B4%E4%B8%AD%E5%92%8C%E5%8D%80%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%901218.pdf&flag=doc#page=15>)
+- 31 [永和區公所｜人口自然增加統計](<https://www.yonghe.ntpc.gov.tw/uploaddowndoc?dis=govdata&file=govdata%2F202307311524531.pdf&filedisplay=111%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E6%B0%B8%E5%92%8C%E5%8D%80%E4%BA%BA%E5%8F%A3%E7%B5%90%E6%A7%8B%E5%88%86%E6%9E%90.pdf&flag=doc#page=32>)
+- 32 [永和區公所｜115 學年自由學區](<https://www.yonghe.ntpc.gov.tw/home.jsp?id=19985c6f908a8bb3>)
