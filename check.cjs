@@ -117,25 +117,25 @@ console.log('OK',welfareCards.length,'local welfare cards')
  new vm.Script(read('schools.js'))
  for(const file of ['index.html','site-nav.js','sitemap.xml','llms.txt'])assert(read(file).includes('schools.html'),file)
  for(const file of ['schools.css','schools.js'])assert(page.includes(file+'?v=') && read(file).length)
- assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,22)
+ assert.equal((page.match(/rel="noreferrer" href="https:\/\//g)||[]).length,24)
  const table=id=>page.split('<table id="'+id+'"')[1].split('</table>')[0].split('<tr>').slice(2)
- assert.equal(table('schools').length,19)
+ assert.equal(table('schools').length,38)
  const outlook=table('outlook')
- assert.equal(outlook.length,19)
+ assert.equal(outlook.length,38)
  assert.deepEqual(outlook.filter(r=>r.includes('松山｜')).map(r=>r.split('</small>')[1].split('</th>')[0]),['敦化國小','民生國小','松山國小','西松國小','民權國小','民族國小','三民國小','健康國小'])
  assert(page.includes('116 <span>預測</span>'))
  // Independent transcript of school columns in sources 01–06. Never use transfer destinations.
  const spring=[
-  ['東新 潭美 敦化 白雲 青山 胡適','南港 內湖 明湖 民生'],
-  ['東新 潭美 敦化 白雲 青山','胡適 麗山 民生'],
-  ['東新 潭美 敦化 白雲 青山','內湖 麗湖 麗山 明湖']
+  ['東新 潭美 敦化 白雲 青山 胡適 博嘉','南港 內湖 明湖 民生 興德 志清'],
+  ['東新 潭美 敦化 白雲 青山 博嘉','胡適 麗山 民生 景美'],
+  ['東新 潭美 敦化 白雲 青山 博嘉','內湖 麗湖 麗山 明湖 景美']
  ]
- const audited=['東新 胡適 南港','潭美 明湖 西湖 麗山 麗湖 內湖','白雲 青山','敦化 民生 松山 西松 民權 民族 三民 健康']
- const names=audited.flatMap((group,i)=>group.split(' ').map(n=>['南港','內湖','汐止','松山'][i]+'｜'+n+(n==='青山'?'國中小（國小部）':'國小')))
+ const audited=['東新 胡適 南港','潭美 明湖 西湖 麗山 麗湖 內湖','白雲 青山','敦化 民生 松山 西松 民權 民族 三民 健康','博嘉 景美 興德 志清 武功 溪口 興隆 景興 木柵 永建 實踐 指南 明道 萬芳 力行 萬興 萬福 興華 辛亥']
+ const names=audited.flatMap((group,i)=>group.split(' ').map(n=>['南港','內湖','汐止','松山','文山'][i]+'｜'+n+(n==='青山'?'國中小（國小部）':['博嘉','指南'].includes(n)?'實小':'國小')))
  const plain=r=>r.split('</td>')[0].replace(/<[^>]*>/g,'')
  assert.deepEqual(table('schools').map(plain),names)
  assert.deepEqual(table('cutoffs').map(r=>r.split('</td>').slice(0,4).map(plain)),[
-  ['東新','2021/10/04','2019/04/02','2026/01/09'],['潭美','2021/08/24＊','2018/10/25','2020/01/20'],['敦化','2018/10/18','2020/11/11','2023/05/22']
+  ['東新','2021/10/04','2019/04/02','2026/01/09'],['潭美','2021/08/24＊','2018/10/25','2020/01/20'],['敦化','2018/10/18','2020/11/11','2023/05/22'],['博嘉實小','2022/01/26','2024/05/07','2026/03/19']
  ])
  assert(page.includes('114、115 學年國一額滿狀態待查')&&page.includes('可收 93 人'))
  table('schools').forEach((row,i)=>{
@@ -170,15 +170,16 @@ console.log('OK',welfareCards.length,'local welfare cards')
   byArea[j].forEach((v,i)=>assert.equal(v,Number((100*size(i)/size(0)).toFixed(1))))
  }
  assert(code.includes('[1488,1312,1181]'))
- const region=['南港','內湖','汐止','松山']
+ assert(code.includes('[2136,1848,1692]')&&page.includes('data-area="5"'))
+ const region=['南港','內湖','汐止','松山','文山']
  table('schools').forEach((row,i)=>{
   const j=region.indexOf(names[i].split('｜')[0])
   const hist=Array.from(row.matchAll(/<span[^>]*>([^<]+)<\/span>/g),m=>m[1])
   const status=outlook[i].split('<td>')[3].split('</td>')[0]
-  const birth=j===3?100*(1312+2*1181)/(1488+2*1312):byArea[j][1]
+  const birth=j===4?100*(1848+2*1692)/(2136+2*1848):j===3?100*(1312+2*1181)/(1488+2*1312):byArea[j][1]
   const result=predict(hist,status,birth,index[1][j])
   assert(outlook[i].includes('>'+result.answer+'</b>'),names[i])
-  assert.equal(result.answer,['東新','潭美','青山','白雲','敦化'].includes(names[i].split('｜')[1].slice(0,2))?'會滿':'不會滿')
+  assert.equal(result.answer,['東新','潭美','青山','白雲','敦化','博嘉'].includes(names[i].split('｜')[1].slice(0,2))?'會滿':'不會滿')
  })
  const sample=['額滿','額滿','額滿']
  assert.equal(predict(sample,'額滿',84.4,90.2).alternate,'不會滿')
@@ -187,7 +188,7 @@ console.log('OK',welfareCards.length,'local welfare cards')
  assert.equal(predict(['未列','未列','未列'],'解除',89.5,94.4,0,20).answer,'會滿')
  assert.equal(predict(['待查','未列','額滿'],'額滿',90,91),null)
  assert.equal(predict(sample,'額滿',NaN,91),null)
- console.log('OK schools: 19 schools, 22 sources, 18 cohort indices')
+ console.log('OK schools: 38 schools, 24 sources, 18 cohort indices')
 }
 
 const discovery=require('./discovery.json')

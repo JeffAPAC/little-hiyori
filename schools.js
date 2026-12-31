@@ -1,12 +1,12 @@
 // 各表保留完整原始值，篩選只影響畫面。兒童資料不寫入網址或儲存空間。
 ;(() => {
  const el=id=>document.getElementById(id)
- const names=['南港','內湖','汐止','松山']
+ const names=['南港','內湖','汐止','松山','文山']
  const rows=id=>Array.from(el(id).rows).slice(1)
  const counts=rows('residents').map(row=>Array.from(row.cells).slice(3).map(c=>Number(c.textContent.replaceAll(',',''))))
  const cohort=(i,area)=>(counts[i][area]+2*counts[i+1][area])/3
- // Birth years 2019–21, district order follows the area buttons. Source 22 for Songshan.
- const births=rows('birthTable').slice(2,5).map((r,i)=>[...Array.from(r.cells).slice(1,4).map(c=>Number(c.textContent.replaceAll(',',''))),[1488,1312,1181][i]])
+ // Birth years 2019–21, district order follows the area buttons. Sources 22 and 23 for Songshan and Wenshan.
+ const births=rows('birthTable').slice(2,5).map((r,i)=>[...Array.from(r.cells).slice(1,4).map(c=>Number(c.textContent.replaceAll(',',''))),[1488,1312,1181][i],[2136,1848,1692][i]])
  function projection(history,current,birth,resident,move=0,choice=0,capacity=0){
   if(history.length!==3||!history.every(v=>['額滿','額滿免審','未列'].includes(v))||!['額滿','解除','未列'].includes(current)||!(birth>0)||!Number.isFinite(birth)||!(resident==null||resident>0&&Number.isFinite(resident)))return null
   const reviews=history.filter(x=>x==='額滿').length
@@ -18,7 +18,7 @@
  }
  const trends=names.map((name,i)=>({
   name,birth:100*(births[1][i]+2*births[2][i])/(births[0][i]+2*births[1][i]),
-  resident:i===3?null:100*cohort(1,i)/cohort(0,i)
+  resident:i>=3?null:100*cohort(1,i)/cohort(0,i)
  }))
  const schoolsData=rows('outlook').map((r,i)=>{
   const [area,name]=r.cells[0].textContent.split('｜')
@@ -34,9 +34,11 @@
  const show=i=>!active||active===i+1
  function filter(area){
   active=area
+  el('wenshanNote').hidden=el('wenBirth').hidden=!show(4)
+  el('longScope').hidden=area!==0
   el('songshanNote').hidden=!show(3)
   el('lakeNote').hidden=!show(1)
-  for(const id of ['births','forecast'])el(id).hidden=area===4
+  for(const id of ['births','forecast'])el(id).hidden=area>=4
   el('scopeNote').hidden=area!==0&&area!==4
   document.querySelectorAll('[data-area]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.area)===area)))
   for(const id of ['outlook','schools']){
@@ -53,7 +55,7 @@
   el('predicted').textContent=schools.join('、')
   el('dates').hidden=area===3
   el('qingshan').hidden=!show(2)
-  rows('cutoffs').forEach((row,i)=>row.hidden=!show([0,1,3][i]))
+  rows('cutoffs').forEach((row,i)=>row.hidden=!show([0,1,3,4][i]))
   rows('birthIndex').forEach((row,i)=>row.hidden=!show(i))
   for(const id of ['birthTable','population','residents']){
    for(const row of el(id).rows)Array.from(row.cells).slice(id==='residents'?3:1,id==='residents'?6:4).forEach((cell,i)=>cell.hidden=!show(i))
@@ -62,8 +64,10 @@
   document.querySelectorAll('#births > b').forEach((b,i)=>b.hidden=!show(i))
  }
  document.querySelectorAll('[data-area]').forEach(b=>b.onclick=()=>filter(Number(b.dataset.area)))
- filter(location.hash==='#songshan'?4:0)
+ const district=()=>location.hash==='#wenshan'?5:location.hash==='#songshan'?4:0
+ filter(district())
  function openAnchor(){
+  if(district())filter(district())
   if(['#model','#tools'].includes(location.hash)){
    window.history.replaceState(null,'',location.pathname+location.search)
    window.scrollTo(0,0)
