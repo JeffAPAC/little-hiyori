@@ -1,11 +1,12 @@
 .report{--wrap:1060px;font-variant-numeric:tabular-nums;padding:32px 0 64px;line-height:1.7}
-.report .intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;margin-bottom:16px}
+.report .intro{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;margin-bottom:16px}
 .report h1{font-size:clamp(28px,3.4vw,38px);margin:6px 0 0;line-height:1.3}
 .report h2{font-size:21px}
 .report .heading{font-size:clamp(23px,3vw,30px);margin:6px 0 12px}
 .report h3{font-size:19px;margin:24px 0 10px}
 .report p{margin:10px 0 16px;color:var(--ink-2)}
 .report .intro p{max-width:28em;font-size:17px}
+#areas{justify-content:flex-end}
 #areas,.exports{display:flex;flex-wrap:wrap;gap:9px}
 .report button,.exports a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 18px;border:1px solid var(--line-2);border-radius:24px;font-weight:700;background:var(--card);color:var(--green-d);text-decoration:none}
 .report button[aria-pressed=true],.report button:hover,#csv{background:var(--green);color:white;border-color:var(--green)}
@@ -31,11 +32,12 @@
 .links{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
 .links a{padding-block:6px;color:var(--green);font-weight:650}
 .report [hidden]{display:none!important}
-@media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .matrix td small{display:block}}
+@media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}#areas{justify-content:flex-start}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .matrix td small{display:block}}
 @media(max-width:650px){
  .report{padding-top:18px;--gutter:12px}.report section{padding:18px 12px}.report h3{font-size:17px}
  #areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
  #areas button{padding-inline:2px;font-size:14px}
+ #areas [data-area="0"]{grid-column:span 2}
  .links{grid-template-columns:1fr}.links a{padding:10px 0}
  .report table{font-size:13px}.report th,.report td{padding:7px 4px}
  .report .matrix tr{display:grid;grid-template-columns:1.6fr repeat(3,1fr);align-items:center}
