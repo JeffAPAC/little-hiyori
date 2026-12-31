@@ -673,3 +673,32 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-31｜首頁版面穩定度
 
 依 index.html、app.js 與本機 Chromium 測試調整初始排版。測試延後 app.js 載入，檢查 360、390 及 1366 像素寬度。無新增外部資料。
+
+## 2026-12-31｜副食品與健康 · 查核日為台北時間
+
+### 查詢與複核方式
+
+1. 以 Gemini Helium 查 2019–2026 年嬰幼兒副食品、寶寶粥、米餅、海苔、果泥等公開事件。此次收錄能追溯的 2020–2026 年案例，並非完整回收資料庫。
+2. 另以網路搜尋核對，例如 `site:gov.tw 市售嬰幼兒食品品質檢測及標示查核 50 件 海苔 2025`、`site:gov.tw 寶寶粥 鎘 鮮貝南瓜`、`site:fda.gov WanaBana recall apple cinnamon puree lead all lots`。關鍵字只是檢索線索，不代表查證結果。正式收錄以原始公告、附件及後續複查為準。
+3. 將寶寶粥、消保處 50 件、海苔、北市網購、米製品調查及美國果泥回收的摘要交由 Gemini Neon 複核計數和表述。模型輸出不作引證。海苔售罄未驗的 1 件未列入不合格清單，同一檢體的鉛、鎘不重複計件。
+4. 先核對公告及附表，再補地方衛生局資料。無可證實的最終裁處時，保留來源層級。海外公告的台灣輸入狀態只依食藥署說明，不以搜尋不到推定沒有輸入。
+
+### 逐案來源
+
+依原始清冊列樣品與數值，地區公告補效期。官方查驗與媒體投訴分列。未確認批次不依品牌延伸，未確認輸入不宣稱在台銷售。
+
+- 2025-02-11 台灣抽驗｜鮮貝南瓜蔬菜粥後來怎麼了？ [行政院後續](https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/6fef6712-1d22-471e-8bc9-01fda2b4ef4c)、[消保處附表](https://cpc.ey.gov.tw/File/A0B587543AA57C68?A=C#page=2)、[食藥署溯源](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639027883767346296#page=3)
+- 2026-03-30 台灣抽驗｜海苔仙貝、海苔酥和拌飯香鬆 [北市衛生局](https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t624183&mid=267)、[北市效期清冊](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=t398806#page=1)
+- 2026-01-13 台灣抽驗｜海苔送驗 6 件，另 1 件售罄未驗 [食藥署公告](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624020)、[抽驗清冊](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=t398675)、[桃園市效期](https://food-safety.tycg.gov.tw/News_Content.aspx?n=4&s=6106)
+- 2025-12-15 台灣抽驗｜米棒、糙米餅、海苔酥和義大利麵 [消保處公告](https://cpc.ey.gov.tw/Page/6C059838CA9744A8/172a891b-93c0-4c85-85b1-8697a1215cb6)、[50 件明細](https://cpc.ey.gov.tw/File/B148B493573AFBB2?A=C)
+- 2020-12-25 台灣抽驗｜兩款米製點心的歷史下架紀錄 [新北市衛生局](https://www.ntpc.gov.tw/ch/home.jsp?dataserno=e686d6f08866a6c6ffa380d93fb327ff&id=e8ca970cde5c00e1)
+- 2026-08-11 邊境攔截｜日本米果、韓國地瓜米餅在邊境被攔下 [食藥署 6122](https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=6122)、[食藥署 5996](https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5996)、[食藥署 5139](https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5139)、[食藥署 4948](https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4948)、[食藥署 4914](https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4914)
+- 2026-03-08 檢測爭議｜2024 年米製品調查，為何有不同說法？ [監察院調查](https://www.cy.gov.tw/News_Content.aspx?n=124&s=36863)、[消基會再聲明](https://resource.iyp.tw/static.iyp.tw/40125/files/bb2f60e6-8bc0-4b66-a6c7-262f975adddf.pdf#page=1)、[中央社追訪](https://www.cna.com.tw/news/ahel/202408160353.aspx)、[東森報導](https://news.ebc.net.tw/news/society/429938)
+- 2026-01-22 家長投訴｜常溫粥底部有硬米，是否沒煮熟？ [TVBS 報導](https://news.tvbs.com.tw/life/3107973)
+- 2025-09-21 家長投訴｜冷凍魚片粥裡疑似有魚刺 [東森報導](https://news.ebc.net.tw/news/living/513242)、[美國 CDC 噎食指引](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)
+- 2026-02-13 海外回收｜美國｜三種水果混合泥的棒麴毒素 [台灣食藥署](https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=00045424&mid=272)
+- 2025-01-31 海外回收｜美國｜磨牙棒可能造成噎食 [美國 FDA 回收提醒](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/recall-reminder-gerber-products-company-previously-recalled-and-discontinued-all-batches-gerberr)、[年報入口](https://www.fda.gov.tw/tc/publicationsContent.aspx?id=224)、[台灣食藥署年報 114 年 4 月 29 日](https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=52148&id=f639313977764741794&type=2#page=114)
+- 2024-08-04 海外回收｜加拿大｜燕麥香蕉芒果嬰兒穀粉 [加拿大回收公告](https://recalls-rappels.canada.ca/en/alert-recall/gerberr-brand-oat-banana-mango-baby-cereal-recalled-due-cronobacter-spp)
+- 2023-11-09 海外回收｜美國｜肉桂蘋果果泥吸吸袋含鉛 [美國 FDA 回收資訊](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce)、[台灣食藥署](https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=00032591&mid=272)
+- 2021-06-08 海外回收｜美國｜第一階段米精的無機砷 [美國 FDA 回收資訊](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and)、[美國 FDA 穀物建議](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic)
+- 餵食與穀物指南 [美國 CDC 噎食指引](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html)、[美國 CDC 飲食指引](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)、[美國 FDA 穀物建議](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic)
