@@ -92,6 +92,25 @@ function voteButton(item){
  refresh()
  return [b,error]
 }
+// Only an exact, approved final line of the editor reply may become a link.
+const resultLinks=new Map([
+ ['schools.html#sanchong','查三重 14 校額滿紀錄與預測'],
+ ['family-map.html','找附近的免費親子館'],
+ ['baby-prices.html','試算每片單價和每月花費'],
+ ['hotels.html','比較 50 間親子飯店'],
+ ['benefits.html','查各縣市育兒補助']
+].map(([path,label])=>['https://kidlabtw.com/'+path,label]))
+function appendReply(box,text){
+ const lines=text.trimEnd().split('\n')
+ const url=lines.at(-1).trim()
+ const label=resultLinks.get(url)
+ if(!label){box.append(element('p',text));return}
+ lines.pop()
+ if(lines.length)box.append(element('p',lines.join('\n')))
+ const link=element('a',label+' →','result-link')
+ link.href=url
+ box.append(link)
+}
 function card(item){
  const a=element('article')
  a.id='wish-'+item.id
@@ -99,10 +118,13 @@ function card(item){
  const date=new Date(item.created*1000).toLocaleDateString('zh-TW',{timeZone:'Asia/Taipei'})
  const badge=item.status==='已完成'?'done':item.status==='已收到'?'':'plan'
  m.append(element('span',item.status,'badge '+badge),element('b',item.topic),element('span','#'+item.id+' · '+date))
- a.append(m,element('p',item.body,'body'))
+ const editorial=[2,3,4,5,6].includes(item.id)&&item.body.startsWith('【編輯整理】')
+ if(editorial)m.insertBefore(element('span','編輯整理','badge'),m.lastChild)
+ a.append(m,element('p',editorial?item.body.slice('【編輯整理】'.length):item.body,'body'))
  if(item.reply){
   const r=element('div',undefined,'reply')
-  r.append(element('b','小日和回覆'),element('p',item.reply))
+  r.append(element('b',editorial?'使用方式':'小日和回覆'))
+  appendReply(r,item.reply)
   a.append(r)
  }
  const actions=element('div',undefined,'actions')

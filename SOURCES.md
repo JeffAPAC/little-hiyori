@@ -736,3 +736,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2026-12-31｜家長許願池
 
 操作例句由編輯撰寫，點選後帶入輸入框，不預先建立家長投稿或支持數。已公開留言為讀者意見，不能視為政策或商家資訊來源。技術參考 [Cloudflare D1](https://developers.cloudflare.com/d1/get-started/) 及 [D1 配額](https://developers.cloudflare.com/d1/platform/pricing/)。
+
+## 2027-01-01｜許願池編輯整理
+
+依 [三重國小](schools.html#sanchong)、[雙北親子館](family-map.html)、[用品單價](baby-prices.html)、[親子飯店](hotels.html) 和 [政策地圖](benefits.html) 的已上線功能撰寫示例。三重 113～115 學年紀錄與 116 學年預測分列。五則均為編輯內容，未引用讀者投稿。
