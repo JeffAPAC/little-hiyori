@@ -740,3 +740,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2027-01-01｜許願池編輯整理
 
 依 [三重國小](schools.html#sanchong)、[雙北親子館](family-map.html)、[用品單價](baby-prices.html)、[親子飯店](hotels.html) 和 [政策地圖](benefits.html) 的已上線功能撰寫示例。三重 113～115 學年紀錄與 116 學年預測分列。五則均為編輯內容，未引用讀者投稿。
+
+## 2027-01-01 春節國道
+
+高公局 https://tisvcloud.freeway.gov.tw/history/TDCS/M05A/ 車種 31，2025、2026 小年夜到初五和 2024/2/7、8、14、15。門架對單小時至少九筆有效值，按流量加權後選最低。疏運檢討、通報、人事行政總處連假表連結見頁面與 cny-data.js。新北第二學期開學日 https://www.wfjh.ntpc.edu.tw/p/406-1000-11717%2Cr54.php?Lang=zh-tw
