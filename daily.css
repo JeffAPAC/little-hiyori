@@ -32,4 +32,5 @@
 .quicklinks .q-wish span:before{background:#F2B544}
 .quicklinks svg{flex:none;color:#5F6E66}
 .quicklinks a:hover{border-color:#1F5C47;background:#E7F0E9}
-@media(max-width:380px){.quicklinks a{padding:10px 12px;font-size:14px}}
+.quicklinks a span{white-space:nowrap}
+@media(max-width:480px){.quicklinks{grid-template-columns:1.25fr 1fr;gap:8px}.quicklinks a{padding:10px 12px;font-size:14px;gap:4px}.quicklinks a span:before{display:none}}
