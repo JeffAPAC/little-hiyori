@@ -62,10 +62,10 @@ function render(hotels,criteria,regional,data){
 <script type="application/ld+json">${JSON.stringify(json).replaceAll('<','\\u003c')}</script></head>
 <body><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script><main class="guide research"><nav>${crumb.slice(0,-1).map(([n,u])=>link(u,n)).join(' ／ ')}</nav>
 ${content}
-<footer><p>小日和親子研究室 · ${link('hotels.html','50 間親子飯店')} ／ ${link('hotel-prices.html','平假日比價')} ／ ${link('hotel-parents.html','家長經驗')}</p><small>公開資料查核 ${checked}。未電話確認或實地入住，請以入住日書面報價與館方規定為準。</small></footer></main>${script}</body></html>\n`
+<footer><p>小日和親子研究室 · ${link('hotels.html','50 間親子飯店')} ／ ${link('hotel-prices.html','平假日比價')} ／ ${link('hotel-parents.html','家長經驗')}</p><small>公開資料查核 ${checked}。未電話確認或實地入住，請以入住日書面報價與館方規定為準。</small></footer></main>${script}${content.includes('data-sale-end=')?'<script src="hotel-sale.js?v=1"></script>':''}</body></html>\n`
  }
  const home=[['小日和','index.html'],['親子飯店研究室','hotels.html']]
- const rate=x=>`<article${rates.find(t=>t.id===x.id)===x?` id="price-${x.id}"`:""}><small>${x.status} · ${local(x.id)}</small><h3>${e(x.label)}</h3><div class="duo"><span>平日<b>${cost(x.a)}</b></span><span>假日<b>${cost(x.b)}</b></span></div>
+ const rate=x=>`<article${rates.find(t=>t.id===x.id)===x?` id="price-${x.id}"`:""}${x.saleEnd?` data-sale-end="${e(x.saleEnd)}"`:''}><small>${x.saleEnd?`<strong>${x.status==='歷史價'?'歷史價｜銷售已截止':'銷售至 '+e(x.saleEnd)}</strong>`:x.status} · ${local(x.id)}</small><h3>${e(x.label)}</h3><div class="duo"><span>平日<b>${cost(x.a)}</b></span><span>假日<b>${cost(x.b)}</b></span></div>
  <p class="scoreline">${x.b===x.a?"平假日同價":`假日多 ${cost(x.b-x.a)}（+${((x.b/x.a-1)*100).toFixed(1)}%）`}</p><p>${e(x.note)}</p>${x.links.map((u,i)=>link(u,'價格依據 '+(i+1))).join(' ／ ')}</article>`
  const quote=x=>`<p>${e(x.body)} ${link(x.url,x.platform+' 原文 · '+x.date)}</p>`
  const voices='公開貼文為作者自述，未核驗身分或訂房。較早的體驗只用來提醒訂房問題，不計入分數。Dcard 未顯示可核刊日，Threads 本次未取得可核原文。'
