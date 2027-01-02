@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 春節國道塞車戰情室與親子請假攻略｜小日和・親子研究室</title>
+<meta name="description" content="用歷年同一農曆日的實際壅塞比與路況通報，比較國道 1、3、5 號從小年夜至初五的車潮。">
+<link rel="canonical" href="https://kidlabtw.com/cny-traffic.html">
+<meta property="og:title" content="2027 帶孩子返鄉，幾點過國道？｜小日和">
+<meta property="og:description" content="比較歷年春節車速，看 2/3 提早走或 2/11 再回家，哪天值得請假。">
+<meta property="og:url" content="https://kidlabtw.com/cny-traffic.html">
+<link rel="stylesheet" href="cny-traffic.css?v=1">
+<script defer src="cny-data.js?v=1"></script><script defer src="cny-traffic.js?v=1"></script></head>
+<body><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script>
+<header><div class="wrap"><div class="top"><div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#a4f1d2"/><path d="M6 25L12 7h8l6 18" fill="#112d38"/><path d="M16 9v4m0 3v7" stroke="#fff" stroke-width="2"/></svg>親子返鄉指南</div><a href="https://1968.freeway.gov.tw/" target="_blank" rel="noopener">1968 即時路況</a></div>
+<div class="hero"><div><div class="tag">2027　/　02.04 — 02.10</div><h1>春節國道塞車戰情室</h1><p>選路段、看歷年車速，找出帶孩子返鄉的時段。<br><a href="#plans">只請一天，選 2/3 還是 2/11？ ↓</a></p></div>
+<svg class="scene" viewBox="0 0 460 165" aria-hidden="true">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd68b"/><stop offset="1" stop-color="#ef6845"/></linearGradient></defs>
+<circle cx="276" cy="82" r="64" fill="url(#sun)"/><g stroke="#f5c08a" stroke-linecap="round" stroke-width="3"><path d="M162 45h72m-37 9h44M319 68h95m-69-9h29M111 88h49"/></g>
+<path d="M0 147L97 76l50 26 50-33 72 41 74-29 52 21 65-30v93H0" fill="#336272"/>
+<path d="M0 142l89-36 38 8 65-23 67 24 100-19 40 21 61-10v58H0" fill="#23847e"/>
+<path d="M125 165Q149 137 252 130T248 108Q370 123 298 138T328 165Z" fill="#112937" stroke="#ecfbef" stroke-width="3"/><path d="M210 166Q202 144 273 133T270 113" fill="none" stroke="#ffc07f" stroke-width="3" stroke-dasharray="13 9"/>
+<g fill="#112837"><path d="M50 165l23-48 23 48m268 0 23-56 23 56m-7 0 17-40 17 40"/><rect x="138" y="105" width="5" height="45"/><rect x="109" y="79" width="63" height="29" rx="5" fill="#066159" stroke="#fff" stroke-width="2"/></g><g stroke="white" stroke-width="2" fill="none"><path d="M125 100V86m-5 6 5-6 5 6m7-4h25m-25 9h15"/></g>
+</svg></div></div></header>
+<main class="wrap"><section class="controls" id="controls">
+<div class="row"><div class="group" id="road" aria-label="國道"></div><div class="group" id="dir" aria-label="方向"></div><label><span class="sr">選擇路段</span><select id="route" aria-label="路段"></select></label></div>
+<div id="days"></div></section>
+<div class="title"><h2 id="title"></h2><button id="share">複製路況摘要</button></div>
+<section class="panel" id="rec" aria-live="polite"></section>
+<section class="metrics" aria-live="polite" id="metrics"></section>
+<section class="panel"><div class="title"><h2>幾點開始塞？</h2><span class="secondary">小客車實測 · 公里／小時</span></div>
+<p class="muted" id="km"></p><div id="hourly"></div><div id="inspect"></div><div id="match"></div>
+<details><summary>實測資料範圍與算法</summary>
+<p>本服務介接交通部高速公路局「交通資料庫」<a target="_blank" rel="noopener" href="https://tisvcloud.freeway.gov.tw/history/TDCS/M05A/">TDCS M05A</a>。採 2025、2026 年小年夜至初五的小客車（31）資料，僅選國 1、3、5 同向主線相鄰門架。依報表時間分組，不代表從家中出發或抵達的時間。</p>
+<p>每小時取 12 個五分鐘時階，對每對門架按車流量加權計算均速，再顯示其中最慢的一對。排除零車流、非正速度與超過時速 180 的資料，任一門架對不足 9 筆有效值時，該小時留白。以未滿 40 公里／小時為本頁低速門檻，兩年都低於門檻才列為重複低速。</p>
+<p>門架位置用編號換算概略里程，範圍可能延伸到相鄰交流道。最低區間速度無法代表全段均速，亦不能直接換算旅程時間。主線資料不含匝道等候。下方官方日比例採不同計算範圍，兩種數字分開呈現。</p>
+<button id="speedCsv">下載逐時最慢區間 CSV</button></details></section>
+<section class="panel"><div class="title"><h2 id="refTitle"></h2><select id="compareHour" aria-label="比較通過時間"><option value="0">00:00–01:00</option><option value="1">01:00–02:00</option><option value="2">02:00–03:00</option><option value="3">03:00–04:00</option><option value="4">04:00–05:00</option><option value="5">05:00–06:00</option><option value="6">06:00–07:00</option><option value="7">07:00–08:00</option><option value="8">08:00–09:00</option><option value="9">09:00–10:00</option><option value="10" selected>10:00–11:00</option><option value="11">11:00–12:00</option><option value="12">12:00–13:00</option><option value="13">13:00–14:00</option><option value="14">14:00–15:00</option><option value="15">15:00–16:00</option><option value="16">16:00–17:00</option><option value="17">17:00–18:00</option><option value="18">18:00–19:00</option><option value="19">19:00–20:00</option><option value="20">20:00–21:00</option><option value="21">21:00–22:00</option><option value="22">22:00–23:00</option><option value="23">23:00–24:00</option></select></div>
+<p class="muted" id="refName"></p><div id="refResults" aria-live="polite"></div><p id="refNote"></p>
+<p class="note">上方日期為 2027 年行程，數字取自 2024 年同樣週四起放七天的春節。比較的是所選路段最慢門架區間的逐時均速。兩天差距未達 5 km/h 時，本站視為差異小。南向比較去程，北向比較回程，與上方所選農曆日無關。</p></section>
+<section class="plan panel" aria-labelledby="plans">
+<h2 id="plans">帶孩子回家，哪天走比較好？</h2>
+<p class="muted">北部往中南部走國道 1 號，若全家能早起，小年夜南下過楊梅、初五北上過南屯都可優先選 06:00–08:00。若孩子需要先吃早餐或從南部出發得開好一陣子，下面兩個稍晚的時段也值得考慮。時間指通過指定路段，請依出發地往前推算。</p>
+<div class="trip"><div><b>返鄉｜小年夜或除夕早上</b><h3>2/4（四）或 2/5（五）<br>08:00–09:00 通過楊梅</h3><p>2025、2026 年這兩天的這一小時，楊梅至新竹系統最慢區間均速都超過 85 公里／小時。小年夜 11–14 時兩年都曾低於 40，別把這段留到午飯前後。</p><button data-plan="0,0,8">查小年夜南下</button></div>
+<div><b>收假｜初五提早北返</b><h3>2/10（三）<br>07:00–09:00 通過南屯</h3><p>近兩年初五，南屯至后里這兩小時的最慢區間均速都達 90 公里／小時，10–12 時都低於 40。從南部出發若趕不上，可以前一天先到中部住一晚。</p><button data-plan="5,6,7">查初五北上</button></div></div>
+<h3>只請一天，我會怎麼排？</h3>
+<p><strong>孩子 2/11 要開學，優先考慮請 2/3（三）。</strong> 2/3 到 2/10 可連休 8 天，適合需要分兩段開、提前一天整理行李的家庭。若只想避塞，不一定要請。2024 年同樣是 7 天連假，早上 8 點楊梅段反而是小年夜較快。留到 2/4 早上走也合理。</p>
+<p><strong>孩子不用到校、可以多住一晚，再考慮請 2/11（四）。</strong> 2/4 到 2/11 可連休 8 天。若只能上午 10 點到台中，2024 年南屯至后里初五最慢區間均速 28.8 公里／小時，初六同時段 92.9 公里／小時。這是單年參考，下午仍可能有通勤車潮。</p>
+<p class="note">按政府行政機關行事曆估算。<a href="https://www.wfjh.ntpc.edu.tw/p/406-1000-11717%2Cr54.php?Lang=zh-tw" target="_blank" rel="noopener">新北市中小學</a>第二學期 2/11 開學，幼兒園、托嬰和輪班家庭請以各自安排為準。行前先排好餵奶、換尿布和休息站，時間不夠就延後，不用為了趕時段犧牲休息。</p>
+</section>
+
+<section class="panel"><div class="title"><h2>同一天，哪年最塞？</h2><span class="secondary">每日壅塞比例</span></div><p class="muted">點選任一格切換日期。色塊越深，時速低於 40 公里的路段與時段占比越高。</p>
+<div id="matrix"></div><div class="legend" id="legend"></div><p id="same"></p></section>
+<section class="panel"><div class="title"><h2>上午、下午路況紀錄</h2><span class="secondary">2023 – 2026</span></div>
+<p class="muted">整理高公局當日通報。列出重點路段及與其重疊的區間，點地名可查原文。</p><div id="bulletins"></div><p class="note">「未列入」代表通報未點名此區間，仍可能塞車。「缺通報」不列入統計。除夕下午使用 15 時通報，其餘下午使用 18 時通報，上午使用 12 時通報。</p></section>
+<section id="forecast" class="panel"></section>
+<section class="panel"><div class="title"><h2>同日其他路段</h2><span id="dayName" class="secondary"></span></div><p class="muted">依各路段歷年平均壅塞比例排序，點選路段查看詳情。</p><div id="rank"></div></section>
+<details class="panel" id="about"><summary>資料來源、計算方法與限制</summary>
+<p>以正月初一為基準，前兩天是小年夜，前一天為除夕，往後排到初五。所有日期與時間均採台灣時間。<a href="https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202605%2Fb3f2c62b-8de9-4e29-b8ea-64069be0cc2b.pdf&name=a.pdf&nfix=" target="_blank" rel="noopener">2027 年政府行政機關行事曆</a></p>
+<p>每日比例採高公局春節疏運檢討表中的公布值。分子是時速低於 40 公里的路段與半小時組合數，分母為該區間全日的路段與半小時組合總數。報告四捨五入至整數，0% 仍可能有短暫回堵。跨年取有資料年份的算術平均，不代表每輛車遇到塞車的機率或延誤時間。</p>
+<div id="sources"></div>
+<p>採各年度當期表列值，2022 採 2023 報告中的上年對照欄。不同報告可能回溯修訂。國 3 北向關西至大溪只有 2024、2025 兩年可比較。2026 另有逐時車速、當日通報與事前預報，不混入每日平均。</p>
+<p>上午、下午按當天實際路況段落人工比對，排除對未來的預判。每份通報每區間最多計一次，部分重疊或相近的範圍請查原文。農曆相同也會因假期長短、交通管制、天候及事故而不同。</p>
+<p>資料整理日 2027/1/1。行前請再查 <a href="https://1968.freeway.gov.tw/" target="_blank" rel="noopener">高速公路 1968</a> 與當年疏導措施。</p>
+<button id="csv">下載每日壅塞比例 CSV</button> <button id="newsCsv">下載通報對照 CSV</button></details>
+<footer>小日和｜親子研究室　·　資料來自交通部高速公路局</footer></main>
+<dialog id="copy"><p>複製下方摘要，分享給同行家人</p><textarea readonly rows="8"></textarea><form method="dialog"><button>關閉</button></form></dialog></body></html>

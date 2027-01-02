@@ -12,7 +12,7 @@
 ## 新頁面介面統一 v3（2027-01-01，分支 design/claude-ui-v3）
 
 - 新頁面共用 find.css 或各頁內嵌樣式，色彩與字體請沿用 DESIGN.md 的色票，不要再加新的綠色。
-- 目前版本：site-nav.js?v=4（check.cjs 會檢查）、find.css?v=2、app.js v022、daily.css?v=2。改動時記得一起遞增。
+- 目前版本：site-nav.js?v=5（check.cjs 會檢查）、find.css?v=2、app.js v023、daily.css?v=3。改動時記得一起遞增。
 - weekend、family-map、baby-prices 由 generate-discovery.cjs 產生，版本號要改在產生器再重建。
 
 ## 已完成
@@ -194,3 +194,7 @@ restaurants.html 的選店清單、餐廳卡片和 ItemList 依編輯推薦順�
 ## 2027-01-01｜已完成願望
 
 編號 2～6 是編輯整理的使用情境，保留原文「【編輯整理】」標記。編輯回覆最後一行可單獨填寫完整站內網址，只有 wishes.js 的 resultLinks 清單內網址會轉成連結。家長留言維持純文字。
+
+## 2027-01-01 春節國道
+
+cny-traffic.html 採靜態歷史資料。首頁與親子出遊共用導覽 v4。更新時同步確認農曆、假期長度、開學日、逐時資料與請假對照。node check.cjs 包含 check-cny.cjs。春節後可撤首頁季節入口。

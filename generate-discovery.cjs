@@ -91,7 +91,7 @@ function generate(db){
   const {tags,share}=pageExtras(slug,canonical)
   files[slug+'.html']=`<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 ${tags}<link rel="canonical" href="${canonical}"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="find.css?v=2"></head>
-<body data-page="${kind}"><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=4"></script>
+<body data-page="${kind}"><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script>
 <main><div class="hero"><small>親子研究室　／　${goods?'日常採買':'週末出門'}</small><h1>${title}</h1><p>${desc}</p></div>
 ${events?'<p><a href="events.html">全台大型活動｜依縣市、行政區和日期查詢 →</a></p>':''}<form id="filters">${inputs}<button type="reset">重設</button></form>
 <p class="note">${note}</p>

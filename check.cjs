@@ -286,7 +286,7 @@ for(const path of fs.readdirSync('.').filter(x=>x.endsWith('.html'))){
  const s=read(path)
  if(!/<body\b/i.test(s))continue // 排除純文字的網站驗證檔
  assert.equal((s.match(/id="kidlab-header"/g)||[]).length,1,path)
- assert.equal((s.match(/src="site-nav\.js\?v=4"/g)||[]).length,1,path)
+ assert.equal((s.match(/src="site-nav\.js\?v=5"/g)||[]).length,1,path)
  assert(!s.includes('<nav class="tabbar"'),path)
 }
 
@@ -376,3 +376,5 @@ console.log('OK policy watch',tracked.length)
  new vm.Script(page.split('<script>')[1].split('</script>')[0])
  console.log('OK baby food cases, sources and filters',cases.length)
 }
+
+require('./check-cny.cjs')

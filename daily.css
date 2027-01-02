@@ -25,12 +25,14 @@
 @media(max-width:650px){.family{padding:14px}.family-fields{display:grid;grid-template-columns:1fr 1fr}.shortcuts{display:grid;grid-template-columns:1fr 1fr;text-align:center}.shortcuts a{padding:10px 3px}.daily .tile{padding:17px}}
 
 /* 首頁最新專題：兩個並排的小卡，取代原本滿版大按鈕，讓主視覺更早出現 */
-.quicklinks{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:16px}
+.quicklinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-top:16px}
 .quicklinks a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:10px 16px;border-radius:16px;border:1px solid #E6E0D2;background:white;color:#1E362D;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 1px 2px rgba(30,54,45,.06)}
 .quicklinks a span{display:flex;align-items:center;gap:9px}
 .quicklinks a span:before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:#1F5C47}
 .quicklinks .q-wish span:before{background:#F2B544}
+.quicklinks .q-cny span:before{background:#93401F}
 .quicklinks svg{flex:none;color:#5F6E66}
 .quicklinks a:hover{border-color:#1F5C47;background:#E7F0E9}
 .quicklinks a span{white-space:nowrap}
+@media(max-width:760px){.quicklinks{grid-template-columns:1fr 1fr}.quicklinks .q-cny{grid-column:1/-1;order:-1}}
 @media(max-width:480px){.quicklinks{grid-template-columns:1.25fr 1fr;gap:8px}.quicklinks a{padding:10px 12px;font-size:14px;gap:4px}.quicklinks a span:before{display:none}}
