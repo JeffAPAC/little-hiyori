@@ -4,6 +4,8 @@
 
 ## 主要頁面
 
+- [今日育兒好康](https://kidlabtw.com/offers.html) 查親子優惠與官方限制，試算全家票價和每片實付。按台北日期隱藏過期項目。
+
 - [2027 春節國道塞車戰情室](https://kidlabtw.com/cny-traffic.html) 按農曆日比較國道 1、3、5 號的歷史車速、返鄉與收假建議，含請假一天試算。
 
 - [學區與入學預測](https://kidlabtw.com/schools.html)：南港、內湖、汐止、松山、文山、中和、永和、三重、蘆洲、士林共 90 校的 113–115 學年度國小額滿紀錄與 116 學年度預測。文山區 19 所市立國小可由 https://kidlabtw.com/schools.html#wenshan 查詢。[中和 9 校](https://kidlabtw.com/schools.html#zhonghe)、[永和 5 校](https://kidlabtw.com/schools.html#yonghe)、[三重 14 校](https://kidlabtw.com/schools.html#sanchong)、[蘆洲 5 校](https://kidlabtw.com/schools.html#luzhou)、[士林 19 校](https://kidlabtw.com/schools.html#shilin) 按市立國小列出。長期人口推估涵蓋南港、內湖、汐止。非即時缺額或錄取率。

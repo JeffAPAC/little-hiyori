@@ -744,3 +744,15 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2027-01-01 春節國道
 
 高公局 https://tisvcloud.freeway.gov.tw/history/TDCS/M05A/ 車種 31，2025、2026 小年夜到初五和 2024/2/7、8、14、15。門架對單小時至少九筆有效值，按流量加權後選最低。疏運檢討、通報、人事行政總處連假表連結見頁面與 cny-data.js。新北第二學期開學日 https://www.wfjh.ntpc.edu.tw/p/406-1000-11717%2Cr54.php?Lang=zh-tw
+
+
+## 2027-01-02｜今日育兒好康
+
+- 小人國｜捐發票換優惠票（捐發票優惠） [捐發票辦法](https://wow.com.tw/tw/news/show.aspx?num=3516&page=1)、[官網票價與停車費](https://wow.com.tw/tw/about/price.aspx)
+- 六福村｜新年幸運碼（元旦限定） [交通部公告](https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=c6e0a02b-792b-4f19-899b-b3586ec77d98)、[免票資格](https://www.leofoovillage.com.tw/Infos/Tickets)
+- 好市多｜一級幫黏貼型 L（待核價） [查看商品](https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-L-156-Piece/p/246571)
+- 台北親子館｜活動報名日（免費入館） [活動報名](https://welfare.gov.taipei/Kids/ParentChild/ParentChildActivity)、[入館預約](https://welfare.gov.taipei/Kids/ParentChild/ParentChildReservation_02)、[市府說明](https://dosw.gov.taipei/News_Content.aspx?n=ECD24F27761B54C4&s=1423C84690F0CFB5&sms=EBA8590AB15CF80C)
+- 宜蘭悅川｜一月住房（限量方案） [一月專案](https://www.waldenhotels.com/news/ins.php?index_id=875)、[加人規則](https://www.waldenhotels.com/room/price.php)
+- momo｜一級幫散熱拉拉褲（指定商品滿額折） [查看滿額活動](https://www.momoshop.com.tw/product/14974141)
+
+小人國採優惠票 690、490 元比較，停車另列。六福村活動頁重新開啟時導到錯誤頁，只採交通部列明的身分證字號條件。親子館按月曆推估報名日。好市多兩種標示未能核實成交價，只列核價提醒。momo 僅列指定商品門檻。悅川限兩人起價，未查空房。
