@@ -4,6 +4,8 @@
 
 ## 主要頁面
 
+- [寶寶哭聲小幫手](https://kidlabtw.com/baby-cry.html) 本機偵測疑似哭聲、手動照護清單與安撫紀錄。無法由哭聲判定原因或疾病。
+
 - [今日育兒好康](https://kidlabtw.com/offers.html) 查親子優惠與官方限制，試算全家票價和每片實付。按台北日期隱藏過期項目。
 
 - [2027 春節國道塞車戰情室](https://kidlabtw.com/cny-traffic.html) 按農曆日比較國道 1、3、5 號的歷史車速、返鄉與收假建議，含請假一天試算。

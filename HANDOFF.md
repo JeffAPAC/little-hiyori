@@ -207,3 +207,9 @@ offers.html 的 offers 清單為人工核稿快照，未串接私人提醒。日
 ## 2027-01-02｜手機版與桌面驗收
 
 飯店頁三項摘要在 400px 以下改用三欄，日期欄較寬。測試入口見 tests/README.md。測試輸出不要提交，正式站部署維持原流程。
+
+## 2027-01-02｜寶寶哭聲小幫手（試用版）
+
+[哭聲工具](baby-cry.html) 使用 HTTPS、AudioWorklet 與按需載入的 MediaPipe Tasks Audio 0.10.35、YAMNet v1。短片段分數達 0.3 且至少兩段才提示疑似哭聲，門檻未經臨床驗證。保持照護提示只依手動勾選。不可上傳或保存音訊。只有安撫方法與時間留在 kidlab.cry.care.v1（最多 20 筆）。
+
+執行 node tests/cry.cjs，使用模擬模型與合成訊號。另需連網實測模型下載、iOS Safari 與 Android Chrome 的權限、取消和背景切換。不可將家庭錄音加入版本庫。

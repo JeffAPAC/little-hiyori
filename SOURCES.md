@@ -792,3 +792,13 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 ## 2027-01-02｜手機版與桌面驗收
 
 本次只調整版面及測試，使用站內既有資料及虛構試算值。未新增報價、福利或育兒主張，未更動內容查核日期。
+
+## 2027-01-02｜寶寶哭聲小幫手（試用版）
+
+依國健署與 NHS 整理安撫和急症提醒。研究限於嬰兒哭聲辨因，模型只辨識聲音類別。
+- [國民健康署｜避免劇烈搖晃嬰兒](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8111)
+- [英國 NHS｜寶寶哭鬧與安撫方法](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)
+- [英國 NHS｜需要緊急就醫的徵象](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)
+- [嬰兒哭聲研究｜僅憑聲音判別原因的限制](https://pubmed.ncbi.nlm.nih.gov/39242685/)
+- [Google MediaPipe｜聲音分類](https://developers.google.com/edge/mediapipe/solutions/audio/audio_classifier)
+- [AudioSet｜嬰兒哭聲類別](https://research.google.com/audioset/ontology/baby_cry_infant_cry.html)
