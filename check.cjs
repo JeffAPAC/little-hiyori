@@ -366,7 +366,11 @@ console.log('OK policy watch',tracked.length)
  for(const html of [watch,records.get('wheels')])assert(html.includes('2027-08-26') && html.includes('請勿購買或餵食'))
  const log=read('SOURCES.md')
  const packLinks=[...page.matchAll(/<a class="pack" href="([^"]+)"[^>]*><img src="([^"]+)" alt="([^"]+)"[^>]*>/g)]
- assert(packLinks.length>=26 && page.includes('id="photos"') && page.includes('id="photo-view"'))
+ const borderPhotos=[...records.get('border').matchAll(/<a class="pack" href="([^"]+)" aria-label="[^"]+"/g)]
+ assert.equal(borderPhotos.length,5)
+ assert(!records.get('border').includes('<img '))
+ for(const [,url] of borderPhotos)assert(url.startsWith('https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p') && log.includes(url))
+ assert(packLinks.length>=21 && page.includes('id="photos"') && page.includes('id="photo-view"'))
  for(const [markup,original,thumb,alt] of packLinks){
   for(const url of [original,thumb])assert(url.startsWith('https://') && log.includes(url),alt)
   assert(markup.includes('loading="lazy"') && markup.includes('referrerpolicy="no-referrer"'),alt)
