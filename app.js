@@ -205,7 +205,7 @@ function render(){
  const n=saved.filter(x=>entries.some(e=>e[2]===x)).length
  kidNav('#'+page,initial,n)
  const body=daily&&Object.hasOwn(daily.pages,page)?daily.view(page):page==='home'?(daily&&Family.active?daily.home()+reports():home()):inner()
- const policyLink=page==='home'?`<div class="wrap" style="padding-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="primary" style="flex:2 1 154px;padding-inline:9px" href="benefits.html#watch">2027 政策追蹤 ${icon('arrow',18)}</a><a class="primary" style="background:#90432b;flex:2 1 172px;padding-inline:9px" href="cny-traffic.html">春節國道塞車戰情室 ${icon('arrow',18)}</a><a class="primary" style="background:#f7e5af;color:#214739;flex:1 1 114px;padding-inline:9px" href="wishes.html">家長許願池 ${icon('arrow',18)}</a></div>`:''
+ const policyLink=page==='home'?`<nav class="wrap quicklinks" aria-label="最新專題"><a class="q-policy" href="benefits.html#watch"><span>2027 政策追蹤</span>${icon('arrow',18)}</a><a class="q-cny" href="cny-traffic.html"><span>春節國道塞車戰情室</span>${icon('arrow',18)}</a><a class="q-wish" href="wishes.html"><span>家長許願池</span>${icon('arrow',18)}</a></nav>`:''
  $('main').innerHTML=policyLink+(daily?Family.controls():'')+body
  if(daily){
  Family.bind(()=>{filter='全部';if(Object.hasOwn(ageOf,page))location.hash='home';else render()})

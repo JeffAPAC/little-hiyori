@@ -113,9 +113,10 @@ const kidNav=(()=>{
  const base=home?'':'index.html'
  root.innerHTML=`<style>
  *{box-sizing:border-box}
- header{margin:auto;width: min(1160px,96%);display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:6px;font:700 15px/1.5 system-ui,"Noto Sans TC",sans-serif;color:#203e35}
+ header{margin:auto;width:min(1160px,100% - 2*clamp(18px,4vw,40px));display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:6px;font:700 15px/1.5 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;color:#1E362D}
+ a:focus-visible,summary:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
  a,summary{cursor:pointer;text-decoration:none;color:inherit;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:24px;padding:9px 12px}
- .brand{padding:0;gap:9px}.brand svg{width:38px;height:38px}.brand-name{display:grid;line-height:1.15;letter-spacing:2px}.brand b{font-size:21px}.brand small{font-size:11px}
+ .brand{padding:0;gap:9px}.brand svg{width:38px;height:38px}.brand-name{display:grid;line-height:1.15;letter-spacing:2px}.brand b{font-size:21px;font-weight:800}.brand small{font-size:11px}
  .saved{background:white;border:1px solid #d6dfd6;color:#1d5745}.count:empty{display:none}
  nav{display:flex;gap:3px;align-items:center}details{position:relative}summary{list-style:none}summary::-webkit-details-marker{display:none}
  summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}

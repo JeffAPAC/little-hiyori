@@ -9,6 +9,12 @@
 
 - GitHub 帳號驗證、DNS 檢查及強制 HTTPS 已完成。首頁的 Google 驗證標記須保留。
 
+## 新頁面介面統一 v3（2027-01-01，分支 design/claude-ui-v3）
+
+- 新頁面共用 find.css 或各頁內嵌樣式，色彩與字體請沿用 DESIGN.md 的色票，不要再加新的綠色。
+- 目前版本：site-nav.js?v=5（check.cjs 會檢查）、find.css?v=2、app.js v023、daily.css?v=3。改動時記得一起遞增。
+- weekend、family-map、baby-prices 由 generate-discovery.cjs 產生，版本號要改在產生器再重建。
+
 ## 已完成
 
 - 免費首頁 87 則卡片（37 則育兒內容、50 間飯店）。第一筆是首頁固定遊戲，收藏以標題為鍵。改標題前先處理舊收藏。

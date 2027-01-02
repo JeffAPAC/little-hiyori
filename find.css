@@ -1,2 +1,59 @@
-*{box-sizing:border-box}body{margin:0 auto;padding:0 5%;max-width:1280px;background:#faf8f1;color:#233f37;font:16px/1.65 system-ui,"Noto Sans TC",sans-serif}a{color:#17614b;text-underline-offset:4px}header,nav,.source,.actions,.share,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.source{justify-content:space-between}header,footer{padding:24px 0}header a,.actions a,.share a{text-decoration:none;font-weight:650}.brand{font: bold 25px serif}.hero{padding:30px 5%;border-radius:28px;background:radial-gradient(circle at 91% 0%,#f9d485 0 8%,transparent 8.2%),#e2efe4}body[data-page=goods] .hero{background-color:#f8e8d6}body[data-page=places] .hero{background-color:#e2eef1}h1,h2,p{margin:8px 0}h1{font:700 clamp(28px,4vw,46px)/1.35 serif}h2{font-size:21px;line-height:1.45}small{font-weight:700;letter-spacing:.07em;color:#426754}form{margin:20px 0 10px;align-items:end}label{flex:1 1 125px;font-size:14px;font-weight:600}label:first-child{flex:2 1 175px}input,select,button,.share a{font:inherit;font-size:16px;min-height:44px;border-radius:13px;background:white;border:1px solid #bccdbf;padding:8px 12px;color:inherit}input:not([type=checkbox]),select{width:100%;display:block}input[type=checkbox]{width:19px;accent-color:#17614b}.check{display:flex;align-items:center}button,summary{cursor:pointer}button,.share a{background:#205945;color:white;border:0}.share button{color:#205945;background:#eef5eb}button:hover,.share a:hover{filter:brightness(.93)}.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}article{border-radius:22px;padding:22px;border:1px solid #e4e5d9;background:white;display:flex;flex-direction:column;scroll-margin:15px}article:target{outline:3px solid #dd8b43}strong{font-size:19px;color:#9b4725}.source{margin-top:auto;padding:18px 0 10px}.source span,.note,footer{font-size:14px;color:#536b5f}.share{padding-top:12px;border-top:1px dashed #dbdfd2}#total{margin:22px 0 14px;font-weight:700}details{padding:8px 0}iframe{width:100%;height:360px;border:0;border-radius:18px}#map{scroll-margin-top:10px}#map h2{margin-top:20px}[hidden]{display:none!important}
-@media(max-width:640px){header{gap:8px;padding:14px 0}nav{font-size:14px;gap:5px 12px}.hero{padding:20px}.hero p{font-size:15px}form{gap:8px}label:first-child{flex-basis:100%}article{padding:18px}}
+/* 探索頁共用樣式（週末活動、親子館地圖、尿布查價、親子餐廳）。色彩、字體、圓角沿用 DESIGN.md 與 style.css 的 token。 */
+:root{--paper:#FBF8F1;--ink:#1E362D;--ink-2:#46574E;--ink-3:#5F6E66;--line:#E6E0D2;--line-2:#D5CDBA;--green:#1F5C47;--green-d:#15412F;--green-50:#E7F0E9;--green-100:#D3E5D8;--sun:#F2B544;--sun-700:#7F5310;--clay-700:#93401F;--sky-50:#E4EEF2;--font:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;--gutter:clamp(18px,4vw,40px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--font);-webkit-text-size-adjust:100%}
+body>:not(.site-head):not(script):not(dialog){width:min(1160px,100% - 2*var(--gutter));margin-inline:auto}
+main{padding-top:24px}
+a{color:var(--green);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+header,nav,.source,.actions,.share,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.source{justify-content:space-between}
+header,footer{padding:24px 0}
+header a,.actions a,.share a{text-decoration:none;font-weight:700}
+.brand{font:800 24px/1.35 var(--font)}
+.hero{padding:clamp(22px,4vw,40px) clamp(20px,4vw,44px);border-radius:24px;background:radial-gradient(circle at 97% 0%,#f9d485 0 80px,transparent 81px),var(--green-50)}
+body[data-page=goods] .hero{background-color:#F8E8D6}
+body[data-page=places] .hero{background-color:var(--sky-50)}
+.hero p{color:var(--ink-2);max-width:44em}
+h1,h2,p{margin:8px 0}
+h1,h2,h3{font-weight:800;line-height:1.35;text-wrap:balance}
+h1{font-size:clamp(28px,4.2vw,44px);letter-spacing:.02em}
+h2{font-size:21px;line-height:1.45}
+small{font-weight:700;letter-spacing:.07em;color:var(--sun-700)}
+form{margin:20px 0 10px;align-items:end}
+label{flex:1 1 125px;font-size:14px;font-weight:700;color:var(--ink-2)}
+label:first-child{flex:2 1 175px}
+input,select,button,.share a{font:inherit;font-size:16px;min-height:44px;border-radius:12px;background:white;border:1px solid var(--line-2);padding:8px 12px;color:var(--ink)}
+input:not([type=checkbox]),select{width:100%;display:block;margin-top:4px}
+input[type=checkbox]{width:19px;accent-color:var(--green)}
+.check{display:flex;align-items:center;gap:6px}
+button,summary{cursor:pointer}
+button,.share a{background:var(--green);color:white;border:0;font-weight:700}
+.share button{color:var(--green);background:var(--green-50)}
+button:hover,.share a:hover{background:var(--green-d);color:white}
+.share button:hover{background:var(--green-100);color:var(--green-d)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px}
+article{border-radius:16px;padding:22px;border:1px solid var(--line);background:white;display:flex;flex-direction:column;scroll-margin:120px;box-shadow:0 1px 2px rgba(30,54,45,.06)}
+article:target{outline:3px solid var(--sun)}
+strong{font-size:19px;color:var(--clay-700)}
+.source{margin-top:auto;padding:18px 0 10px}
+.source span,.note,footer{font-size:14px;color:var(--ink-3)}
+.share{padding-top:12px;border-top:1px dashed var(--line-2)}
+#total{margin:22px 0 14px;font-weight:700}
+details{padding:8px 0}
+summary{font-weight:700;color:var(--green)}
+iframe{width:100%;height:360px;border:0;border-radius:16px}
+#map{scroll-margin-top:120px}
+#map h2{margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:640px){
+ header{gap:8px;padding:14px 0}
+ nav{font-size:14px;gap:5px 12px}
+ main{padding-top:16px}
+ .hero{padding:20px;background-image:radial-gradient(circle at 100% 0%,#f9d485 0 40px,transparent 41px)}
+ .hero p{font-size:15px}
+ form{gap:8px}
+ label:first-child{flex-basis:100%}
+ article{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
