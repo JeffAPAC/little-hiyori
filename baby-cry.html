@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寶寶哭聲小幫手｜10 秒哭聲偵測與安撫紀錄・小日和</title>
+<meta name="description" content="在手機上辨識疑似嬰兒哭聲，依喝奶、睡眠與尿布線索逐項確認，記下哪個方法有用。免註冊，錄音不上傳。">
+<link rel="canonical" href="https://kidlabtw.com/baby-cry.html">
+<meta property="og:url" content="https://kidlabtw.com/baby-cry.html">
+<meta property="og:title" content="寶寶哭聲小幫手｜小日和">
+<meta property="og:image" content="https://kidlabtw.com/og-cover.jpg">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css?v=006">
+<link rel="stylesheet" href="baby-cry.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="site-head solid" id="kidlab-header"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=6"></script>
+<main id="main" class="wrap" tabindex="-1">
+<header class="intro">
+ <div><p class="eyebrow">育兒日常　／　試用版</p>
+ <h1>寶寶哭聲小幫手</h1>
+ <p>聽聽有沒有哭聲，再從寶寶的動作和作息找線索。</p></div>
+ <svg viewBox="0 0 180 100" width="180" aria-hidden="true" fill="none" stroke="#1F5C47" stroke-width="3.5" stroke-linecap="round">
+ <circle cx="89" cy="50" r="46" fill="#F9D990" stroke="none"/>
+ <path d="M48 49q0-34 41-34t41 34c15-6 16 20 0 17q-7 21-41 21T48 66c-15 3-15-23 0-17Z" fill="#fffaf0"/>
+ <path d="M77 16c-8 20 21 22 18 9-1-6-9-4-8 0M64 50q6 6 12 0m25 0q6 6 12 0M82 65q7 7 14 0"/>
+ <path stroke="#e89275" stroke-width="6" d="M61 61h6m44 0h6"/>
+ <path d="M5 49v5m9-15v25m9-20v15m132-15v15m9-20v25m9-15v5"/>
+ </svg>
+</header>
+<aside class="urgent"><b>先看寶寶。</b>呼吸困難、嘴唇發紫或叫不醒，請立即撥 <a href="tel:119">119</a>，不要等錄音。哭聲異常或一直無法安撫，請儘速就醫。</aside>
+<div class="columns">
+<section class="listen">
+ <h2>聽一段哭聲</h2>
+ <p>AI 只能辨識疑似哭聲，無法判斷餓了、疼痛或生病。</p>
+ <div class="meter" aria-hidden="true"><div id="wave"></div><b id="seconds">10 秒</b></div>
+ <button type="button" class="primary" id="record" disabled>
+ <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v4m-3 0h6"/></svg>
+ <span>開始錄音 10 秒</span></button>
+ <p id="message" role="status">按下後才會下載模型並要求麥克風權限。錄音只在本機分析，不上傳、不留存。</p>
+ <a class="bypass" href="#care" id="skip">不錄音，直接看照護清單 ↓</a>
+</section>
+<section id="care" tabindex="-1">
+ <h2>現在可以先看什麼？</h2>
+ <p>勾選你看到的情形，可複選。下方提示只依勾選內容排列。</p>
+ <div class="cues">
+ <label><input type="checkbox" value="milk">快到平常喝奶時間</label>
+ <label><input type="checkbox" value="nap">打哈欠、想睡了</label>
+ <label><input type="checkbox" value="diaper">尿布濕了或髒了</label>
+ <label><input type="checkbox" value="hug">抱起來比較平靜</label>
+ </div>
+ <div id="tips" aria-live="polite">先看看尿布和衣物，再觀察寶寶是否想喝奶、想休息或需要抱抱。輕聲安撫，切勿用力搖晃。</div>
+ <button type="button" id="resetCues" hidden>清除勾選</button>
+</section>
+</div>
+<noscript>請開啟 JavaScript 以使用錄音、互動提示和紀錄功能。</noscript>
+<section class="log">
+ <h2>這次怎麼安撫下來的？</h2>
+ <p>點一下記下時間和方法，只存在這個瀏覽器，最多保留 20 筆。共用裝置上的人也能看到。</p>
+ <div id="actions"></div>
+ <p id="saved" role="status"></p>
+ <details id="history"><summary>查看安撫紀錄 <span id="count"></span></summary>
+ <p id="summary"></p><ol id="entries"></ol>
+ <button type="button" id="clear" hidden>清除全部紀錄</button>
+ </details>
+</section>
+<details class="notes">
+ <summary>辨識限制、隱私與查核來源</summary>
+ <p>第一次錄音需連網，從 jsDelivr 和 Google 下載 MediaPipe 與 YAMNet。錄音期間請保持頁面開啟。音訊只在記憶體中處理，離開或取消就停止。安撫紀錄不含音檔、勾選內容或辨識結果。</p>
+ <p>背景電視、人聲和距離都可能造成誤判。工具以數個短片段比對聲音類別，沒有偵測到哭聲也不能排除身體不適。這裡不提供醫療診斷或持續監護。安撫有效也無法證明哭泣原因。</p>
+ <p>查核日期 <time datetime="2027-01-02">2027 年 1 月 2 日</time></p>
+ <ul>
+ <li><a href="https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&amp;pid=8111" rel="noreferrer">國民健康署｜避免劇烈搖晃嬰兒</a></li>
+ <li><a href="https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/" rel="noreferrer">英國 NHS｜寶寶哭鬧與安撫方法</a></li>
+ <li><a href="https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/" rel="noreferrer">英國 NHS｜需要緊急就醫的徵象</a></li>
+ <li><a href="https://pubmed.ncbi.nlm.nih.gov/39242685/" rel="noreferrer">嬰兒哭聲研究｜僅憑聲音判別原因的限制</a></li>
+ <li><a href="https://developers.google.com/edge/mediapipe/solutions/audio/audio_classifier" rel="noreferrer">Google MediaPipe｜聲音分類</a>、<a href="https://research.google.com/audioset/ontology/baby_cry_infant_cry.html" rel="noreferrer">AudioSet｜嬰兒哭聲類別</a></li>
+ </ul>
+</details>
+<a class="back" href="index.html#health">← 回到副食品與健康</a>
+</main>
+<script src="baby-cry.js?v=1"></script>
+</body>
+</html>
