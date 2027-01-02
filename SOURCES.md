@@ -788,3 +788,7 @@ Threads 公開搜尋未取得可讀原文。不採轉載截圖和未核實傳聞
 - Weis｜肉桂蘋果泥 90 g · Weis　[美國 FDA](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce) · [圖檔](https://www.fda.gov/files/styles/recall_image_small/public/image-3_110.jpg?itok=4WKk3I8V)
 - Beech-Nut｜Stage 1 Single Grain Rice Cereal · 瓶身正面　[美國 FDA](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and) · [圖檔](https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%201_2.jpg?itok=eb0yExA1)
 - Beech-Nut｜Stage 1 Single Grain Rice Cereal · 瓶底批號　[美國 FDA](https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and) · [圖檔](https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%202.jpg?itok=rZ1QSwlg)
+
+## 2027-01-02｜手機版與桌面驗收
+
+本次只調整版面及測試，使用站內既有資料及虛構試算值。未新增報價、福利或育兒主張，未更動內容查核日期。

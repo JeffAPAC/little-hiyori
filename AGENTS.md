@@ -43,3 +43,7 @@
 ## 2026-12-30｜共用頁首
 
 每個公開 HTML 頁面保留唯一 #kidlab-header 及緊鄰的 site-nav.js。導覽資料只改 site-nav.js 的 groups。改版需同步兩個產生器與所有引用頁。
+
+## 2027-01-02｜手機版與桌面驗收
+
+介面變更先讀 DESIGN.md 和 tests/README.md，保留相同寬度的前後截圖。執行 node check.cjs 及 node tests/ui.cjs。註明版本、未測平台與外連檢查範圍。
