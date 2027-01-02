@@ -28,9 +28,11 @@ async function test(browser,width){
     await one('#fa').waitFor()
     await layout()
     await p.screenshot({path:'test-results/home-'+width+'.png'})
-    const bounds=await one('.family .shortcuts a:last-child').boundingBox()
-    console.log(width,'school link',bounds)
-    assert.equal(await one('.family a[href="schools.html"]').count(),1)
+    const school=p.locator('footer a[href="schools.html"]')
+    assert.equal(await school.count(),1)
+    assert(await school.isVisible())
+    const bounds=await school.boundingBox()
+    assert(bounds && bounds.x>=0 && bounds.x+bounds.width<=width+1)
     assert(await p.locator('footer a[href^="https://"][rel~=noopener]').count()>=2)
     await one('#fa').selectOption({label:'9 個月'})
     await one('#fb').selectOption({label:'5 歲'})
@@ -85,6 +87,6 @@ async function test(browser,width){
 }
 ;(async()=>{
   const browser=await chromium.launch()
-  try{for(const width of [390,1440,320])await test(browser,width)}
+  try{for(const width of [390,1440,320,768])await test(browser,width)}
   finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

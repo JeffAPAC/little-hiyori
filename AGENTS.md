@@ -26,6 +26,24 @@
 
 地方福利的逐項查核紀錄見 SOURCES.md。網頁欄位和 16 地區的托育入口由 check.cjs 檢查。
 
-## 2026-12-30｜手機版與桌面驗收
+## 2026-12-30｜週末、地圖、查價與網站成效
+
+依 OPERATIONS.md 更新出遊與查價資料，保留分享 ID，禁止把家庭設定、地點搜尋、收藏或購物試算放進分享網址。Cloudflare 只使用公開的前端網站代碼，勿加入任何管理密鑰。
+
+## 2026-12-30｜出遊與育兒分類
+
+分類入口集中在 site-nav.js 的 groups，保留舊網址，勿在 Family.controls 重建捷徑列。增刪餐廳同步維護清單、卡片、ItemList、check.cjs 與 SOURCES.md。
+
+## 2026-12-30｜展開式導覽
+
+保留原生 details / summary 和子項網址，點大分類不換頁。
+
+保持桌機與手機導覽都在頁首，勿恢復底部導覽或分類中間頁。
+
+## 2026-12-30｜共用頁首
+
+每個公開 HTML 頁面保留唯一 #kidlab-header 及緊鄰的 site-nav.js。導覽資料只改 site-nav.js 的 groups。改版需同步兩個產生器與所有引用頁。
+
+## 2027-01-02｜手機版與桌面驗收
 
 介面變更先讀 DESIGN.md 和 tests/README.md，保留相同寬度的前後截圖。執行 node check.cjs 及 node tests/ui.cjs。註明版本、未測平台與外連檢查範圍。

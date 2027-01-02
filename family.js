@@ -26,7 +26,7 @@ const Family=(()=>{
  <label>第二個孩子<select id="fb" ${a?'':'disabled'}>${opts(['未設定',...ages.slice(1)],b)}</select></label>
  <button id="fclear">清除設定</button></div>
  <small>${persistent?'只存於此瀏覽器，年齡需自行更新。':'無法儲存，設定僅本頁有效。'} 查補助請核對戶籍地。</small>
- <div class="shortcuts">${[['weekend','週末去哪玩'],['health','副食品與健康'],['compare','用品與送托'],['guide','孕期到入學']].map(([id,t])=>'<a href="#'+id+'" '+(location.hash==='#'+id?'aria-current="page"':'')+'>'+t+'</a>').join('')}</div></section>`
+ </section>`
  }
  function bind(refresh){
  const el=id=>document.getElementById(id)

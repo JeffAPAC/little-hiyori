@@ -45,3 +45,23 @@ GitHub Pages 由 main 經 Actions 發佈 _site。修改後確認 Pages 部署成
 ## 2026-12-30 地方育兒福利
 
 從首頁「育兒政策」查詢各地福利。選縣市、年齡可縮小結果，16 縣市增修 54 張福利卡及托育窗口，逐項來源見 SOURCES.md。
+
+## 2026-12-30｜週末、地圖、查價與網站成效
+
+[雙北活動](weekend.html) · [親子館地圖](family-map.html) · [用品價格](baby-prices.html)。編輯 discovery.json 後跑 `node generate-discovery.cjs`、`node check.cjs`。分享功能使用 share.js。Cloudflare Web Analytics 只在 Pages 發佈目錄加入，操作見 [成效與維護](OPERATIONS.md)。
+
+## 2026-12-30｜雙北親子餐廳嚴選
+
+[雙北親子餐廳嚴選](restaurants.html) 收錄 8 間附兒童遊戲空間的餐廳，依編輯推薦星等排序，列出各店玩法、推薦理由與限制。
+
+## 2026-12-30｜出遊與育兒分類
+
+[育兒日常](index.html#care) 整合分齡、健康、送托、查價及親子互動。[親子出遊](index.html#outings) 整合餐廳、活動、地圖與飯店。[補助與入學](index.html#services) 提供政策與學區工具。首頁保留家庭設定，右上角可開啟收藏。
+
+## 2026-12-30｜展開式導覽
+
+點育兒日常、親子出遊或補助與入學可直接展開子選單，選定功能才跳轉。
+
+## 2026-12-30｜共用頁首
+
+首頁、補助地圖、學區、出遊工具、旅宿詳情與報導共用頁首。點大分類在原處展開，點子項才前往內容。

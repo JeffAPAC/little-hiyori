@@ -27,7 +27,7 @@ function build(hotels,criteria){
 <meta property="og:title" content="${title}"><meta property="og:description" content="${intro}"><meta property="og:url" content="${url}"><meta property="og:type" content="website"><meta property="og:image" content="${base}og-cover.jpg">
 <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=006"><link rel="stylesheet" href="hotels.css?v=11">
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script></head>
-<body><main class="guide"><nav><a href="index.html">小日和</a> ／ <a href="hotels.html">親子飯店研究室</a> ／ ${r}</nav>
+<body><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script><main class="guide"><nav><a href="index.html">小日和</a> ／ <a href="hotels.html">親子飯店研究室</a> ／ ${r}</nav>
 <h1>${r}親子飯店 ${list.length} 間<br>${topic}</h1><p>${intro}</p>
 <a class="primary" href="hotels.html?area=${encodeURIComponent(r)}">篩選及比較${r}住宿</a>
 <nav class="guides" aria-label="跳至飯店">${list.map(h=>`<a href="#${h.id}">${esc(h.name)}</a>`).join('')}</nav>
@@ -60,7 +60,7 @@ function render(hotels,criteria,regional,data){
 <meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:type" content="article"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}og-cover.jpg">
 <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css?v=006"><link rel="stylesheet" href="hotels.css?v=11">
 <script type="application/ld+json">${JSON.stringify(json).replaceAll('<','\\u003c')}</script></head>
-<body><main class="guide research"><nav>${crumb.slice(0,-1).map(([n,u])=>link(u,n)).join(' ／ ')}</nav>
+<body><div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script><main class="guide research"><nav>${crumb.slice(0,-1).map(([n,u])=>link(u,n)).join(' ／ ')}</nav>
 ${content}
 <footer><p>小日和親子研究室 · ${link('hotels.html','50 間親子飯店')} ／ ${link('hotel-prices.html','平假日比價')} ／ ${link('hotel-parents.html','家長經驗')}</p><small>公開資料查核 ${checked}。未電話確認或實地入住，請以入住日書面報價與館方規定為準。</small></footer></main>${script}</body></html>\n`
  }

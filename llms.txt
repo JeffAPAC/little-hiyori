@@ -4,7 +4,11 @@
 
 ## 主要頁面
 
-- [學區與入學預測](https://kidlabtw.com/schools.html)：南港、內湖、汐止 113–115 學年度國小額滿紀錄、出生數與 2026–2031 區域人口推估。非即時缺額或錄取率。
+- [今日育兒好康](https://kidlabtw.com/offers.html) 查親子優惠與官方限制，試算全家票價和每片實付。按台北日期隱藏過期項目。
+
+- [2027 春節國道塞車戰情室](https://kidlabtw.com/cny-traffic.html) 按農曆日比較國道 1、3、5 號的歷史車速、返鄉與收假建議，含請假一天試算。
+
+- [學區與入學預測](https://kidlabtw.com/schools.html)：南港、內湖、汐止、松山、文山、中和、永和、三重、蘆洲、士林共 90 校的 113–115 學年度國小額滿紀錄與 116 學年度預測。文山區 19 所市立國小可由 https://kidlabtw.com/schools.html#wenshan 查詢。[中和 9 校](https://kidlabtw.com/schools.html#zhonghe)、[永和 5 校](https://kidlabtw.com/schools.html#yonghe)、[三重 14 校](https://kidlabtw.com/schools.html#sanchong)、[蘆洲 5 校](https://kidlabtw.com/schools.html#luzhou)、[士林 19 校](https://kidlabtw.com/schools.html#shilin) 按市立國小列出。長期人口推估涵蓋南港、內湖、汐止。非即時缺額或錄取率。
 
 - [首頁](https://kidlabtw.com/)：依年齡看的陪玩、情緒與成長提醒卡片
 - [親子飯店研究室](https://kidlabtw.com/hotels.html)：宜蘭、台北、新北、桃園、新竹、苗栗、台中共 50 間親子飯店篩選、三館比較與費用試算
@@ -38,6 +42,7 @@
 - [Sitemap](https://kidlabtw.com/sitemap.xml)
 
 - [2026 育兒補助與 2027 政策地圖](https://kidlabtw.com/benefits.html)。區分已公布與可申請，地方條件依各機關核定。按縣市與年齡查托育、臨托、到宅服務及生育福利。地方費率及實物服務不列入中央補助試算。
+- [2027 育兒政策追蹤](https://kidlabtw.com/benefits.html#watch) 整理托育草案意見期限、修法與施行進度。草案不代表已可申辦。
 
 
 ## 住宿研究（價格快照與心得均非即時）
@@ -101,3 +106,14 @@
 - [12 個月（滿 1 歲）](https://kidlabtw.com/#m12)：周歲觀察、輪流遊戲、健檢
 - [6 歲・入學前](https://kidlabtw.com/#pre6)：上廁所、整理書包、開口求助
 - [6 歲・小一生活](https://kidlabtw.com/#school6)：交朋友、放學情緒、上學壓力
+
+## 雙北出遊與日常採買
+- [全台大型活動｜2027 元旦連假](https://kidlabtw.com/events.html)
+- [雙北週末活動](https://kidlabtw.com/weekend.html)
+- [免費親子館與室內景點](https://kidlabtw.com/family-map.html)
+- [尿布與濕巾價格紀錄](https://kidlabtw.com/baby-prices.html)
+- [雙北親子餐廳嚴選](https://kidlabtw.com/restaurants.html)：汐止、內湖、松山、中山、中和與天母共 8 間附兒童遊戲空間的餐廳，依小日和編輯推薦排序，列出遊具、推薦理由、用餐費用與動線。
+
+- [副食品食安查詢](https://kidlabtw.com/baby-food.html) 查寶寶粥、米餅與果泥歷史抽驗、批次及回收。
+
+- [家長許願池](https://kidlabtw.com/wishes.html) 免登入留言，審核後公開。讀者說法僅供選題。

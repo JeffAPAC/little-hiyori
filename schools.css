@@ -1,18 +1,13 @@
 .report{--wrap:1060px;font-variant-numeric:tabular-nums;padding:32px 0 64px;line-height:1.7}
-.report .intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;margin-bottom:16px}
+.report .intro{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;margin-bottom:16px}
 .report h1{font-size:clamp(28px,3.4vw,38px);margin:6px 0 0;line-height:1.3}
 .report h2{font-size:21px}
 .report .heading{font-size:clamp(23px,3vw,30px);margin:6px 0 12px}
 .report h3{font-size:19px;margin:24px 0 10px}
 .report p{margin:10px 0 16px;color:var(--ink-2)}
 .report .intro p{max-width:28em;font-size:17px}
-.report .calculator{background:var(--green-d);color:white;padding:22px 26px;border-radius:var(--r-l)}
-.fields,#areas,.exports{display:flex;flex-wrap:wrap;gap:9px}
-.fields label{flex:1;min-width:105px}
-.report label{display:inline-grid;gap:4px;font-size:14px;font-weight:700;margin:8px 6px 8px 0}
-.report select{font:inherit;font-size:16px;min-width:0;max-width:100%;border:1px solid var(--line-2);border-radius:10px;padding:9px;color:var(--ink);background:white;min-height:44px}
-#enrol{font-size:14px;color:#f5f1db;min-height:3.4em}
-#enrol a{color:#ffdb86;margin-left:6px;font-weight:700}
+#areas{justify-content:flex-end}
+#areas,.exports{display:flex;flex-wrap:wrap;gap:9px}
 .report button,.exports a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 18px;border:1px solid var(--line-2);border-radius:24px;font-weight:700;background:var(--card);color:var(--green-d);text-decoration:none}
 .report button[aria-pressed=true],.report button:hover,#csv{background:var(--green);color:white;border-color:var(--green)}
 .report section{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);margin-bottom:24px;padding:clamp(18px,4vw,40px)}
@@ -34,15 +29,15 @@
 #births svg{width:100%;display:block;max-height:300px;fill:#45645c;font:13px Arial}
 .meter{background:#edf2f2;display:inline-block;width:clamp(30px,10vw,120px);height:9px;margin-right:8px}
 .meter i{display:block;height:100%}
-#population .chosen{box-shadow:inset 4px 0 var(--sun);background:var(--sun-50);font-weight:700}
 .links{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
 .links a{padding-block:6px;color:var(--green);font-weight:650}
 .report [hidden]{display:none!important}
-@media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .calculator{padding:18px}.report .matrix td small{display:block}}
+@media(max-width:850px){.report .intro{grid-template-columns:1fr;gap:18px}#areas{justify-content:flex-start}.report .intro p{max-width:none}.report th,.report td{padding:8px 6px}.report .matrix td small{display:block}}
 @media(max-width:650px){
  .report{padding-top:18px;--gutter:12px}.report section{padding:18px 12px}.report h3{font-size:17px}
- #areas{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:4px}
+ #areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
  #areas button{padding-inline:2px;font-size:14px}
+ #areas [data-area="0"]{grid-column:span 2}
  .links{grid-template-columns:1fr}.links a{padding:10px 0}
  .report table{font-size:13px}.report th,.report td{padding:7px 4px}
  .report .matrix tr{display:grid;grid-template-columns:1.6fr repeat(3,1fr);align-items:center}
@@ -51,13 +46,13 @@
  .matrix td:last-child{grid-column:1/-1;padding-top:0;color:var(--ink-2)}
  .matrix td:first-child,.matrix th{white-space:normal;line-height:1.4}
  .matrix td small{font-size:12px}.meter{display:block;margin:0 0 4px auto;width:100%;height:5px}
- #births svg{min-width:490px}.report .fields label{margin-right:0}
+ #births svg{min-width:490px}
  #birthIndex,#residents{min-width:405px}
 }
 @media print{
  @page{size:A4;margin:12mm}
  *{print-color-adjust:exact}
- .site-head,#tabbar,.exports,#areas,.calculator{display:none!important}
+ .site-head,#tabbar,.exports,#areas{display:none!important}
  body{background:white;padding:0}
  .report{width:100%;padding:0;font-size:10pt}
  .report section{padding:0;border:0;break-before:page;margin:0}
@@ -74,7 +69,6 @@
  .report aside,.report p{margin:6px 0}
  .report .intro{break-before:auto}
  .report .links{gap:2px 12px}
- .report select{min-height:0;padding:3px}
  .report h3{margin:8px 0 4px}
 }
 
@@ -98,7 +92,7 @@
 .report details{margin:0 0 10px}
 .report summary{padding:14px 16px;cursor:pointer;color:var(--green-d);background:var(--card);border:1px solid var(--line);border-radius:14px;font-weight:700}
 .report summary:hover{background:var(--green-50)}
-.report details[open]>summary,.report .calculator{margin-bottom:12px}
+.report details[open]>summary{margin-bottom:12px}
 .report .exports{margin-top:20px}
 @media(max-width:850px){
  #outlook tbody small{display:block;font-size:12px}
@@ -125,3 +119,9 @@
  #outlook th,#outlook td{padding:4px}
  #outlook tbody small{display:inline}
 }
+
+#outlook tbody th:first-child,.matrix td span{white-space:normal;overflow-wrap:anywhere;text-wrap:balance}
+.matrix td span{line-height:1.4;padding:4px 1px}
+
+#cohorts{padding-left:1.4em}
+.report details>p,.report details>small{margin-inline:12px}
