@@ -365,6 +365,19 @@ console.log('OK policy watch',tracked.length)
  assert(records.get('debate').includes('未測成品的砷'))
  for(const html of [watch,records.get('wheels')])assert(html.includes('2027-08-26') && html.includes('請勿購買或餵食'))
  const log=read('SOURCES.md')
+ const packLinks=[...page.matchAll(/<a class="pack" href="([^"]+)"[^>]*><img src="([^"]+)" alt="([^"]+)"[^>]*>/g)]
+ assert(packLinks.length>=26 && page.includes('id="photos"') && page.includes('id="photo-view"'))
+ for(const [markup,original,thumb,alt] of packLinks){
+  for(const url of [original,thumb])assert(url.startsWith('https://') && log.includes(url),alt)
+  assert(markup.includes('loading="lazy"') && markup.includes('referrerpolicy="no-referrer"'),alt)
+ }
+ for(const [id,n] of Object.entries({taipei:7,border:5,wheels:4,tubs:2,teether:3,pouch:3,infantrice:2})){
+  const record=records.get(id)
+  assert((record.match(/class="pack"/g)||[]).length>=n,id)
+  for(const [,item] of record.matchAll(/<li class="illustrated">([\s\S]*?)<\/li>/g)){
+   assert(item.includes('class="credit"') && item.includes('class="pack"'),id)
+  }
+ }
  for(const [,id,group,food,html] of cases){
   assert(html.includes('查核來源') && html.includes('datetime="'),id)
   const links=[...html.matchAll(/href="(https:\/\/[^"]+)"/g)].map(x=>x[1].replaceAll('&amp;','&'))

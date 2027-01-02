@@ -12,6 +12,31 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 @media print{.panel,.line,.site-head,details,.skip{display:none}article{break-inside:avoid}body{background:white}}
 .watch{margin:18px 0;font-size:15px}.watch h2{margin:0;font-size:21px}.watch .line{margin:0 0 8px}.watch a{font-weight:650}.watch .alert{background:#ffeedf;color:#783e1e;padding:12px 15px;border-radius:12px;margin:9px 0}.alert a{color:inherit}.featured{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.featured p{padding:12px 15px;background:#fffefa;border:1px solid #dce2d8;border-radius:12px}.featured strong{display:block;font-size:17px}.watch summary{color:#1F5C47}.watch details p{padding-bottom:5px}article:target{outline:3px solid #528067}article,.watch,#query{scroll-margin-top:12px}
 @media(max-width:680px){.featured{grid-template-columns:1fr;gap:0;padding:0 12px;background:#fffefa;border:1px solid #dce2d8;border-radius:12px}.featured p{padding:9px 0;border:none;border-radius:0}.featured p+p{border-top:1px solid #dce2d8}.featured strong{display:inline;margin-right:8px}.watch{margin:12px 0}}
+
+.photo-choice{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;border-top:1px solid #cadbc9;margin-top:14px;padding-top:14px}
+.photo-choice button{font-size:15px;font-weight:650}
+.packs{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.pack{width:min(158px,calc(50% - 5px));display:flex;flex-direction:column;text-align:center;border:1px solid #d7e2d5;background:#fff;border-radius:12px;text-decoration:none;overflow:hidden;cursor:zoom-in}
+.pack:hover{border-color:#2c654d}
+.pack img{display:block;width:100%;height:126px;object-fit:contain;padding:6px}
+.pack span{background:#eef4eb;padding:5px 2px;font-size:14px;line-height:1.5;flex:1}
+.pack span:after{content:" ⤢";font-size:15px}
+.credit{grid-column:1/-1;font-size:13px}
+#photo-view{width:min(92vw,650px);max-height:92dvh;border:0;padding:18px 20px;color:#1e362d;border-radius:18px;overflow:auto}
+#photo-view::backdrop{background:#0e231dc9}
+#photo-view .line{flex-wrap:nowrap;margin:0 0 10px}
+#photo-view .line:last-child{margin:12px 0 0}
+#photo-view button{white-space:nowrap}
+#pack-title{line-height:1.4;overflow-wrap:anywhere}
+#large-pack{display:block;width:100%;height:auto;max-height:55dvh;object-fit:contain}
+#pack-info{margin-top:10px;font-weight:650}
+@media(min-width:820px){
+.illustrated:has(.pack:last-child:nth-child(-n+2)){grid-template-columns:238px 1.4fr 1fr 1fr;column-gap:16px}
+.illustrated:has(.pack:last-child:nth-child(-n+2)) .packs{grid-column:1;grid-row:1;margin:0;justify-content:center}
+.illustrated:has(.pack:last-child:nth-child(-n+2)) .credit{grid-column:1;text-align:center}
+}
+@media(max-width:420px){.pack img{height:110px}.pack span{font-size:13px}}
+@media print{.pack span:after{content:none}}
 </style></head>
 <body><a class="skip" href="#main">跳到查詢</a>
 <div class="site-head" id="kidlab-header" style="position:sticky;top:0;z-index:40;background:#fbf8f1;border-bottom:1px solid #e3e6da"><a href="index.html">小日和｜親子研究室</a></div><script src="site-nav.js?v=5"></script>
@@ -38,7 +63,7 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <section class="panel" aria-label="篩選紀錄" hidden>
 <div class="inputs"><label>查品牌、品名、批號或效期<input id="query" type="search" placeholder="例如：南瓜、海苔、2026-11-03" autocomplete="off"></label>
 <label>資料類型<select id="kind"><option value="">全部類型</option><option>台灣抽驗</option><option>邊境攔截</option><option>海外回收</option><option>檢測爭議</option><option>家長投訴</option></select></label></div>
-<div class="tags" role="group" aria-label="食品種類"><button aria-pressed="true" data-tag="">全部</button><button aria-pressed="false" data-tag="寶寶粥">寶寶粥</button><button aria-pressed="false" data-tag="米餅米棒">米餅米棒</button><button aria-pressed="false" data-tag="海苔拌料">海苔拌料</button><button aria-pressed="false" data-tag="寶寶麵">寶寶麵</button><button aria-pressed="false" data-tag="米麥精">米麥精</button><button aria-pressed="false" data-tag="果泥">果泥</button><button aria-pressed="false" data-tag="磨牙棒">磨牙棒</button><button aria-pressed="false" data-tag="幼兒點心">幼兒點心</button></div></section>
+<div class="tags" role="group" aria-label="食品種類"><button aria-pressed="true" data-tag="">全部</button><button aria-pressed="false" data-tag="寶寶粥">寶寶粥</button><button aria-pressed="false" data-tag="米餅米棒">米餅米棒</button><button aria-pressed="false" data-tag="海苔拌料">海苔拌料</button><button aria-pressed="false" data-tag="寶寶麵">寶寶麵</button><button aria-pressed="false" data-tag="米麥精">米麥精</button><button aria-pressed="false" data-tag="果泥">果泥</button><button aria-pressed="false" data-tag="磨牙棒">磨牙棒</button><button aria-pressed="false" data-tag="幼兒點心">幼兒點心</button></div><div class="photo-choice"><button id="photos" type="button" aria-pressed="false">只看有包裝圖的紀錄</button><small>點圖可放大。外觀可能改版，請核對品名、口味、效期與批號。</small></div></section>
 <details class="how" id="sources"><summary>資料怎麼查？看查詢方法與來源</summary>
 <p>查核日為 2026 年 12 月 31 日。以下是查找公開資料的步驟，每組紀錄下方可直接開啟原文。</p>
 <ol>
@@ -46,17 +71,19 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <li><strong>回到原始文件。</strong>例如搜尋 <code>site:gov.tw 寶寶粥 鎘 鮮貝南瓜</code>，比對行政院公告、消保處檢測表與食藥署溯源報告。海外事件另查當地公告和台灣輸入查驗紀錄。</li>
 <li><strong>逐筆對照。</strong>依品名、效期、批號或清冊項次核對數值和後續處置。使用 Gemini Neon 複核六組資料摘要的件數和措辭，判定仍以原始文件為準。同件產品同時鉛、鎘超標只算一件。</li>
 <li><strong>追查後續處置。</strong>再以 GPT-6.3 Astra 複核原有 14 組紀錄，依品牌和品名查「複抽」「停售」「回收改善計畫」，核對食藥署清冊、地方衛生局紀錄與代理商聲明。新增的 Tractor Wheels 另比對美國 FDA 和台灣食藥署公告。</li>
+<li><strong>比對包裝圖。</strong>2027 年 1 月 2 日依完整品名與口味，查找臺北市衛生局抽驗、食藥署邊境查驗及美國 FDA 回收公告。逐項對照圖說與規格，找不到可確認的圖片就保留文字。圖片由原機關網站提供，無法顯示時可點公告查閱。</li>
 </ol>
 <p><strong>怎麼判讀？</strong>台灣市售抽驗、進口邊境攔截與海外回收分開列示。民間檢測與單次投訴保留爭點和回應，不當成政府裁處。缺少效期或批號時，不推論整個品牌都有問題。</p>
 </details>
 <details><summary>怎麼選米精、米餅和寶寶粥？</summary><p><strong>看成分。</strong>米精可和燕麥等穀物輪替。比較粥、拌料和點心時，先換成相同重量再看鈉含量。盡量選無添加糖的產品，未滿一歲避免蜂蜜。</p><p><strong>看質地。</strong>孩子坐直、大人在旁看顧。先撥開魚肉找刺，選擇孩子能處理的軟硬度與大小，避免邊走邊吃。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic" target="_blank" rel="noopener noreferrer">美國 FDA 穀物建議 ↗</a> <a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html" target="_blank" rel="noopener noreferrer">美國 CDC 噎食指引 ↗</a> <a href="https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html" target="_blank" rel="noopener noreferrer">美國 CDC 飲食指引 ↗</a></footer></details>
 <p class="note">收錄 2020–2026 年可查到來源的案例。卡片日期為公告、報導或後續調查日期。搜尋結果以整組顯示，請對照該組內的個別品項，未收錄不代表已通過檢驗。這裡不提供即時回收通知。</p>
 <div class="line"><strong id="count" aria-live="polite">全部紀錄</strong><button id="clear" hidden>清除篩選</button></div>
-<div id="empty" hidden>沒有符合的紀錄。可改查品牌或品名，再到原公告核對批號。查不到資料時仍需確認手上的包裝。</div>
+<div id="empty" hidden>沒有符合的紀錄。請試試清除篩選，改查品牌或品名，再到原公告核對批號。查不到資料時仍需確認手上的包裝。</div>
 <article id="wheels" data-group="海外回收" data-food="幼兒點心" class="kind4">
 <header><span>海外回收</span><time datetime="2026-12-17">2026.12.17</time></header>
 <h2>美國｜Tractor Wheels 幼兒軟烤點心有噎食風險</h2><p>Once Upon A Farm 於 2026-10-30 啟動回收。美國 FDA 提醒家長，以下產品可能造成嚴重噎食。</p>
-<ul><li><strong>Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars</strong><small>效期至 2027-08-26（含）</small><b>所有口味、規格與批號</b></li></ul>
+<ul><li class="illustrated"><strong>Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars</strong><small>效期至 2027-08-26（含）</small><b>所有口味、規格與批號</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%202.png" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%202.png" alt="Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars，紅色外盒" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>紅色外盒</span></a><a class="pack" href="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%203.png" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%203.png" alt="Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars，綠色外盒" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>綠色外盒</span></a><a class="pack" href="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%204.png" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%204.png" alt="Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars，黃色外盒" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>黃色外盒</span></a><a class="pack" href="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%205.png" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/FSA%20Once%20Upon%20a%20Farm%20Image%205.png" alt="Once Upon A Farm｜Tractor Wheels Organic Toddler Soft-Baked Bars，單包外觀" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>單包外觀</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-buy-or-serve-once-upon-farm-tractor-wheels-organic-toddler-soft-baked-bars">美國 FDA公告 ↗</a></small></li></ul>
 <p>台灣食藥署公告列出包裝上的 Best by 日期為 2026-10-30 至 2027-08-26。截至 2026-12-03，查無該回收產品的輸入查驗申請。</p>
 <p class="action">依美國 FDA 警示，請勿購買或餵食上述產品。海外購買或親友帶回的也請檢查，符合者退回原購買處或丟棄。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-buy-or-serve-once-upon-farm-tractor-wheels-organic-toddler-soft-baked-bars" target="_blank" rel="noopener noreferrer">美國 FDA 回收警示 ↗</a> <a href="https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=60629935&amp;mid=272" target="_blank" rel="noopener noreferrer">食藥署 12 月公告 ↗</a></footer></article>
 <article id="pumpkin" data-group="台灣抽驗" data-food="寶寶粥" class="kind0">
@@ -68,10 +95,14 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <article id="taipei" data-group="台灣抽驗" data-food="米餅米棒 海苔拌料" class="kind0">
 <header><span>台灣抽驗</span><time datetime="2026-03-30">2026.03.30</time></header>
 <h2>海苔仙貝、海苔酥和拌飯香鬆</h2><p>台北市抽驗 50 件兒童與休閒食品，實體通路 40 件均合格。網購 10 件中，以下 4 件嬰幼兒食品不合格。</p>
-<ul><li><strong>寶寶食堂｜海苔仙貝</strong><small>效期 2026-11-03</small><b>鎘 0.046</b></li>
-<li><strong>BEBECOOK｜幼兒初食海苔酥・海味蔬菜</strong><small>效期 2026-08-19</small><b>鉛 0.066、鎘 0.493</b></li>
-<li><strong>BEBECOOK｜初食拌飯香鬆奶油香菇鮮蝦</strong><small>效期 2026-08-07</small><b>鎘 0.133</b></li>
-<li><strong>ibobomi｜海苔酥（綜合蔬菜）</strong><small>效期 2026-08-15</small><b>鉛 0.078、鎘 0.295</b></li></ul>
+<ul><li class="illustrated"><strong>寶寶食堂｜海苔仙貝</strong><small>效期 2026-11-03</small><b>鎘 0.046</b>
+<div class="packs"><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/699c15d6-9815-46a5-a6db-bffff25d5b45.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/699c15d6-9815-46a5-a6db-bffff25d5b45@710x470.jpg" alt="寶寶食堂｜海苔仙貝，包裝 1" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 1</span></a><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/e993afd6-7a31-4b37-9080-56df1498222a.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/e993afd6-7a31-4b37-9080-56df1498222a@710x470.jpg" alt="寶寶食堂｜海苔仙貝，包裝 2" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 2</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&amp;s=ADB57F6DDA6EFA5D&amp;sms=72544237BBE4C5F6">臺北市衛生局公告 ↗</a></small></li>
+<li class="illustrated"><strong>BEBECOOK｜幼兒初食海苔酥・海味蔬菜</strong><small>效期 2026-08-19</small><b>鉛 0.066、鎘 0.493</b>
+<div class="packs"><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/3913f399-ac91-40bc-a707-257a8cfca8af.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/3913f399-ac91-40bc-a707-257a8cfca8af@710x470.jpg" alt="BEBECOOK｜幼兒初食海苔酥・海味蔬菜，海味蔬菜" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>海味蔬菜</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&amp;s=ADB57F6DDA6EFA5D&amp;sms=72544237BBE4C5F6">臺北市衛生局公告 ↗</a></small></li>
+<li class="illustrated"><strong>BEBECOOK｜初食拌飯香鬆奶油香菇鮮蝦</strong><small>效期 2026-08-07</small><b>鎘 0.133</b>
+<div class="packs"><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/fe01e84a-fef2-49cf-b5da-62ca3acb0049.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/fe01e84a-fef2-49cf-b5da-62ca3acb0049@710x470.jpg" alt="BEBECOOK｜初食拌飯香鬆奶油香菇鮮蝦，包裝 1" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 1</span></a><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/872b3811-0ea5-417a-9d2e-70552064a3fc.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/872b3811-0ea5-417a-9d2e-70552064a3fc@710x470.jpg" alt="BEBECOOK｜初食拌飯香鬆奶油香菇鮮蝦，包裝 2" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 2</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&amp;s=ADB57F6DDA6EFA5D&amp;sms=72544237BBE4C5F6">臺北市衛生局公告 ↗</a></small></li>
+<li class="illustrated"><strong>ibobomi｜海苔酥（綜合蔬菜）</strong><small>效期 2026-08-15</small><b>鉛 0.078、鎘 0.295</b>
+<div class="packs"><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/db4b3763-6e66-4956-8ca9-89418f2a585c.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/db4b3763-6e66-4956-8ca9-89418f2a585c@710x470.jpg" alt="ibobomi｜海苔酥（綜合蔬菜），包裝 1" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 1</span></a><a class="pack" href="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/4ffba0bd-0fb4-426a-b527-32cec8e513ae.jpg" target="_blank" rel="noopener noreferrer"><img src="https://www-ws.gov.taipei/001/Upload/684/relpic/10162/9556884/4ffba0bd-0fb4-426a-b527-32cec8e513ae@710x470.jpg" alt="ibobomi｜海苔酥（綜合蔬菜），包裝 2" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>包裝 2</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&amp;s=ADB57F6DDA6EFA5D&amp;sms=72544237BBE4C5F6">臺北市衛生局公告 ↗</a></small></li></ul>
 <small>檢驗值單位為 mg/kg，僅列當次超標項目。</small>
 <p class="action"><strong>台北後續處理</strong>　平台接獲下架通知。BEBECOOK 兩款產品的業者已向高雄市衛生局提交回收改善計畫。寶寶食堂海苔仙貝、ibobomi 綜合蔬菜海苔酥經衛生局複抽合格，結果只適用於複抽樣品。</p>
 <p class="action"><strong>桃園另有抽樣</strong>　2026-01-22 抽驗的 ibobomi 同名海苔酥檢出鉛 0.085、鎘 0.328 mg/kg。清冊未列效期，無法判斷是否與台北同批。複抽時產品已停售，改抽同類食品合格。代理商也公告停售這款海苔酥及無調味海苔。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t624183&amp;mid=267" target="_blank" rel="noopener noreferrer">北市衛生局 ↗</a> <a href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=t398806#page=1" target="_blank" rel="noopener noreferrer">北市效期清冊 ↗</a> <a href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639172886374700592&amp;type=4#page=4" target="_blank" rel="noopener noreferrer">食藥署第 107–110 項 ↗</a> <a href="https://www.fda.gov.tw/Testing/index.aspx?idx=15&amp;keyword=%E5%AC%B0%E5%B9%BC%E5%85%92%E9%A3%9F%E5%93%81" target="_blank" rel="noopener noreferrer">食藥署複抽紀錄 ↗</a> <a href="https://food-safetyws.tycg.gov.tw/Download.ashx?n=5qGD5ZyS5biC5pS%2F5bqc6KGb55Sf5bGAMTE15bm0MeaciOS7vemjn%2BWTgeaKvemply3kuI3lkIjmoLzlkI3llq4ucGRm&amp;u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzEwMTQ1LzYxNDMvMzIzYjY1ZjQtMWZiZC00NWNmLWFjY2YtOTkwMDU0OWZmNDhlLnBkZg%3D%3D#page=1" target="_blank" rel="noopener noreferrer">桃園 1 月抽驗第 5、6、8 項 ↗</a> <a href="https://shingher.com.tw/index.php/en/news/36" target="_blank" rel="noopener noreferrer">ibobomi 代理商停售聲明 ↗</a></footer></article>
@@ -105,11 +136,16 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <article id="border" data-group="邊境攔截" data-food="米餅米棒" class="kind1">
 <header><span>邊境攔截</span><time datetime="2026-08-11">2026.08.11</time></header>
 <h2>日本米果、韓國地瓜米餅在邊境被攔下</h2><p>以下是台灣進口查驗的個別批次，按公告日排列。這些貨物依規定退運或銷毀，不能當成台灣賣場回收。</p>
-<ul><li><strong>酒田米菓｜嬰幼兒米果 SNACK</strong><small>2026-08-11 公告 · 效期 2026-12-31</small><b>鎘 0.067</b></li>
-<li><strong>IVENET｜BEBE STICK RICE SNACK 地瓜</strong><small>2026-05-12 公告 · 效期 2027-02-10</small><b>鎘 0.047</b></li>
-<li><strong>龜田 KAMEDA｜Hihin 蔬菜米餅</strong><small>2025-02-11 公告 · 中太食品</small><b>鎘 0.043</b></li>
-<li><strong>龜田 KAMEDA｜HAIHAIN 嬰兒米餅</strong><small>2025-02-04 公告 · 追求卓越</small><b>鎘 0.049</b></li>
-<li><strong>龜田 KAMEDA｜Hihine Vegetable 蔬菜米餅</strong><small>2025-01-14 公告 · 富山國際貿易</small><b>鎘 0.044</b></li></ul>
+<ul><li class="illustrated"><strong>酒田米菓｜嬰幼兒米果 SNACK</strong><small>2026-08-11 公告 · 效期 2026-12-31</small><b>鎘 0.067</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639220344762455960" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639220344762455960" alt="酒田米菓｜嬰幼兒米果 SNACK，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=6122">食藥署公告 ↗</a></small></li>
+<li class="illustrated"><strong>IVENET｜BEBE STICK RICE SNACK 地瓜</strong><small>2026-05-12 公告 · 效期 2027-02-10</small><b>鎘 0.047</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639141168704103609" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639141168704103609" alt="IVENET｜BEBE STICK RICE SNACK 地瓜，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5996">食藥署公告 ↗</a></small></li>
+<li class="illustrated"><strong>龜田 KAMEDA｜Hihin 蔬菜米餅</strong><small>2025-02-11 公告 · 中太食品</small><b>鎘 0.043</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638748619357293316" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638748619357293316" alt="龜田 KAMEDA｜Hihin 蔬菜米餅，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5139">食藥署公告 ↗</a></small></li>
+<li class="illustrated"><strong>龜田 KAMEDA｜HAIHAIN 嬰兒米餅</strong><small>2025-02-04 公告 · 追求卓越</small><b>鎘 0.049</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638742586062608564" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638742586062608564" alt="龜田 KAMEDA｜HAIHAIN 嬰兒米餅，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4948">食藥署公告 ↗</a></small></li>
+<li class="illustrated"><strong>龜田 KAMEDA｜Hihine Vegetable 蔬菜米餅</strong><small>2025-01-14 公告 · 富山國際貿易</small><b>鎘 0.044</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638724424204551978" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p638724424204551978" alt="龜田 KAMEDA｜Hihine Vegetable 蔬菜米餅，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4914">食藥署公告 ↗</a></small></li></ul>
 <small>檢驗值單位為 mg/kg，僅列當次超標項目。</small>
 <p class="action">下列來源編號與產品順序相同。兩筆龜田蔬菜米餅分屬不同申報案。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=6122" target="_blank" rel="noopener noreferrer">食藥署 #6122 ↗</a> <a href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5996" target="_blank" rel="noopener noreferrer">食藥署 #5996 ↗</a> <a href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=5139" target="_blank" rel="noopener noreferrer">食藥署 #5139 ↗</a> <a href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4948" target="_blank" rel="noopener noreferrer">食藥署 #4948 ↗</a> <a href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=4914" target="_blank" rel="noopener noreferrer">食藥署 #4914 ↗</a></footer></article>
 <article id="debate" data-group="檢測爭議" data-food="米餅米棒 米麥精" class="kind2">
@@ -134,13 +170,15 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <article id="tubs" data-group="海外回收" data-food="果泥" class="kind4">
 <header><span>海外回收</span><time datetime="2026-02-13">2026.02.13</time></header>
 <h2>美國｜三種水果混合泥的棒麴毒素</h2><p>美國業者因棒麴毒素含量過高回收指定批次。這款是兩入塑膠杯裝。</p>
-<ul><li><strong>Tippy Toes｜Apple Pear Banana</strong><small>批號 07174 · BB 07/17/2026</small><b>包裝碼 INIA0120</b></li></ul>
+<ul><li class="illustrated"><strong>Tippy Toes｜Apple Pear Banana</strong><small>批號 07174 · BB 07/17/2026</small><b>包裝碼 INIA0120</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image_2_120.png?itok=xKiCfsyc" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image_2_120.png?itok=xKiCfsyc" alt="Tippy Toes｜Apple Pear Banana，雙入杯裝" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>雙入杯裝</span></a><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image_1_158.png?itok=iu-SxylZ" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image_1_158.png?itok=iu-SxylZ" alt="Tippy Toes｜Apple Pear Banana，背面包裝碼" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>背面包裝碼</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/if-copack-llc-dba-initiative-foods-recalls-tippy-toes-brand-apple-pear-banana-because-possible">美國 FDA公告 ↗</a></small></li></ul>
 
 <p class="action">截至 2026-02-23，台灣食藥署未查到該回收產品的輸入查驗申請。自行帶回者請核對杯底。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=00045424&amp;mid=272" target="_blank" rel="noopener noreferrer">台灣食藥署 ↗</a></footer></article>
 <article id="teether" data-group="海外回收" data-food="磨牙棒" class="kind4">
 <header><span>海外回收</span><time datetime="2025-01-31">2025.01.31</time></header>
 <h2>美國｜磨牙棒可能造成噎食</h2><p>Gerber 召回並停產下列磨牙棒，4 月再度提醒消費者。</p>
-<ul><li><strong>Gerber｜Soothe N Chew 磨牙棒</strong><small>草莓蘋果 90 g、香蕉 90 g 與 45 g</small><b>上述規格全批次</b></li></ul>
+<ul><li class="illustrated"><strong>Gerber｜Soothe N Chew 磨牙棒</strong><small>草莓蘋果 90 g、香蕉 90 g 與 45 g</small><b>上述規格全批次</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image_1_80.png?itok=ZjCI_U24" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image_1_80.png?itok=ZjCI_U24" alt="Gerber｜Soothe N Chew 磨牙棒，草莓蘋果 90 g" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>草莓蘋果 90 g</span></a><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image_2_58.png?itok=RjDmLpYp" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image_2_58.png?itok=RjDmLpYp" alt="Gerber｜Soothe N Chew 磨牙棒，香蕉 90 g" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>香蕉 90 g</span></a><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image_3_29.png?itok=gBGWpIT7" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image_3_29.png?itok=gBGWpIT7" alt="Gerber｜Soothe N Chew 磨牙棒，香蕉 45 g" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>香蕉 45 g</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/recall-reminder-gerber-products-company-previously-recalled-and-discontinued-all-batches-gerberr">美國 FDA公告 ↗</a></small></li></ul>
 
 <p class="action">台灣食藥署年報記載，查無該回收產品申請輸入查驗紀錄。若手上有相符品項請停用。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/recall-reminder-gerber-products-company-previously-recalled-and-discontinued-all-batches-gerberr" target="_blank" rel="noopener noreferrer">美國 FDA 回收提醒 ↗</a> <a href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=52148&amp;id=f639313977764741794&amp;type=2#page=114" target="_blank" rel="noopener noreferrer">食藥署年報 PDF（4 月 29 日）↗</a> <a href="https://www.fda.gov.tw/tc/publicationsContent.aspx?id=224" target="_blank" rel="noopener noreferrer">年報電子書入口 ↗</a></footer></article>
 <article id="oats" data-group="海外回收" data-food="米麥精" class="kind4">
@@ -152,19 +190,24 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <article id="pouch" data-group="海外回收" data-food="果泥" class="kind4">
 <header><span>海外回收</span><time datetime="2023-11-09">2023.11.09</time></header>
 <h2>美國｜肉桂蘋果果泥吸吸袋含鉛</h2><p>三個品牌的指定肉桂蘋果產品因鉛含量偏高回收。美國 FDA 已結束這次回收程序。</p>
-<ul><li><strong>WanaBana｜Apple Cinnamon Fruit Purée</strong><small>肉桂蘋果口味</small><b>全批次</b></li>
-<li><strong>Schnucks｜肉桂蘋果泥 90 g</strong><small>指定批號</small><b>05023:19、09023:22、09023:24</b></li>
-<li><strong>Weis｜肉桂蘋果泥 90 g</strong><small>指定批號</small><b>05023:28</b></li></ul>
+<ul><li class="illustrated"><strong>WanaBana｜Apple Cinnamon Fruit Purée</strong><small>肉桂蘋果口味</small><b>全批次</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image-1_99.png?itok=bVr9g6ao" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image-1_99.png?itok=bVr9g6ao" alt="WanaBana｜Apple Cinnamon Fruit Purée，WanaBana" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>WanaBana</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce">美國 FDA公告 ↗</a></small></li>
+<li class="illustrated"><strong>Schnucks｜肉桂蘋果泥 90 g</strong><small>指定批號</small><b>05023:19、09023:22、09023:24</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image-2_187.jpg?itok=7IHRK63E" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image-2_187.jpg?itok=7IHRK63E" alt="Schnucks｜肉桂蘋果泥 90 g，Schnucks" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Schnucks</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce">美國 FDA公告 ↗</a></small></li>
+<li class="illustrated"><strong>Weis｜肉桂蘋果泥 90 g</strong><small>指定批號</small><b>05023:28</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/image-3_110.jpg?itok=4WKk3I8V" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/image-3_110.jpg?itok=4WKk3I8V" alt="Weis｜肉桂蘋果泥 90 g，Weis" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>Weis</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce">美國 FDA公告 ↗</a></small></li></ul>
 
 <p class="action">台灣食藥署當時查無這批產品的輸入查驗申請。若孩子曾吃到相符產品，請帶包裝資訊詢問兒科醫師。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/wanabana-recalls-wanabana-weis-and-schnucks-apple-cinnamon-fruit-puree-pouches-cinnamon-apple-sauce" target="_blank" rel="noopener noreferrer">美國 FDA 回收資訊 ↗</a> <a href="https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=00032591&amp;mid=272" target="_blank" rel="noopener noreferrer">台灣食藥署 ↗</a></footer></article>
 <article id="infantrice" data-group="海外回收" data-food="米麥精" class="kind4">
 <header><span>海外回收</span><time datetime="2021-06-08">2021.06.08</time></header>
 <h2>美國｜第一階段米精的無機砷</h2><p>美國阿拉斯加州抽樣發現，這批成品無機砷高於美國 FDA 指引值，業者自願回收。</p>
-<ul><li><strong>Beech-Nut｜Stage 1 Single Grain Rice Cereal</strong><small>效期 01MAY2022 · UPC 52200034705</small><b>103470XXXX 或 093470XXXX</b></li></ul>
+<ul><li class="illustrated"><strong>Beech-Nut｜Stage 1 Single Grain Rice Cereal</strong><small>效期 01MAY2022 · UPC 52200034705</small><b>103470XXXX 或 093470XXXX</b>
+<div class="packs"><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%201_2.jpg?itok=eb0yExA1" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%201_2.jpg?itok=eb0yExA1" alt="Beech-Nut｜Stage 1 Single Grain Rice Cereal，瓶身正面" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>瓶身正面</span></a><a class="pack" href="https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%202.jpg?itok=rZ1QSwlg" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov/files/styles/recall_image_small/public/Better%20Image%202.jpg?itok=rZ1QSwlg" alt="Beech-Nut｜Stage 1 Single Grain Rice Cereal，瓶底批號" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>瓶底批號</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and">美國 FDA公告 ↗</a></small></li></ul>
 
 <p class="action">食藥署年報記載，當時查無該回收產品申請輸入查驗的紀錄。若由海外帶回，請比對效期、UPC 與批號。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/beech-nut-nutrition-company-issues-voluntary-recall-one-lot-beech-nut-single-grain-rice-cereal-and" target="_blank" rel="noopener noreferrer">美國 FDA 回收資訊 ↗</a> <a href="https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic" target="_blank" rel="noopener noreferrer">美國 FDA 穀物建議 ↗</a> <a href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=43289&amp;id=f638193369141264370&amp;type=2#page=57" target="_blank" rel="noopener noreferrer">食藥署年報 6 月 15 日 ↗</a></footer></article>
 <div class="end"><a href="#main">回到查詢 ↑</a></div>
 </main>
+<dialog id="photo-view" aria-labelledby="pack-title"><div class="line"><strong id="pack-title"></strong><form method="dialog"><button autofocus>關閉</button></form></div><img id="large-pack" referrerpolicy="no-referrer" alt=""><p id="pack-info"></p><small>請以手上包裝與公告核對，不能只憑外觀判斷。</small><div class="line"><a id="pack-source" target="_blank" rel="noopener noreferrer">看原公告 ↗</a><a id="pack-original" target="_blank" rel="noopener noreferrer">開啟原圖 ↗</a></div></dialog>
 <script>
 (()=> {
  const q=document.querySelector('#query'), kind=document.querySelector('#kind'), clear=document.querySelector('#clear')
@@ -175,25 +218,54 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
    const extra=(tags.includes('米餅米棒')?' 寶寶米餅 嬰兒米餅 米果':'')+(tags.includes('果泥')?' 寶寶果泥 水果泥':'')+(tags.includes('海苔')?' 寶寶海苔':'')
    return {el,words:clean(el.textContent.replaceAll('查核來源','')+tags+extra)}
  })
- let tag=''
+ const photos=document.querySelector('#photos')
+ let tag='',onlyPhotos=false
  function render(){
    const words=q.value.trim().split(/\s+/).map(clean)
    let count=0
    for(const {el,words:hay} of cards){
-     el.hidden=!!((tag&&!el.dataset.food.split(' ').includes(tag))||(kind.value&&kind.value!==el.dataset.group)||!words.every(w=>hay.includes(w)))
+     el.hidden=!!((onlyPhotos&&!el.querySelector(".pack"))||(tag&&!el.dataset.food.split(' ').includes(tag))||(kind.value&&kind.value!==el.dataset.group)||!words.every(w=>hay.includes(w)))
      if(!el.hidden) count++
    }
    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tag===tag)))
    document.querySelector('#count').textContent='顯示 '+count+' / '+cards.length+' 組紀錄'
    document.querySelector('#empty').hidden=count!==0
-   clear.hidden=!(tag||kind.value||q.value)
+   photos.setAttribute?.("aria-pressed",String(onlyPhotos))
+   clear.hidden=!(onlyPhotos||tag||kind.value||q.value)
  }
  buttons.forEach(b=>b.onclick=()=>{tag=b.dataset.tag;render()})
+ photos.onclick=()=>{onlyPhotos=!onlyPhotos;render()}
  q.oninput=kind.onchange=render
- clear.onclick=()=>{q.value=kind.value=tag='';render();q.focus()}
+ clear.onclick=()=>{q.value=kind.value=tag='';onlyPhotos=false;render();q.focus()}
  document.querySelector('.panel').hidden=false
  document.querySelector('.jump').hidden=false
- document.querySelectorAll('.watch a[href^="#"]:not(.jump)').forEach(a=>a.addEventListener('click',()=>{q.value=kind.value=tag='';render()}))
+ document.querySelectorAll('.watch a[href^="#"]:not(.jump)').forEach(a=>a.addEventListener('click',()=>{q.value=kind.value=tag='';onlyPhotos=false;render()}))
+ const viewer=document.querySelector('#photo-view'), large=document.querySelector('#large-pack')
+ document.querySelectorAll('.pack').forEach(link=>{
+   const img=link.querySelector('img'), row=link.closest('li'), source=row.querySelector('.credit a')
+   function fallback(){
+     img.hidden=true
+     img.style.display='none'
+     link.href=source.href
+     link.querySelector('span').textContent='到公告看圖 ↗'
+   }
+   img.addEventListener('error',fallback,{once:true})
+   if(img.complete&&!img.naturalWidth)fallback()
+   if(typeof viewer.showModal!=='function')return
+   link.addEventListener('click',ev=>{
+     if(img.hidden||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||ev.button!==0)return
+     ev.preventDefault()
+     document.querySelector('#pack-title').textContent=img.alt
+     document.querySelector('#pack-info').textContent=row.closest('article').dataset.group+' · '+row.querySelector('small').textContent+(row.closest('article').dataset.group==='海外回收'?' · '+row.querySelector('b').textContent:'')
+     document.querySelector('#pack-source').href=source.href
+     document.querySelector('#pack-original').href=link.href
+     large.alt=img.alt
+     large.onerror=()=>{large.onerror=null;large.src=img.src}
+     large.src=link.href
+     viewer.showModal()
+   })
+ })
+ viewer.onclick=ev=>{if(ev.target===viewer)viewer.close()}
  render()
 })()
 </script></body></html>
