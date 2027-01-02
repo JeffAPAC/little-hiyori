@@ -20,7 +20,7 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 .pack:hover{border-color:#2c654d}
 .pack img{display:block;width:100%;height:126px;object-fit:contain;padding:6px}
 .pack span{background:#eef4eb;padding:5px 2px;font-size:14px;line-height:1.5;flex:1}
-.pack span:after{content:" ⤢";font-size:15px}
+.pack:not(.direct) span:after{content:" ⤢";font-size:15px}
 .credit{grid-column:1/-1;font-size:13px}
 #photo-view{width:min(92vw,650px);max-height:92dvh;border:0;padding:18px 20px;color:#1e362d;border-radius:18px;overflow:auto}
 #photo-view::backdrop{background:#0e231dc9}
@@ -63,7 +63,7 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <section class="panel" aria-label="篩選紀錄" hidden>
 <div class="inputs"><label>查品牌、品名、批號或效期<input id="query" type="search" placeholder="例如：南瓜、海苔、2026-11-03" autocomplete="off"></label>
 <label>資料類型<select id="kind"><option value="">全部類型</option><option>台灣抽驗</option><option>邊境攔截</option><option>海外回收</option><option>檢測爭議</option><option>家長投訴</option></select></label></div>
-<div class="tags" role="group" aria-label="食品種類"><button aria-pressed="true" data-tag="">全部</button><button aria-pressed="false" data-tag="寶寶粥">寶寶粥</button><button aria-pressed="false" data-tag="米餅米棒">米餅米棒</button><button aria-pressed="false" data-tag="海苔拌料">海苔拌料</button><button aria-pressed="false" data-tag="寶寶麵">寶寶麵</button><button aria-pressed="false" data-tag="米麥精">米麥精</button><button aria-pressed="false" data-tag="果泥">果泥</button><button aria-pressed="false" data-tag="磨牙棒">磨牙棒</button><button aria-pressed="false" data-tag="幼兒點心">幼兒點心</button></div><div class="photo-choice"><button id="photos" type="button" aria-pressed="false">只看有包裝圖的紀錄</button><small>點圖可放大。外觀可能改版，請核對品名、口味、效期與批號。</small></div></section>
+<div class="tags" role="group" aria-label="食品種類"><button aria-pressed="true" data-tag="">全部</button><button aria-pressed="false" data-tag="寶寶粥">寶寶粥</button><button aria-pressed="false" data-tag="米餅米棒">米餅米棒</button><button aria-pressed="false" data-tag="海苔拌料">海苔拌料</button><button aria-pressed="false" data-tag="寶寶麵">寶寶麵</button><button aria-pressed="false" data-tag="米麥精">米麥精</button><button aria-pressed="false" data-tag="果泥">果泥</button><button aria-pressed="false" data-tag="磨牙棒">磨牙棒</button><button aria-pressed="false" data-tag="幼兒點心">幼兒點心</button></div><div class="photo-choice"><button id="photos" type="button" aria-pressed="false">只看有包裝圖的紀錄</button><small>點圖放大或開啟原圖。外觀可能改版，請核對品名、口味、效期與批號。</small></div></section>
 <details class="how" id="sources"><summary>資料怎麼查？看查詢方法與來源</summary>
 <p>查核日為 2026 年 12 月 31 日。以下是查找公開資料的步驟，每組紀錄下方可直接開啟原文。</p>
 <ol>
@@ -71,7 +71,7 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <li><strong>回到原始文件。</strong>例如搜尋 <code>site:gov.tw 寶寶粥 鎘 鮮貝南瓜</code>，比對行政院公告、消保處檢測表與食藥署溯源報告。海外事件另查當地公告和台灣輸入查驗紀錄。</li>
 <li><strong>逐筆對照。</strong>依品名、效期、批號或清冊項次核對數值和後續處置。使用 Gemini Neon 複核六組資料摘要的件數和措辭，判定仍以原始文件為準。同件產品同時鉛、鎘超標只算一件。</li>
 <li><strong>追查後續處置。</strong>再以 GPT-6.3 Astra 複核原有 14 組紀錄，依品牌和品名查「複抽」「停售」「回收改善計畫」，核對食藥署清冊、地方衛生局紀錄與代理商聲明。新增的 Tractor Wheels 另比對美國 FDA 和台灣食藥署公告。</li>
-<li><strong>比對包裝圖。</strong>2027 年 1 月 2 日依完整品名與口味，查找臺北市衛生局抽驗、食藥署邊境查驗及美國 FDA 回收公告。逐項對照圖說與規格，找不到可確認的圖片就保留文字。圖片由原機關網站提供，無法顯示時可點公告查閱。</li>
+<li><strong>比對包裝圖。</strong>2027 年 1 月 2 日依完整品名與口味，查找臺北市衛生局抽驗、食藥署邊境查驗及美國 FDA 回收公告。逐項對照圖說與規格，找不到可確認的圖片就保留文字。圖片由原機關網站提供，部分邊境查驗照片需另開原圖。</li>
 </ol>
 <p><strong>怎麼判讀？</strong>台灣市售抽驗、進口邊境攔截與海外回收分開列示。民間檢測與單次投訴保留爭點和回應，不當成政府裁處。缺少效期或批號時，不推論整個品牌都有問題。</p>
 </details>
@@ -135,7 +135,7 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
 <p class="action">當時已責令下架回收及限期改正。糙米米夫的原料抽驗符合規定，成品與原料適用的標準有別。</p><footer><strong class="ref-title">查核來源</strong><a href="https://www.ntpc.gov.tw/ch/home.jsp?dataserno=e686d6f08866a6c6ffa380d93fb327ff&amp;id=e8ca970cde5c00e1" target="_blank" rel="noopener noreferrer">新北市衛生局 ↗</a></footer></article>
 <article id="border" data-group="邊境攔截" data-food="米餅米棒" class="kind1">
 <header><span>邊境攔截</span><time datetime="2026-08-11">2026.08.11</time></header>
-<h2>日本米果、韓國地瓜米餅在邊境被攔下</h2><p>以下是台灣進口查驗的個別批次，按公告日排列。這些貨物依規定退運或銷毀，不能當成台灣賣場回收。</p>
+<h2>日本米果、韓國地瓜米餅在邊境被攔下</h2><p>以下是台灣進口查驗的個別批次，按公告日排列。這些貨物依規定退運或銷毀，不能當成台灣賣場回收。</p><p class="note">若未顯示縮圖，點「看包裝原圖」即可另開食藥署的查驗照片。</p>
 <ul><li class="illustrated"><strong>酒田米菓｜嬰幼兒米果 SNACK</strong><small>2026-08-11 公告 · 效期 2026-12-31</small><b>鎘 0.067</b>
 <div class="packs"><a class="pack" href="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639220344762455960" target="_blank" rel="noopener noreferrer"><img src="https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=p639220344762455960" alt="酒田米菓｜嬰幼兒米果 SNACK，查驗照片" width="150" height="126" loading="lazy" decoding="async" referrerpolicy="no-referrer"><span>查驗照片</span></a></div><small class="credit">包裝圖取自 <a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/UnsafeFood/UnsafeFoodContent.aspx?id=6122">食藥署公告 ↗</a></small></li>
 <li class="illustrated"><strong>IVENET｜BEBE STICK RICE SNACK 地瓜</strong><small>2026-05-12 公告 · 效期 2027-02-10</small><b>鎘 0.047</b>
@@ -246,8 +246,11 @@ ul{padding:0;list-style:none;margin:16px 0 5px}li{display:grid;grid-template-col
    function fallback(){
      img.hidden=true
      img.style.display='none'
-     link.href=source.href
-     link.querySelector('span').textContent='到公告看圖 ↗'
+     const direct=link.closest('article').id==='border'
+     link.classList.add('direct')
+     if(!direct)link.href=source.href
+     link.querySelector('span').textContent=direct?'看包裝原圖 ↗':'到公告看圖 ↗'
+     link.setAttribute('aria-label',img.alt+'，'+link.textContent.trim())
    }
    img.addEventListener('error',fallback,{once:true})
    if(img.complete&&!img.naturalWidth)fallback()
