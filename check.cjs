@@ -77,6 +77,22 @@ for(const [path,body] of Object.entries(generated.details)){
  assert(read('sitemap.xml').includes('<loc>'+u+'</loc>')&&read('llms.txt').includes(u))
  assert(JSON.parse(body.split('application/ld+json">')[1].split('</script>')[0])['@graph'].length===2)
 }
+{
+ const refresh=require('./hotel-sale.js')
+ const label={textContent:'銷售中'}, archive={parentNode:{insertBefore(){moved++},querySelector(){return null}}}
+ let moved=0
+ const offer={dataset:{saleEnd:'2027-01-05'},querySelector:()=>label,compareDocumentPosition:()=>moved?2:4}
+ const doc={querySelector:()=>archive,querySelectorAll:()=>[offer]}
+ refresh(doc,new Date('2027-01-05T15:59:59Z'))
+ assert.equal(moved,0)
+ assert.equal(label.textContent,'銷售中')
+ refresh(doc,new Date('2027-01-05T16:00:00Z'))
+ refresh(doc,new Date('2027-01-06T02:00:00Z'))
+ assert.equal(moved,1)
+ assert.equal(label.textContent,'歷史價｜銷售已截止')
+ refresh({querySelector:()=>null,querySelectorAll:()=>[offer]},new Date('2027-01-07T00:00:00Z'))
+ assert.equal(moved,1)
+}
 for(const x of research.rates){
  assert(hc.list.some(h=>h.id===x.id)&&x.a>0&&x.b>=x.a&&x.note&&x.status)
  assert(x.links.length&&x.links.every(u=>new URL(u).protocol==='https:'))

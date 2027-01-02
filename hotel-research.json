@@ -95,6 +95,7 @@
     },
     {
       "id": "fresh",
+      "saleEnd": "2026-12-31",
       "a": 4400,
       "b": 5400,
       "label": "清新雙人房｜小假日",
@@ -102,7 +103,7 @@
       "links": [
         "https://www.freshfields.com.tw/new?cls=&id=905"
       ],
-      "status": "雙人起價"
+      "status": "歷史價"
     },
     {
       "id": "lakeshore",
@@ -261,6 +262,7 @@
     },
     {
       "id": "yun",
+      "saleEnd": "2027-01-05",
       "a": 5999,
       "b": 8799,
       "label": "土舍雙人房｜兩大一小一幼",
